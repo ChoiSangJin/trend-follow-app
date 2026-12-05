@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-05T07:40:05.556396Z",
+  "updated_at": "2026-12-05T20:26:26.320538Z",
   "tracking_started_at": "2026-12-03T07:09:27.794419Z",
-  "snapshot_count": 4,
+  "snapshot_count": 5,
   "cards": [
     {
       "topic": {
@@ -88,8 +88,8 @@
       },
       "source_groups": 12,
       "daily_sources": [
-        8,
-        5,
+        12,
+        0,
         0
       ],
       "tracking_hours": 0.0,
@@ -116,7 +116,7 @@
           "report_count": 9,
           "span_hours": 46.9,
           "first_report_at": "2026-12-03T03:34:26Z",
-          "last_report_at": "2026-12-05T02:26:00Z",
+          "last_report_at": "2026-12-05T02:27:00Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mczBIaDZ4TktnU3hQRXpPcG8zQnM3bDBLWVUzWk1WYjZhbHhfelZqYUtnbUZyWnVrVXBBWlhidHR1eVJRRUt5TEY2VEhTZnUyeEgzRzlTekx3ckVyV0dUb0RHUDlCMERWa0VWZWJCRVlLQnA5NzN6bnFlb0tNdw?oc=5",
           "last_report_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTXpnWEdFMHNSSXBsQjBYdUJMcVRIWjJhWDdiLXV1Y0IybTg1OWVSOFB3OVY3aXhJTFB3OUJESWFhX2F3TXo1anpBTlA4RzFqN1hETUY1OW92SVFaWk8tY0dmZEtFSXF5eE1HdnE2VWxxM2NMU2FtQzU2Zkd0MWQ3Y3NJTElBQjlxM3Fv?oc=5",
           "sources": [
@@ -124,7 +124,7 @@
               "name": "조선일보",
               "group": "chosun.com",
               "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTXpnWEdFMHNSSXBsQjBYdUJMcVRIWjJhWDdiLXV1Y0IybTg1OWVSOFB3OVY3aXhJTFB3OUJESWFhX2F3TXo1anpBTlA4RzFqN1hETUY1OW92SVFaWk8tY0dmZEtFSXF5eE1HdnE2VWxxM2NMU2FtQzU2Zkd0MWQ3Y3NJTElBQjlxM3Fv?oc=5",
-              "published_at": "2026-12-05T02:26:00Z",
+              "published_at": "2026-12-05T02:27:00Z",
               "headline": "[오피셜]손흥민, 마침내 제대로 된 감독 만났다! LA FC, 'MLS컵+리그스컵' 우승한 '명장' 낭시 감독 선임...\"특별한 무언가 만들어가겠다!\""
             },
             {
@@ -275,8 +275,8 @@
       "source_groups": 8,
       "daily_sources": [
         0,
-        7,
-        1
+        8,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
@@ -286,11 +286,97 @@
     },
     {
       "topic": {
+        "id": "259ae22a1871aabccf7a",
+        "category": "스포츠",
+        "title": "대구FC 강등 1년 만에 K리그1 승격 달성…이랜드 2-0 완파",
+        "summary": "대구FC 강등 1년 만에 K리그1 승격 달성…이랜드 2-0 완파",
+        "why_now": "수집 범위에서 관련 보도 13개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘대구FC 강등 1년 만에 K리그1 승격 달성…이랜드 2-0 완파’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "연합뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95Nk1EdXljOGRRZC11cFQ1MGVFV2gyZXRKaXFCVEF1MFd1amZ0X2t5dmJzQnpmNjh4RXVIRUxyOTFLWDViTlhWZUt3TnduT2E4V1I5eWZQeldwZ0lCTmJoZtIBYEFVX3lxTE95Nk1EdXljOGRRZC11cFQ1MGVFV2gyZXRKaXFCVEF1MFd1amZ0X2t5dmJzQnpmNjh4RXVIRUxyOTFLWDViTlhWZUt3TnduT2E4V1I5eWZQeldwZ0lCTmJoZg?oc=5",
+        "published_at": "2026-12-05T09:27:40Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 7,
+          "report_count": 13,
+          "span_hours": 1.7,
+          "first_report_at": "2026-12-05T09:24:40Z",
+          "last_report_at": "2026-12-05T11:08:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NNEMwQXlYeVVIMWJfQzMtNlozYTl3ZGo3a3A3WkRhYVRuNmU2V2VVWTNFMnFSZ3JBU3VnbG1iZDJaSUlWYkZxdDBUQUhlcW1OdFRVdmZtMG5oNndTU1ZqaHVn?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WZEFuUVFoX2c3Vm13NGUzU3AwT2xmXzVlUi1YRkVpbjVoeF9SOGU1aTRJLTB4SG9hRlJSeE15QkNoNUtER3FYY3d3eWFTX2pUcW1SbXRxbWQyRHhfamc?oc=5",
+          "sources": [
+            {
+              "name": "YTN star",
+              "group": "ytn.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4MjhrX0syWnZGWm1jV1RjOC0yTlI0ZDJwLXNfdEZwUF9CUU83WEpkQzV3aDJGY25GY2drWnotY2dVN0xFck5sTlZpWW9ZWnZkR25wbnJ0MzNRN2RXanFB?oc=5",
+              "published_at": "2026-12-05T11:08:00Z",
+              "headline": "대구, '빗속 혈투' 완승...1년 만에 감격의 K리그1 복귀"
+            },
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkdnp4ZkdINEtUMTdQaWVlRHZuejkxZ0lhT1ptZHlUQnB2Sy1nYnRhTmRmYTB1Slp0ZXhYako5Ukc5NU44aWVUM2dORQ?oc=5",
+              "published_at": "2026-12-05T10:25:06Z",
+              "headline": "대구FC 강등 1년 만에 K리그1 승격 달성"
+            },
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LUEpZQVJPXzQzV0Z4Q2E0N1dNUzlUX044VWZQNGZyRlBNSWtOVHlnVmlKTGo2bmZTOW5CaHRzYUFNVWtlQ1FiZUFsTV9GNFRWSXZUTDFZaTQweTRYd2NxUkhnOWp5dTFBUWZNTVNRLWlZcUp3VnhMVWJYX3NMQQ?oc=5",
+              "published_at": "2026-12-05T09:53:41Z",
+              "headline": "[포토] 서울 이랜드 잡고 K리그1 승격한 대구FC 선수들"
+            },
+            {
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWazlrbXQwMU01VEctRWtMMEZyak5KQkdhNmluRGZzeWdWNnBDamE5VWRZXzR3ZHJmLVdCNF9HanAyY1dMeDg5WE5MTTk2LXRiX1JIZU1NMGFTQmVocnFOVzF2aVlwaGl4ak9OTXM4YXlUMUx5aGfSAXZBVV95cUxPcUFiLU5rUF9OUk54NV9nd3pERXV3TkhQRno4ZjJEZEJVeWN0S3lTbTM3RjlZWVI4Z2dUYkk3cEg2V3hWcDUwZ0hsenZKc1lYeXRTOERTSWNZMjJhY3p6NXBURWtKMnZtZlVXN2NuTEx2em9mR2hR?oc=5",
+              "published_at": "2026-12-05T09:49:18Z",
+              "headline": "K리그2 대구, 서울이랜드 꺾고 1시즌 만에 1부리그 복귀"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80cnY5LWpEWVZPRzNyQnNsOXA0T0Z3aFNHbnRsdFZKQXhtcXZPQzdKV0FTMXViNnhwUHJrLVQxSnlDcE8tNXNaQmZfMExNRVVhN1ozOTMzRDIweE1CZVZESNIBeEFVX3lxTE91ZG9USGQwLTRLWVUzLVp5cWV2bHVWYXJZRk82ZkZ0b3BYU1hyTnAxM3pudGo0UHNiM01oZTN3OU1PLWFyVHZ1T2NBUWlPdkMxdDlLN1dSeEZ3SmpNajBKZDJ5MGVYNDBkaDVRS3pmREt3ZmZjM3Y4Vg?oc=5",
+              "published_at": "2026-12-05T09:33:00Z",
+              "headline": "대구, 강등 1년 만에 K리그1 승격…서울이랜드 2-0 완파(종합)"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95Nk1EdXljOGRRZC11cFQ1MGVFV2gyZXRKaXFCVEF1MFd1amZ0X2t5dmJzQnpmNjh4RXVIRUxyOTFLWDViTlhWZUt3TnduT2E4V1I5eWZQeldwZ0lCTmJoZtIBYEFVX3lxTE95Nk1EdXljOGRRZC11cFQ1MGVFV2gyZXRKaXFCVEF1MFd1amZ0X2t5dmJzQnpmNjh4RXVIRUxyOTFLWDViTlhWZUt3TnduT2E4V1I5eWZQeldwZ0lCTmJoZg?oc=5",
+              "published_at": "2026-12-05T09:27:40Z",
+              "headline": "대구FC 강등 1년 만에 K리그1 승격 달성…이랜드 2-0 완파"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PVjlUaFF2amFBazRxS1VNVVgzTVd6ZWw4YnpZeldGRTFZM0lnQWd0RzBwU2dFaGN0NmU5M0dteU9mRnRCMHFSQWE3c3Fad19pNk53aVk4akNIblk?oc=5",
+              "published_at": "2026-12-05T09:27:00Z",
+              "headline": "대구FC, 강등 1년 만에 K리그1 복귀…PO서 이랜드 2대 0 격파"
+            }
+          ]
+        }
+      },
+      "source_groups": 7,
+      "daily_sources": [
+        0,
+        0,
+        7
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 4
+    },
+    {
+      "topic": {
         "id": "dbe4776589d73579ccb4",
         "category": "스포츠",
         "title": "'손흥민 결정적 순간 미끄러졌다' LAFC, 세인트루이스 거센 공세에 고전...요리스 선방쇼 덕분에 전반 0-0",
         "summary": "'손흥민 결정적 순간 미끄러졌다' LAFC, 세인트루이스 거센 공세에 고전...요리스 선방쇼 덕분에 전반 0-0",
-        "why_now": "수집 범위에서 관련 보도 12개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 38시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 13개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 65시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘'손흥민 결정적 순간 미끄러졌다' LAFC, 세인트루이스 거센 공세에 고전...요리스 선방쇼 덕분에 전반 0-0’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "머니투데이",
@@ -299,13 +385,20 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 6,
-          "report_count": 12,
-          "span_hours": 38.5,
+          "report_count": 13,
+          "span_hours": 65.5,
           "first_report_at": "2026-12-03T02:32:00Z",
-          "last_report_at": "2026-12-04T16:59:00Z",
+          "last_report_at": "2026-12-05T20:05:00Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FM05oNTBZUlJpLWQ5S01KRlg1SFozZmFBbEpyUUh4U3QtTGo3bWFxVWVoVXFfVlRWejBWRUhIZ3VuVTcwc1ZGTjJ4eVpsZGU1elFjcmdnNDNMWWJUUndqTlk0al9KQ19VSkHSAW9BVV95cUxNS2hxODZjR0MzdVgzRldSSHA2ZlhhamV0ZTk4RjdFUU12LUZ1UEVlSTlERUNOU3FJWmN6Sk5hSV9fQlZuUnpJbFdhUTdxdjJrVDc0VEw5dHJkc0JqZmN1YV9IU05Cc25lN1I5TUlwSGc?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSUZYbTJwemJDRkdlZ3FKZzc4VXNfV3dmQXFDQ0U0eFl0OU1seFJQVkhKa2J5Q2Q3bDNyZTJoYXVJTVIwWVNoa2tSTWZVQ3Z3Q3ZqNDBNWXpGSlRPRmRXU2d1a0xlcVVkWEwzV1VJQm5wTlNycXFPdFdlSUM5Y2JjWV94LWs2X2JJSlFv?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fWThPSFJ4OTRHVnJvM3hSYWhvOU1tV2pWY0p1NWVpMWw5VV9oY2M4WV93ZlZuQ21MT0JfMHlOWWFFcjhuQ2ZURTRYbjZheVRQbUlORFowekpmVnlZaGfSAWNBVV95cUxNT09xYUtwcWMxWHc4U1hfWHdpN0JkcUhwek5hQWFic2lKbjY1cEwtdk5fMDN0eEptSTVFcEpNS0JuNU4wLWhEd05HME1fR1Rqcy1EcHV6ZUFBV3NOZ0NlekQ0NFU?oc=5",
           "sources": [
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fWThPSFJ4OTRHVnJvM3hSYWhvOU1tV2pWY0p1NWVpMWw5VV9oY2M4WV93ZlZuQ21MT0JfMHlOWWFFcjhuQ2ZURTRYbjZheVRQbUlORFowekpmVnlZaGfSAWNBVV95cUxNT09xYUtwcWMxWHc4U1hfWHdpN0JkcUhwek5hQWFic2lKbjY1cEwtdk5fMDN0eEptSTVFcEpNS0JuNU4wLWhEd05HME1fR1Rqcy1EcHV6ZUFBV3NOZ0NlekQ0NFU?oc=5",
+              "published_at": "2026-12-05T20:05:00Z",
+              "headline": "“손흥민 부활시킬 수 있나?” 美 언론 의문점 던졌다 “LAFC 새 감독, SON+부앙가 기용 문제가 가장 큰 ..."
+            },
             {
               "name": "조선일보",
               "group": "chosun.com",
@@ -335,13 +428,6 @@
               "headline": "'손흥민 침묵' LAFC, 세인트루이스에 0-1 패배‥MLS컵 탈락"
             },
             {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PZkU4b09kTExNWXNLZG5UdWx1OVhsRGV1OWhQX3RDV1BfRkE5dEJ1VnRpVThwRV8tQ1phNXBibFdESGF1WHd3UWY3LWg3YXdwZ2Q3SFotcWlwaGlmRUHSAWNBVV95cUxOLXdtTzhoczVLTXo2akpFaDRwRWU0QnN4a3pnN3V3T1lkUjA1OTJvaUsxQXpMMFRYcE5NUTlWQmFtVWlNVEY0MGVlOUN3MUFsOERWUUZPOXBwUlBfeDlsNlZENXc?oc=5",
-              "published_at": "2026-12-03T05:13:00Z",
-              "headline": "“손흥민·부앙가 투톱으로도 탈락”···LAFC, PO 1라운드 고배 “공격 해법 못찾은 실망스러운 결말” 혹평"
-            },
-            {
               "name": "머니투데이",
               "group": "mt.co.kr",
               "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FM05oNTBZUlJpLWQ5S01KRlg1SFozZmFBbEpyUUh4U3QtTGo3bWFxVWVoVXFfVlRWejBWRUhIZ3VuVTcwc1ZGTjJ4eVpsZGU1elFjcmdnNDNMWWJUUndqTlk0al9KQ19VSkHSAW9BVV95cUxNS2hxODZjR0MzdVgzRldSSHA2ZlhhamV0ZTk4RjdFUU12LUZ1UEVlSTlERUNOU3FJWmN6Sk5hSV9fQlZuUnpJbFdhUTdxdjJrVDc0VEw5dHJkc0JqZmN1YV9IU05Cc25lN1I5TUlwSGc?oc=5",
@@ -353,15 +439,166 @@
       },
       "source_groups": 6,
       "daily_sources": [
-        5,
-        3,
+        6,
+        2,
         1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "topic": {
+        "id": "fc8130314b621a4bb622",
+        "category": "문화·예술",
+        "title": "힙합과 만난 브로드웨이 뮤지컬 '해밀턴'…\"미국 역사 몰라도 돼요\"",
+        "summary": "힙합과 만난 브로드웨이 뮤지컬 '해밀턴'…\"미국 역사 몰라도 돼요\"",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 20시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘힙합과 만난 브로드웨이 뮤지컬 '해밀턴'…\"미국 역사 몰라도 돼요\"’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "연합뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYXdFRlFYdnJWZHpvS01hVVoyYnpMWVBPMFVtS0FLV2V3VzNlR3p2Z2hiN01vVEpnTG1OZnI5dlppOU0ybTVUemNxVy1jQXMwYVBaWkxLdnJfa2_SAWBBVV95cUxORW1UblFxRlA2cjlwdUpya3NOWUxvV3lNRDFnVlRGUWVSa3FlNjM5cjlKdVMyZkVlSEk5akZRTml3V1VhYzFfVHRlZ1hUOFhDMk1QalBXdS1aMzlQMG55Sno?oc=5",
+        "published_at": "2026-12-04T08:05:30Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 6,
+          "report_count": 6,
+          "span_hours": 20.9,
+          "first_report_at": "2026-12-04T05:41:11Z",
+          "last_report_at": "2026-12-05T02:34:21Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlllLTBoenVVTDZmX2pUbUxLcDRNekd5YUFieTNPT0JqaWFnUU5jUzd2UHV6SWcySjl1NGJKcU90aWFmVjJkT0J3d1VzQ0l0TmY5ZkRmclUyNEg0aWJTTDBXRjN3ZTdDV3RfNGsxV2hLUUtLb1gtQUR5dU5LN1VXXw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fOXlwOXVoamhIc3JjSGdnUDc5NW5wV3pkUHM3aUJ4SG5OUVpNRDNxNFdsdkdwdndTeVh6LWxISmdIWWpFal9nSzdOdkNvemxJX2VYdWhaWkhrMWEyTXdlQnliNEZMQlN0TzRVZks2VE1SZw?oc=5",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fOXlwOXVoamhIc3JjSGdnUDc5NW5wV3pkUHM3aUJ4SG5OUVpNRDNxNFdsdkdwdndTeVh6LWxISmdIWWpFal9nSzdOdkNvemxJX2VYdWhaWkhrMWEyTXdlQnliNEZMQlN0TzRVZks2VE1SZw?oc=5",
+              "published_at": "2026-12-05T02:34:21Z",
+              "headline": "제이 페리 \"영어권 사람들에도 랩은 빨라\"…뮤지컬 '해밀턴' 한국 초연"
+            },
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTd0ZHZvYWNob1dBN2otbnZObXhDVXVQM2pVcFF5RzR0d0tJcnFKOGUwQnMxX1AyN2hWUWwxcEprR19TMkVEbG4zYUQ1ZEUtTTc3RnUwbWZqZVNySkgzbk1GN2ZPSGVXLWMwb1AwU0s2cVRfTEpwNlhsaVEwb0dsbGk4SnJCMTF6WV9JNEdXR0JrUDJmZHc?oc=5",
+              "published_at": "2026-12-04T15:33:00Z",
+              "headline": "브로드웨이 뮤지컬 ‘해밀턴’, 한국 초연… “빠른 랩 미국인도 다 못 들으니 걱정 마세요”"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5neHF5bHZRT3dQSTFwaThZWFFYcmVBX3k0Yk00UUFCUXVUUDlFZndpNUpNLWV6RWJoS2IxaGZCOFhYSmtmWlJfSFgtRTRaLVRSQldYaG9sbzdMVWc?oc=5",
+              "published_at": "2026-12-04T09:05:00Z",
+              "headline": "한국 첫 선 브로드웨이 뮤지컬 ‘해밀턴’…“힙합의 뮤지컬의 만남”"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYXdFRlFYdnJWZHpvS01hVVoyYnpMWVBPMFVtS0FLV2V3VzNlR3p2Z2hiN01vVEpnTG1OZnI5dlppOU0ybTVUemNxVy1jQXMwYVBaWkxLdnJfa2_SAWBBVV95cUxORW1UblFxRlA2cjlwdUpya3NOWUxvV3lNRDFnVlRGUWVSa3FlNjM5cjlKdVMyZkVlSEk5akZRTml3V1VhYzFfVHRlZ1hUOFhDMk1QalBXdS1aMzlQMG55Sno?oc=5",
+              "published_at": "2026-12-04T08:05:30Z",
+              "headline": "힙합과 만난 브로드웨이 뮤지컬 '해밀턴'…\"미국 역사 몰라도 돼요\""
+            },
+            {
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NUTZOSWdmUnU5NUVRd1Vycl9tSXZIYTB6SXpSRlZHRkp6TW9sNjM4OXN6M1NXMDA5eUMyMkNMeWI2ZFRYQVd1amNQY2thR0d5U0lVUjhlYjRGNjg?oc=5",
+              "published_at": "2026-12-04T07:14:51Z",
+              "headline": "[인터뷰] “영어 몰라도, 역사 몰라도 괜찮아”…뮤지컬 ‘해밀턴’, 한국 관객 홀릴까"
+            },
+            {
+              "name": "이데일리",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlllLTBoenVVTDZmX2pUbUxLcDRNekd5YUFieTNPT0JqaWFnUU5jUzd2UHV6SWcySjl1NGJKcU90aWFmVjJkT0J3d1VzQ0l0TmY5ZkRmclUyNEg0aWJTTDBXRjN3ZTdDV3RfNGsxV2hLUUtLb1gtQUR5dU5LN1VXXw?oc=5",
+              "published_at": "2026-12-04T05:41:11Z",
+              "headline": "[SHOT+] 뮤지컬 '해밀턴' 마침내 한국 상륙"
+            }
+          ]
+        }
+      },
+      "source_groups": 6,
+      "daily_sources": [
+        0,
+        5,
+        1
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 6
+    },
+    {
+      "topic": {
+        "id": "7b12dc9c85a444a70234",
+        "category": "연예",
+        "title": "'가능한 사랑', 전미비평가위원회 올해 국제 영화 톱5 선정",
+        "summary": "'가능한 사랑', 전미비평가위원회 올해 국제 영화 톱5 선정",
+        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 55시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘'가능한 사랑', 전미비평가위원회 올해 국제 영화 톱5 선정’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
+        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
+        "source": "한국일보",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mVzI5RUo5aVhRVGxnc3FRY1huQ3REQkNhMUQ1VnFDdUVvbUNseXhTdmRJcE9BQXU1eUZpcnJPY3JTV2hvVEFXaXpZMzB5d0hSNXY3aXkzVjUtZFl6VlZEQjNQbFZHQmZ1c0ljNnJR?oc=5",
+        "published_at": "2026-12-03T02:23:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 5,
+          "report_count": 8,
+          "span_hours": 55.1,
+          "first_report_at": "2026-12-03T00:31:48Z",
+          "last_report_at": "2026-12-05T07:37:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FWU5nSnJnZGk0LVFZa0Z2S2VvSGJ1Q0cxal9XMm1qV3hBNndpNk1lNE90VG5xdEVQYjRzclJabkl5TjlOR28yQ2FqNGREUV9sWE1VQjZWMFI3TXJKb1hqNdIBYEFVX3lxTE5FWU5nSnJnZGk0LVFZa0Z2S2VvSGJ1Q0cxal9XMm1qV3hBNndpNk1lNE90VG5xdEVQYjRzclJabkl5TjlOR28yQ2FqNGREUV9sWE1VQjZWMFI3TXJKb1hqNQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqalF2NmRrdFI0QnVmbm5WT3o3c1VjRklzZXJ5Sm55dU93bjdmRGI1OWNHRC0zQVZvTE02cHVVQTFmRlJ2ZElQYmtEYUM3bjM0T0xNVThwYUxPdTFSb05PNg?oc=5",
+          "sources": [
+            {
+              "name": "iMBC 연예",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqalF2NmRrdFI0QnVmbm5WT3o3c1VjRklzZXJ5Sm55dU93bjdmRGI1OWNHRC0zQVZvTE02cHVVQTFmRlJ2ZElQYmtEYUM3bjM0T0xNVThwYUxPdTFSb05PNg?oc=5",
+              "published_at": "2026-12-05T07:37:00Z",
+              "headline": "‘가능한 사랑’ 美 유력 매체 ‘2026년 최고의 영화’ 선정"
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNUQtTDliWGpadU03dnFrU3hhY042VGpGbTZBRDBTcFQ5UmpaOWdSem5vWUJNbmRCVk1GbmRPOUV2VVplRUlTMnF1bEhyVm5sLU8xbkN2WnpWT2VlcXJMR2tORTlvVklRZ2dESlJXQV_SAXBBVV95cUxNcDVELUw5YlhqWnVNN3Zxa1N4YWNONlRqRm02QUQwU3BUOVJqWjlnUnpub1lCTW5kQlZNRm5kTzlFdlVaZUVJUzJxdWxIclZubC1PMW5Ddlp6Vk9lZXFyTEdrTkU5b1ZJUWdnREpSV0Ff?oc=5",
+              "published_at": "2026-12-03T04:45:01Z",
+              "headline": "이창동 '가능한 사랑' 또 해냈다…美 비평가 선정 국제영화 '톱5'"
+            },
+            {
+              "name": "문화일보",
+              "group": "munhwa.com",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IYmlqMERNTi1XMXFWdUdQUU81elBvcEV3VTU5Wi1ITVdFOERsUXVYTV8xMzNRby1lR0tIZXpnbXJKaHctUUFtbnBFZjdCN3VM?oc=5",
+              "published_at": "2026-12-03T02:51:21Z",
+              "headline": "美 롤링스톤 “‘가능한 사랑’ 올해 최고의 영화”"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mVzI5RUo5aVhRVGxnc3FRY1huQ3REQkNhMUQ1VnFDdUVvbUNseXhTdmRJcE9BQXU1eUZpcnJPY3JTV2hvVEFXaXpZMzB5d0hSNXY3aXkzVjUtZFl6VlZEQjNQbFZHQmZ1c0ljNnJR?oc=5",
+              "published_at": "2026-12-03T02:23:00Z",
+              "headline": "'가능한 사랑', 전미비평가위원회 올해 국제 영화 톱5 선정"
+            },
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkU4Tm02UXJINDhLdmtFMTJ2c0Q3c3BJeXR1bi1HVzVSY3VBeWZkNUQzajExb0d6XzZhY2pfWjEzU3p1OHFiMWQ4dUFKanAyMTlYM2hFYWk3c3hPWkRyUmNkbEdlN0J6dUpfajNzU1ZtMUVmZ0RGSEdtVXNNUXRGQU5LWE5EVEFoZVdKbDFJZ3BWeW9T?oc=5",
+              "published_at": "2026-12-03T02:08:00Z",
+              "headline": "‘가능한 사랑’, 전미비평가협회 ‘톱 5 국제영화’ 선정"
+            }
+          ]
+        }
+      },
+      "source_groups": 5,
+      "daily_sources": [
+        5,
+        0,
+        1
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 7
     },
     {
       "topic": {
@@ -433,79 +670,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 5
-    },
-    {
-      "topic": {
-        "id": "fc8130314b621a4bb622",
-        "category": "문화·예술",
-        "title": "힙합과 만난 브로드웨이 뮤지컬 '해밀턴'…\"미국 역사 몰라도 돼요\"",
-        "summary": "힙합과 만난 브로드웨이 뮤지컬 '해밀턴'…\"미국 역사 몰라도 돼요\"",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 9시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘힙합과 만난 브로드웨이 뮤지컬 '해밀턴'…\"미국 역사 몰라도 돼요\"’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
-        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-        "source": "연합뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYXdFRlFYdnJWZHpvS01hVVoyYnpMWVBPMFVtS0FLV2V3VzNlR3p2Z2hiN01vVEpnTG1OZnI5dlppOU0ybTVUemNxVy1jQXMwYVBaWkxLdnJfa2_SAWBBVV95cUxORW1UblFxRlA2cjlwdUpya3NOWUxvV3lNRDFnVlRGUWVSa3FlNjM5cjlKdVMyZkVlSEk5akZRTml3V1VhYzFfVHRlZ1hUOFhDMk1QalBXdS1aMzlQMG55Sno?oc=5",
-        "published_at": "2026-12-04T08:05:30Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 5,
-          "span_hours": 9.9,
-          "first_report_at": "2026-12-04T05:41:11Z",
-          "last_report_at": "2026-12-04T15:33:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlllLTBoenVVTDZmX2pUbUxLcDRNekd5YUFieTNPT0JqaWFnUU5jUzd2UHV6SWcySjl1NGJKcU90aWFmVjJkT0J3d1VzQ0l0TmY5ZkRmclUyNEg0aWJTTDBXRjN3ZTdDV3RfNGsxV2hLUUtLb1gtQUR5dU5LN1VXXw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTd0ZHZvYWNob1dBN2otbnZObXhDVXVQM2pVcFF5RzR0d0tJcnFKOGUwQnMxX1AyN2hWUWwxcEprR19TMkVEbG4zYUQ1ZEUtTTc3RnUwbWZqZVNySkgzbk1GN2ZPSGVXLWMwb1AwU0s2cVRfTEpwNlhsaVEwb0dsbGk4SnJCMTF6WV9JNEdXR0JrUDJmZHc?oc=5",
-          "sources": [
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTd0ZHZvYWNob1dBN2otbnZObXhDVXVQM2pVcFF5RzR0d0tJcnFKOGUwQnMxX1AyN2hWUWwxcEprR19TMkVEbG4zYUQ1ZEUtTTc3RnUwbWZqZVNySkgzbk1GN2ZPSGVXLWMwb1AwU0s2cVRfTEpwNlhsaVEwb0dsbGk4SnJCMTF6WV9JNEdXR0JrUDJmZHc?oc=5",
-              "published_at": "2026-12-04T15:33:00Z",
-              "headline": "브로드웨이 뮤지컬 ‘해밀턴’, 한국 초연… “빠른 랩 미국인도 다 못 들으니 걱정 마세요”"
-            },
-            {
-              "name": "KBS 뉴스",
-              "group": "kbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5neHF5bHZRT3dQSTFwaThZWFFYcmVBX3k0Yk00UUFCUXVUUDlFZndpNUpNLWV6RWJoS2IxaGZCOFhYSmtmWlJfSFgtRTRaLVRSQldYaG9sbzdMVWc?oc=5",
-              "published_at": "2026-12-04T09:05:00Z",
-              "headline": "한국 첫 선 브로드웨이 뮤지컬 ‘해밀턴’…“힙합의 뮤지컬의 만남”"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYXdFRlFYdnJWZHpvS01hVVoyYnpMWVBPMFVtS0FLV2V3VzNlR3p2Z2hiN01vVEpnTG1OZnI5dlppOU0ybTVUemNxVy1jQXMwYVBaWkxLdnJfa2_SAWBBVV95cUxORW1UblFxRlA2cjlwdUpya3NOWUxvV3lNRDFnVlRGUWVSa3FlNjM5cjlKdVMyZkVlSEk5akZRTml3V1VhYzFfVHRlZ1hUOFhDMk1QalBXdS1aMzlQMG55Sno?oc=5",
-              "published_at": "2026-12-04T08:05:30Z",
-              "headline": "힙합과 만난 브로드웨이 뮤지컬 '해밀턴'…\"미국 역사 몰라도 돼요\""
-            },
-            {
-              "name": "매일경제",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NUTZOSWdmUnU5NUVRd1Vycl9tSXZIYTB6SXpSRlZHRkp6TW9sNjM4OXN6M1NXMDA5eUMyMkNMeWI2ZFRYQVd1amNQY2thR0d5U0lVUjhlYjRGNjg?oc=5",
-              "published_at": "2026-12-04T07:14:51Z",
-              "headline": "[인터뷰] “영어 몰라도, 역사 몰라도 괜찮아”…뮤지컬 ‘해밀턴’, 한국 관객 홀릴까"
-            },
-            {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlllLTBoenVVTDZmX2pUbUxLcDRNekd5YUFieTNPT0JqaWFnUU5jUzd2UHV6SWcySjl1NGJKcU90aWFmVjJkT0J3d1VzQ0l0TmY5ZkRmclUyNEg0aWJTTDBXRjN3ZTdDV3RfNGsxV2hLUUtLb1gtQUR5dU5LN1VXXw?oc=5",
-              "published_at": "2026-12-04T05:41:11Z",
-              "headline": "[SHOT+] 뮤지컬 '해밀턴' 마침내 한국 상륙"
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        0,
-        2,
-        3
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 6
+      "rank": 8
     },
     {
       "topic": {
@@ -577,7 +742,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 7
+      "rank": 9
     },
     {
       "topic": {
@@ -585,7 +750,7 @@
         "category": "스포츠",
         "title": "[오피셜] 손흥민 대형 호재! LA FC '공식 발표'...'MLS 우승 경험' 낭시 감독 '제4대 사령탑' 선임, \"유망주부터 스타의 능력 끌어내는 지도자\"",
         "summary": "[오피셜] 손흥민 대형 호재! LA FC '공식 발표'...'MLS 우승 경험' 낭시 감독 '제4대 사령탑' 선임, \"유망주부터 스타의 능력 끌어내는 지도자\"",
-        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘[오피셜] 손흥민 대형 호재! LA FC '공식 발표'...'MLS 우승 경험' 낭시 감독 '제4대 사령탑' 선임, \"유망주부터 스타의 능력 끌어내는 지도자\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "마이데일리",
@@ -594,7 +759,7 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 5,
-          "report_count": 6,
+          "report_count": 7,
           "span_hours": 4.2,
           "first_report_at": "2026-12-05T00:00:00Z",
           "last_report_at": "2026-12-05T04:11:00Z",
@@ -649,79 +814,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 8
-    },
-    {
-      "topic": {
-        "id": "7b12dc9c85a444a70234",
-        "category": "연예",
-        "title": "이창동 ‘가능한 사랑’, 전미비평가위원회 올해의 톱5 국제영화 선정",
-        "summary": "이창동 ‘가능한 사랑’, 전미비평가위원회 올해의 톱5 국제영화 선정",
-        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘이창동 ‘가능한 사랑’, 전미비평가위원회 올해의 톱5 국제영화 선정’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "JTBC",
-        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2WkVXMTlyTEswdktMMEdvcUpiQVZkNWNNQVdmcXFhZTB1cmVLWXp5clFHTGlMQWRTejU2TGdwMTJ1a2pxSThBa3diTnk0OUpxTnlCaQ?oc=5",
-        "published_at": "2026-12-03T01:49:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 7,
-          "span_hours": 4.2,
-          "first_report_at": "2026-12-03T00:31:48Z",
-          "last_report_at": "2026-12-03T04:45:01Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FWU5nSnJnZGk0LVFZa0Z2S2VvSGJ1Q0cxal9XMm1qV3hBNndpNk1lNE90VG5xdEVQYjRzclJabkl5TjlOR28yQ2FqNGREUV9sWE1VQjZWMFI3TXJKb1hqNdIBYEFVX3lxTE5FWU5nSnJnZGk0LVFZa0Z2S2VvSGJ1Q0cxal9XMm1qV3hBNndpNk1lNE90VG5xdEVQYjRzclJabkl5TjlOR28yQ2FqNGREUV9sWE1VQjZWMFI3TXJKb1hqNQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNUQtTDliWGpadU03dnFrU3hhY042VGpGbTZBRDBTcFQ5UmpaOWdSem5vWUJNbmRCVk1GbmRPOUV2VVplRUlTMnF1bEhyVm5sLU8xbkN2WnpWT2VlcXJMR2tORTlvVklRZ2dESlJXQV_SAXBBVV95cUxNcDVELUw5YlhqWnVNN3Zxa1N4YWNONlRqRm02QUQwU3BUOVJqWjlnUnpub1lCTW5kQlZNRm5kTzlFdlVaZUVJUzJxdWxIclZubC1PMW5Ddlp6Vk9lZXFyTEdrTkU5b1ZJUWdnREpSV0Ff?oc=5",
-          "sources": [
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNUQtTDliWGpadU03dnFrU3hhY042VGpGbTZBRDBTcFQ5UmpaOWdSem5vWUJNbmRCVk1GbmRPOUV2VVplRUlTMnF1bEhyVm5sLU8xbkN2WnpWT2VlcXJMR2tORTlvVklRZ2dESlJXQV_SAXBBVV95cUxNcDVELUw5YlhqWnVNN3Zxa1N4YWNONlRqRm02QUQwU3BUOVJqWjlnUnpub1lCTW5kQlZNRm5kTzlFdlVaZUVJUzJxdWxIclZubC1PMW5Ddlp6Vk9lZXFyTEdrTkU5b1ZJUWdnREpSV0Ff?oc=5",
-              "published_at": "2026-12-03T04:45:01Z",
-              "headline": "이창동 '가능한 사랑' 또 해냈다…美 비평가 선정 국제영화 '톱5'"
-            },
-            {
-              "name": "문화일보",
-              "group": "munhwa.com",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IYmlqMERNTi1XMXFWdUdQUU81elBvcEV3VTU5Wi1ITVdFOERsUXVYTV8xMzNRby1lR0tIZXpnbXJKaHctUUFtbnBFZjdCN3VM?oc=5",
-              "published_at": "2026-12-03T02:51:21Z",
-              "headline": "美 롤링스톤 “‘가능한 사랑’ 올해 최고의 영화”"
-            },
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mVzI5RUo5aVhRVGxnc3FRY1huQ3REQkNhMUQ1VnFDdUVvbUNseXhTdmRJcE9BQXU1eUZpcnJPY3JTV2hvVEFXaXpZMzB5d0hSNXY3aXkzVjUtZFl6VlZEQjNQbFZHQmZ1c0ljNnJR?oc=5",
-              "published_at": "2026-12-03T02:23:00Z",
-              "headline": "'가능한 사랑', 전미비평가위원회 올해 국제 영화 톱5 선정"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkU4Tm02UXJINDhLdmtFMTJ2c0Q3c3BJeXR1bi1HVzVSY3VBeWZkNUQzajExb0d6XzZhY2pfWjEzU3p1OHFiMWQ4dUFKanAyMTlYM2hFYWk3c3hPWkRyUmNkbEdlN0J6dUpfajNzU1ZtMUVmZ0RGSEdtVXNNUXRGQU5LWE5EVEFoZVdKbDFJZ3BWeW9T?oc=5",
-              "published_at": "2026-12-03T02:08:00Z",
-              "headline": "‘가능한 사랑’, 전미비평가협회 ‘톱 5 국제영화’ 선정"
-            },
-            {
-              "name": "JTBC",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2WkVXMTlyTEswdktMMEdvcUpiQVZkNWNNQVdmcXFhZTB1cmVLWXp5clFHTGlMQWRTejU2TGdwMTJ1a2pxSThBa3diTnk0OUpxTnlCaQ?oc=5",
-              "published_at": "2026-12-03T01:49:00Z",
-              "headline": "이창동 ‘가능한 사랑’, 전미비평가위원회 올해의 톱5 국제영화 선정"
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        5,
-        0,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 9
+      "rank": 10
     },
     {
       "topic": {
@@ -793,7 +886,79 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 10
+      "rank": 11
+    },
+    {
+      "topic": {
+        "id": "50c6deafda25a2daa458",
+        "category": "스포츠",
+        "title": "KBO 윈터미팅 종료…AI·소비 트렌드 등 전문가 강연",
+        "summary": "KBO 윈터미팅 종료…AI·소비 트렌드 등 전문가 강연",
+        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘KBO 윈터미팅 종료…AI·소비 트렌드 등 전문가 강연’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "연합뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uNF9qRmZJQmY1d1JSUy1fS3NfMjUxVU9vUUtYVXQzOVVIOGRWZFkzc2lJMDV5T0NkSlBtM3R0VWM0d0l6TDZPUHFxN0hEVEhfY0d2eWpYS3M3bklSYWZuS9IBYEFVX3lxTE1uNF9qRmZJQmY1d1JSUy1fS3NfMjUxVU9vUUtYVXQzOVVIOGRWZFkzc2lJMDV5T0NkSlBtM3R0VWM0d0l6TDZPUHFxN0hEVEhfY0d2eWpYS3M3bklSYWZuSw?oc=5",
+        "published_at": "2026-12-04T05:59:43Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 5,
+          "report_count": 8,
+          "span_hours": 1.4,
+          "first_report_at": "2026-12-04T05:36:56Z",
+          "last_report_at": "2026-12-04T06:58:26Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByUGhOUXVFZU9xU1VlSF9DbFRCNXdRSEx1ckI2WEY0UGFCbmlVVlYzYXA2N0JvMTRWR2hMTnlNUlhKYVNpd2F6VlVTWHhSMTE0TGZxTE1LLWpYbmNJeFpOaXBhZHV3UUFJR2fSAW9BVV95cUxOZXZJVk1xQkhkRXBFZGNHME1SNHhtR3Ewc3BWenc2eTN0cXpfQmJjSWpfREhVd2ZkR2EyWEJKUzRibllOc2NZU3BuZVZLaEl5b3NQdGR2RFJkb1lWcGg4WXYxYkNuM0d1Vll2SGdyZjg?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fUG9tLUVna0NTc21HekstLWhrRldGUHZaWmJ2d00yOWotY3VKajFSREZ1RlkwZ19SU2lJZlZkRm5aZmIwUFphWjZYOU9EYkl4YmFkVDFfSQ?oc=5",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fUG9tLUVna0NTc21HekstLWhrRldGUHZaWmJ2d00yOWotY3VKajFSREZ1RlkwZ19SU2lJZlZkRm5aZmIwUFphWjZYOU9EYkl4YmFkVDFfSQ?oc=5",
+              "published_at": "2026-12-04T06:58:26Z",
+              "headline": "KBO 윈터미팅 마무리…AI·데이터 육성 전문가 강연"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uVTFSS1F1TDU2UUFOWXBYcEtWMnlqQnJMNkRPa3VPNHZIRUR1WXFLSmZRd215Rnl1dmJpQnRWTW5iREpLaHl2LUpHLTR1bnU5TmMxSUVfd2gtM2E1X1VHNGRnNGVUa3VVNmNWR1l3cXIzUEFVQWNwVNIBeEFVX3lxTE1uVTFSS1F1TDU2UUFOWXBYcEtWMnlqQnJMNkRPa3VPNHZIRUR1WXFLSmZRd215Rnl1dmJpQnRWTW5iREpLaHl2LUpHLTR1bnU5TmMxSUVfd2gtM2E1X1VHNGRnNGVUa3VVNmNWR1l3cXIzUEFVQWNwVA?oc=5",
+              "published_at": "2026-12-04T06:29:08Z",
+              "headline": "KBO 윈터미팅 마무리…정보 공유·트렌드 등 전문가 강연"
+            },
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yYWpkTUNRME54eFlXblFwR00wMmlSZ0JEaERYSF9hUVo5WDJiSUVDNmlUY1E2S3VUa3BMSEVUMGd4R095RERIbmt3dFZNQ0RvT1BkUFZqWjBFemo5SXlJcQ?oc=5",
+              "published_at": "2026-12-04T06:20:08Z",
+              "headline": "`울산 포함 전 구단 250명 집합` 2026 KBO 윈터미팅 종료, 어떤 말 오갔나?"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uNF9qRmZJQmY1d1JSUy1fS3NfMjUxVU9vUUtYVXQzOVVIOGRWZFkzc2lJMDV5T0NkSlBtM3R0VWM0d0l6TDZPUHFxN0hEVEhfY0d2eWpYS3M3bklSYWZuS9IBYEFVX3lxTE1uNF9qRmZJQmY1d1JSUy1fS3NfMjUxVU9vUUtYVXQzOVVIOGRWZFkzc2lJMDV5T0NkSlBtM3R0VWM0d0l6TDZPUHFxN0hEVEhfY0d2eWpYS3M3bklSYWZuSw?oc=5",
+              "published_at": "2026-12-04T05:59:43Z",
+              "headline": "KBO 윈터미팅 종료…AI·소비 트렌드 등 전문가 강연"
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByUGhOUXVFZU9xU1VlSF9DbFRCNXdRSEx1ckI2WEY0UGFCbmlVVlYzYXA2N0JvMTRWR2hMTnlNUlhKYVNpd2F6VlVTWHhSMTE0TGZxTE1LLWpYbmNJeFpOaXBhZHV3UUFJR2fSAW9BVV95cUxOZXZJVk1xQkhkRXBFZGNHME1SNHhtR3Ewc3BWenc2eTN0cXpfQmJjSWpfREhVd2ZkR2EyWEJKUzRibllOc2NZU3BuZVZLaEl5b3NQdGR2RFJkb1lWcGg4WXYxYkNuM0d1Vll2SGdyZjg?oc=5",
+              "published_at": "2026-12-04T05:36:56Z",
+              "headline": "2026 KBO 윈터미팅 오늘(4일) 종료, 어떤 논의가 진행됐나"
+            }
+          ]
+        }
+      },
+      "source_groups": 5,
+      "daily_sources": [
+        0,
+        5,
+        0
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 12
     },
     {
       "topic": {
@@ -865,72 +1030,72 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 11
+      "rank": 13
     },
     {
       "topic": {
-        "id": "a5112e0d6e6547c665c3",
+        "id": "cb010a223b148d6c9e0c",
         "category": "스포츠",
-        "title": "KBO 윈터미팅 마무리…정보 공유·트렌드 등 전문가 강연",
-        "summary": "KBO 윈터미팅 마무리…정보 공유·트렌드 등 전문가 강연",
-        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 42시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘KBO 윈터미팅 마무리…정보 공유·트렌드 등 전문가 강연’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "\"7골 15도움도 안 통했다!\" 손흥민, 2026 MLS 베스트11 결국 탈락",
+        "summary": "\"7골 15도움도 안 통했다!\" 손흥민, 2026 MLS 베스트11 결국 탈락",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 57시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘\"7골 15도움도 안 통했다!\" 손흥민, 2026 MLS 베스트11 결국 탈락’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "뉴시스",
-        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uVTFSS1F1TDU2UUFOWXBYcEtWMnlqQnJMNkRPa3VPNHZIRUR1WXFLSmZRd215Rnl1dmJpQnRWTW5iREpLaHl2LUpHLTR1bnU5TmMxSUVfd2gtM2E1X1VHNGRnNGVUa3VVNmNWR1l3cXIzUEFVQWNwVNIBeEFVX3lxTE1uVTFSS1F1TDU2UUFOWXBYcEtWMnlqQnJMNkRPa3VPNHZIRUR1WXFLSmZRd215Rnl1dmJpQnRWTW5iREpLaHl2LUpHLTR1bnU5TmMxSUVfd2gtM2E1X1VHNGRnNGVUa3VVNmNWR1l3cXIzUEFVQWNwVA?oc=5",
-        "published_at": "2026-12-04T06:29:08Z",
+        "source": "파이낸셜뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUnZOaThwWi1ld0J1U3RQMFJYYkt2dm1kZmJmWjAzcWpuS2xjMFY5azFFMmpDZ2c0S19WTWhfWjRxcGtaU3JqSUR4VlAwcjdGSTBURVR2WlJZQQ?oc=5",
+        "published_at": "2026-12-03T00:23:24Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 7,
-          "span_hours": 42.0,
-          "first_report_at": "2026-12-02T13:01:00Z",
-          "last_report_at": "2026-12-04T06:58:26Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90NHlnUFM0eENLQ3VwSVp6aXlzU25HRldQV0U1X2FKT1k4MFg0UkdxanhwbWJCWHpsUzBHQjM4M0VJc0hvbWlBVmk2aU96VlhOZVJqb1ZrTGpZZzRLWjU0MkN1bXk0X2VpVnVXV3Q1c9IBb0FVX3lxTE90NHlnUFM0eENLQ3VwSVp6aXlzU25HRldQV0U1X2FKT1k4MFg0UkdxanhwbWJCWHpsUzBHQjM4M0VJc0hvbWlBVmk2aU96VlhOZVJqb1ZrTGpZZzRLWjU0MkN1bXk0X2VpVnVXV3Q1cw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fUG9tLUVna0NTc21HekstLWhrRldGUHZaWmJ2d00yOWotY3VKajFSREZ1RlkwZ19SU2lJZlZkRm5aZmIwUFphWjZYOU9EYkl4YmFkVDFfSQ?oc=5",
+          "report_count": 6,
+          "span_hours": 57.8,
+          "first_report_at": "2026-12-02T22:39:58Z",
+          "last_report_at": "2026-12-05T08:30:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aN0d2LXVmZW15enAtMGY5Ml85WU9Yd21sa0o3M2s4Zl9GZTR3ZXZ4cHpPNWlPR0lBRy1KRHBsdmFxLUtPdVZwRVllR09HdXg2bG1IN0VnNWUwRXgzQmJqQVRlcVBrYlhFdnfSAW9BVV95cUxOcHNTT2pZb0FJb1pfQ2JlcWpVUHZncmtOZnMxN0R2VHJBb253Ynd3eF9vRzhZWC00Q1NKc3V1RHVrMklsY2VkWHItQjVSSFQtdktqTFZqNVBhZHNOREtzUHdsQW1WNF92aWZmUlYwM3M?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qYWQ2RG5vMlYybFpDN0dfMHh6dUEzM1lpOFBBRHBxamxtZXY3NVpqNWVtWEdMTkRiaHhLMHdhSFdNdnVTRWZKMHRaLUVDMl96Si11WEhwU215YXl0bHZXR01EOXloTXVLY2xpWnVRVjc?oc=5",
           "sources": [
             {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fUG9tLUVna0NTc21HekstLWhrRldGUHZaWmJ2d00yOWotY3VKajFSREZ1RlkwZ19SU2lJZlZkRm5aZmIwUFphWjZYOU9EYkl4YmFkVDFfSQ?oc=5",
-              "published_at": "2026-12-04T06:58:26Z",
-              "headline": "KBO 윈터미팅 마무리…AI·데이터 육성 전문가 강연"
+              "name": "SPOTV NEWS",
+              "group": "spotvnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qYWQ2RG5vMlYybFpDN0dfMHh6dUEzM1lpOFBBRHBxamxtZXY3NVpqNWVtWEdMTkRiaHhLMHdhSFdNdnVTRWZKMHRaLUVDMl96Si11WEhwU215YXl0bHZXR01EOXloTXVLY2xpWnVRVjc?oc=5",
+              "published_at": "2026-12-05T08:30:00Z",
+              "headline": "'슬프게도 34세' 손흥민, 미국서 2년 연속 베스트11 불발…\"가장 강력했던 2가지 무기 하락\" LAFC 첫 풀시즌 아쉬움 가득"
             },
             {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uVTFSS1F1TDU2UUFOWXBYcEtWMnlqQnJMNkRPa3VPNHZIRUR1WXFLSmZRd215Rnl1dmJpQnRWTW5iREpLaHl2LUpHLTR1bnU5TmMxSUVfd2gtM2E1X1VHNGRnNGVUa3VVNmNWR1l3cXIzUEFVQWNwVNIBeEFVX3lxTE1uVTFSS1F1TDU2UUFOWXBYcEtWMnlqQnJMNkRPa3VPNHZIRUR1WXFLSmZRd215Rnl1dmJpQnRWTW5iREpLaHl2LUpHLTR1bnU5TmMxSUVfd2gtM2E1X1VHNGRnNGVUa3VVNmNWR1l3cXIzUEFVQWNwVA?oc=5",
-              "published_at": "2026-12-04T06:29:08Z",
-              "headline": "KBO 윈터미팅 마무리…정보 공유·트렌드 등 전문가 강연"
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMVRoUGRXMUNYNmJ5eFRGNm5sYlREQnBfQk03S2JXLWFvX0NIblRUTDB4aVNhU3JKSjRBdWlaOENoUFZzY0hxMjBmckZoUG5hTUlTV2VKSlNvRG5TYzN3cG5scFFWQzlyNkp6NWhEZEx0ZnB0YlF3RVdKdklQRklQRlMtYkZkUVoydDVB?oc=5",
+              "published_at": "2026-12-03T19:54:00Z",
+              "headline": "'PL 득점왕 출신' 손흥민, 슈팅 116회에 득점 9골...MLS 베스트11 동반 제외+763명 중 756위로 2026년 마무리"
             },
             {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uNF9qRmZJQmY1d1JSUy1fS3NfMjUxVU9vUUtYVXQzOVVIOGRWZFkzc2lJMDV5T0NkSlBtM3R0VWM0d0l6TDZPUHFxN0hEVEhfY0d2eWpYS3M3bklSYWZuS9IBYEFVX3lxTE1uNF9qRmZJQmY1d1JSUy1fS3NfMjUxVU9vUUtYVXQzOVVIOGRWZFkzc2lJMDV5T0NkSlBtM3R0VWM0d0l6TDZPUHFxN0hEVEhfY0d2eWpYS3M3bklSYWZuSw?oc=5",
-              "published_at": "2026-12-04T05:59:43Z",
-              "headline": "KBO 윈터미팅 종료…AI·소비 트렌드 등 전문가 강연"
+              "name": "노컷뉴스",
+              "group": "nocutnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vVjI1am9zV3ZJbGRKTzZPNWlXNE5tRGYwNGhmblBZZXlkRXhVLWNYN3cwaE1Gc05TUURJSkxvMFdJREFrakRvbHZtQnpQNmZBZkE?oc=5",
+              "published_at": "2026-12-03T03:38:14Z",
+              "headline": "무기력했던 손흥민과 LAFC…MLS 플레이오프 1라운드 탈락"
             },
             {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByUGhOUXVFZU9xU1VlSF9DbFRCNXdRSEx1ckI2WEY0UGFCbmlVVlYzYXA2N0JvMTRWR2hMTnlNUlhKYVNpd2F6VlVTWHhSMTE0TGZxTE1LLWpYbmNJeFpOaXBhZHV3UUFJR2fSAW9BVV95cUxOZXZJVk1xQkhkRXBFZGNHME1SNHhtR3Ewc3BWenc2eTN0cXpfQmJjSWpfREhVd2ZkR2EyWEJKUzRibllOc2NZU3BuZVZLaEl5b3NQdGR2RFJkb1lWcGg4WXYxYkNuM0d1Vll2SGdyZjg?oc=5",
-              "published_at": "2026-12-04T05:36:56Z",
-              "headline": "2026 KBO 윈터미팅 오늘(4일) 종료, 어떤 논의가 진행됐나"
+              "name": "파이낸셜뉴스",
+              "group": "fnnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUnZOaThwWi1ld0J1U3RQMFJYYkt2dm1kZmJmWjAzcWpuS2xjMFY5azFFMmpDZ2c0S19WTWhfWjRxcGtaU3JqSUR4VlAwcjdGSTBURVR2WlJZQQ?oc=5",
+              "published_at": "2026-12-03T00:23:24Z",
+              "headline": "\"7골 15도움도 안 통했다!\" 손흥민, 2026 MLS 베스트11 결국 탈락"
             }
           ]
         }
       },
       "source_groups": 4,
       "daily_sources": [
-        1,
-        4,
-        0
+        3,
+        0,
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 12
+      "rank": 14
     },
     {
       "topic": {
@@ -995,7 +1160,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 13
+      "rank": 15
     },
     {
       "topic": {
@@ -1003,7 +1168,7 @@
         "category": "스포츠",
         "title": "프로야구 kt, 투타 핵심 힐리어드·대니엘과 재계약",
         "summary": "프로야구 kt, 투타 핵심 힐리어드·대니엘과 재계약",
-        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 24시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 24시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘프로야구 kt, 투타 핵심 힐리어드·대니엘과 재계약’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "KBS 뉴스",
@@ -1012,7 +1177,7 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 9,
+          "report_count": 10,
           "span_hours": 24.7,
           "first_report_at": "2026-12-04T01:28:56Z",
           "last_report_at": "2026-12-05T02:09:09Z",
@@ -1060,7 +1225,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 14
+      "rank": 16
     },
     {
       "topic": {
@@ -1117,15 +1282,80 @@
       },
       "source_groups": 4,
       "daily_sources": [
-        2,
-        2,
+        3,
+        1,
         0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 15
+      "rank": 17
+    },
+    {
+      "topic": {
+        "id": "8e73391bcb1e1459a0b0",
+        "category": "경제·주식",
+        "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
+        "summary": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 10시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
+        "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
+        "source": "한겨레",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
+        "published_at": "2026-12-04T06:11:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 4,
+          "span_hours": 10.9,
+          "first_report_at": "2026-12-04T05:45:51Z",
+          "last_report_at": "2026-12-04T16:40:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uZUVLZThoMmR3UzFUMThCaVJ1TUoyeVBRTFNMNEVyaXJtLU05REVCbDZBcWF6alJVTE5sMjVQcGlFa0FzbEJWOHRjcGRFV2RfbFp5aHJXc1NlNFh1VWFyc1VKTmRyZ2UtUTRyNnVZR2JGcHpo0gF0QVVfeXFMTUtsVnZFcWg0UGJyeXo3eGxDcFFINTZXdzJhV011RWNzMnpXMXlQYU1BdEZxc1Y3YXl2NW12bEowM3Nwa1NqUDkyUGFpOXVaeEhRd1FPOGlPVHo2bGtWREJsV0lxcVdlUnNpQlV3Znpub0NFWUQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5",
+          "sources": [
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5",
+              "published_at": "2026-12-04T16:40:00Z",
+              "headline": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카"
+            },
+            {
+              "name": "한겨레",
+              "group": "hani.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
+              "published_at": "2026-12-04T06:11:00Z",
+              "headline": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카"
+            },
+            {
+              "name": "YTN",
+              "group": "ytn.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MZF9PdEN2ZGF4dEtraDVlcEZ0cEotVFU0MkpaNXA2V0FmbnZoVlppbEI3dGlKeUh6MzZkNWdPelZrYUdIbVVTSHFWTXRhSUNyRmx4MmYtbFFaMFdnUGkySXo0ZTlXcWdtTFgyQVVZOA?oc=5",
+              "published_at": "2026-12-04T05:50:00Z",
+              "headline": "[속보] 코스닥 이어 코스피도 매도 사이드카...4%대 급락"
+            },
+            {
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uZUVLZThoMmR3UzFUMThCaVJ1TUoyeVBRTFNMNEVyaXJtLU05REVCbDZBcWF6alJVTE5sMjVQcGlFa0FzbEJWOHRjcGRFV2RfbFp5aHJXc1NlNFh1VWFyc1VKTmRyZ2UtUTRyNnVZR2JGcHpo0gF0QVVfeXFMTUtsVnZFcWg0UGJyeXo3eGxDcFFINTZXdzJhV011RWNzMnpXMXlQYU1BdEZxc1Y3YXl2NW12bEowM3Nwa1NqUDkyUGFpOXVaeEhRd1FPOGlPVHo2bGtWREJsV0lxcVdlUnNpQlV3Znpub0NFWUQ?oc=5",
+              "published_at": "2026-12-04T05:45:51Z",
+              "headline": "[속보] 코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카'"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        0,
+        4,
+        0
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 18
     },
     {
       "topic": {
@@ -1190,7 +1420,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 16
+      "rank": 19
     },
     {
       "topic": {
@@ -1255,7 +1485,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 17
+      "rank": 20
     },
     {
       "topic": {
@@ -1313,7 +1543,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 18
+      "rank": 21
     },
     {
       "topic": {
@@ -1371,7 +1601,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 19
+      "rank": 22
     },
     {
       "topic": {
@@ -1422,14 +1652,14 @@
       "source_groups": 3,
       "daily_sources": [
         2,
-        0,
-        1
+        1,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 20
+      "rank": 23
     },
     {
       "topic": {
@@ -1487,65 +1717,65 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 21
+      "rank": 24
     },
     {
       "topic": {
-        "id": "cb010a223b148d6c9e0c",
-        "category": "스포츠",
-        "title": "\"7골 15도움도 안 통했다!\" 손흥민, 2026 MLS 베스트11 결국 탈락",
-        "summary": "\"7골 15도움도 안 통했다!\" 손흥민, 2026 MLS 베스트11 결국 탈락",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 21시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘\"7골 15도움도 안 통했다!\" 손흥민, 2026 MLS 베스트11 결국 탈락’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "파이낸셜뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUnZOaThwWi1ld0J1U3RQMFJYYkt2dm1kZmJmWjAzcWpuS2xjMFY5azFFMmpDZ2c0S19WTWhfWjRxcGtaU3JqSUR4VlAwcjdGSTBURVR2WlJZQQ?oc=5",
-        "published_at": "2026-12-03T00:23:24Z",
+        "id": "8670f9264e4f9574c343",
+        "category": "문화·예술",
+        "title": "대구간송미술관 '겸재 정선' 특별전 누적 관람객 10만명 돌파",
+        "summary": "대구간송미술관 '겸재 정선' 특별전 누적 관람객 10만명 돌파",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 22시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘대구간송미술관 '겸재 정선' 특별전 누적 관람객 10만명 돌파’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "뉴스1",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZlM1MlItdWJVMmlIVWE0RmRVYV9DaU9pakdCMlFwdDRmX3ZPc0lyVWwyUnBRU0VMU2VmSDlwN00wYmxKa3J1THZqMjEzZkNaYUh6WmtsYW5DelZkcm80?oc=5",
+        "published_at": "2026-12-05T07:33:46Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 3,
-          "report_count": 5,
-          "span_hours": 21.2,
-          "first_report_at": "2026-12-02T22:39:58Z",
-          "last_report_at": "2026-12-03T19:54:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aN0d2LXVmZW15enAtMGY5Ml85WU9Yd21sa0o3M2s4Zl9GZTR3ZXZ4cHpPNWlPR0lBRy1KRHBsdmFxLUtPdVZwRVllR09HdXg2bG1IN0VnNWUwRXgzQmJqQVRlcVBrYlhFdnfSAW9BVV95cUxOcHNTT2pZb0FJb1pfQ2JlcWpVUHZncmtOZnMxN0R2VHJBb253Ynd3eF9vRzhZWC00Q1NKc3V1RHVrMklsY2VkWHItQjVSSFQtdktqTFZqNVBhZHNOREtzUHdsQW1WNF92aWZmUlYwM3M?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQVFlOQjVwLVRyNWZmOFZBUjNFWV9xQllhd0dLVDEwUjdwTHpQREM5eE5GNEpYSi1QSjVSbFc0QjVHRnpibTQyYkF3ay1lcnpIR1Brakk0SUZjYVZSQXVXS1RMQlFtWXZ2WDRQMWVVMNIBb0FVX3lxTFBQVFlOQjVwLVRyNWZmOFZBUjNFWV9xQllhd0dLVDEwUjdwTHpQREM5eE5GNEpYSi1QSjVSbFc0QjVHRnpibTQyYkF3ay1lcnpIR1Brakk0SUZjYVZSQXVXS1RMQlFtWXZ2WDRQMWVVMA?oc=5",
+          "report_count": 3,
+          "span_hours": 22.2,
+          "first_report_at": "2026-12-04T09:19:06Z",
+          "last_report_at": "2026-12-05T07:33:46Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQcWZnYVZibEp2Z1UyMXVWc2VuSVVFQnJDa3Q2OUxwTDBGLWxyZVVwYlp4ckc1Qm1MV1JKTUtVWWVlNkJ1QklzSUNPZm03TGVCYUc4U0hENHpCQQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZlM1MlItdWJVMmlIVWE0RmRVYV9DaU9pakdCMlFwdDRmX3ZPc0lyVWwyUnBRU0VMU2VmSDlwN00wYmxKa3J1THZqMjEzZkNaYUh6WmtsYW5DelZkcm80?oc=5",
           "sources": [
             {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMVRoUGRXMUNYNmJ5eFRGNm5sYlREQnBfQk03S2JXLWFvX0NIblRUTDB4aVNhU3JKSjRBdWlaOENoUFZzY0hxMjBmckZoUG5hTUlTV2VKSlNvRG5TYzN3cG5scFFWQzlyNkp6NWhEZEx0ZnB0YlF3RVdKdklQRklQRlMtYkZkUVoydDVB?oc=5",
-              "published_at": "2026-12-03T19:54:00Z",
-              "headline": "'PL 득점왕 출신' 손흥민, 슈팅 116회에 득점 9골...MLS 베스트11 동반 제외+763명 중 756위로 2026년 마무리"
-            },
-            {
-              "name": "노컷뉴스",
-              "group": "nocutnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vVjI1am9zV3ZJbGRKTzZPNWlXNE5tRGYwNGhmblBZZXlkRXhVLWNYN3cwaE1Gc05TUURJSkxvMFdJREFrakRvbHZtQnpQNmZBZkE?oc=5",
-              "published_at": "2026-12-03T03:38:14Z",
-              "headline": "무기력했던 손흥민과 LAFC…MLS 플레이오프 1라운드 탈락"
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZlM1MlItdWJVMmlIVWE0RmRVYV9DaU9pakdCMlFwdDRmX3ZPc0lyVWwyUnBRU0VMU2VmSDlwN00wYmxKa3J1THZqMjEzZkNaYUh6WmtsYW5DelZkcm80?oc=5",
+              "published_at": "2026-12-05T07:33:46Z",
+              "headline": "대구간송미술관 '겸재 정선' 특별전 누적 관람객 10만명 돌파"
             },
             {
               "name": "파이낸셜뉴스",
               "group": "fnnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUnZOaThwWi1ld0J1U3RQMFJYYkt2dm1kZmJmWjAzcWpuS2xjMFY5azFFMmpDZ2c0S19WTWhfWjRxcGtaU3JqSUR4VlAwcjdGSTBURVR2WlJZQQ?oc=5",
-              "published_at": "2026-12-03T00:23:24Z",
-              "headline": "\"7골 15도움도 안 통했다!\" 손흥민, 2026 MLS 베스트11 결국 탈락"
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jd2ttSEl3LWVGcWdzVGthNEowaDlpSkp6QkNDdmlIS0NvcnFRRmhnVWM4c0RWV2pFREZ3UWV4cW1mamNRNmZpb2xPRXR4dDVMVG5lazVBcjFHdw?oc=5",
+              "published_at": "2026-12-04T10:39:48Z",
+              "headline": "금강산부터 대구 옛 풍경까지…겸재 정선 특별전 10만명 돌파"
+            },
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQcWZnYVZibEp2Z1UyMXVWc2VuSVVFQnJDa3Q2OUxwTDBGLWxyZVVwYlp4ckc1Qm1MV1JKTUtVWWVlNkJ1QklzSUNPZm03TGVCYUc4U0hENHpCQQ?oc=5",
+              "published_at": "2026-12-04T09:19:06Z",
+              "headline": "대구간송미술관, '겸재 정선~' 누적 관람객 10만 명 돌파"
             }
           ]
         }
       },
       "source_groups": 3,
       "daily_sources": [
-        3,
-        1,
-        0
+        0,
+        2,
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 22
+      "rank": 25
     },
     {
       "topic": {
@@ -1596,14 +1826,14 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        0,
+        1,
         3
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 23
+      "rank": 26
     },
     {
       "topic": {
@@ -1654,14 +1884,14 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        2,
-        1
+        3,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 24
+      "rank": 27
     },
     {
       "topic": {
@@ -1711,15 +1941,15 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
-        3,
+        2,
+        1,
         0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 25
+      "rank": 28
     },
     {
       "topic": {
@@ -1770,14 +2000,14 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        2,
-        1
+        3,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 26
+      "rank": 29
     },
     {
       "topic": {
@@ -1828,181 +2058,7 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        2,
-        1
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 27
-    },
-    {
-      "topic": {
-        "id": "195617909d2728689a76",
-        "category": "스포츠",
-        "title": "골프존그룹, 임직원 550명 참여 겨울철 나눔 봉사",
-        "summary": "골프존그룹, 임직원 550명 참여 겨울철 나눔 봉사",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘골프존그룹, 임직원 550명 참여 겨울철 나눔 봉사’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "한국경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55ajZKVmVlTEV0RTRYSElpdHlZb1N0NnFfemNaVkZGOTlMRHdBMkdWd0NKbjA0bTZ5NUFuYUdRWk85RVNsczY1YnhDZmNiYzhyR0tzWFdjRGZPUQ?oc=5",
-        "published_at": "2026-12-04T01:31:44Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 5.6,
-          "first_report_at": "2026-12-04T01:31:44Z",
-          "last_report_at": "2026-12-04T07:05:03Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55ajZKVmVlTEV0RTRYSElpdHlZb1N0NnFfemNaVkZGOTlMRHdBMkdWd0NKbjA0bTZ5NUFuYUdRWk85RVNsczY1YnhDZmNiYzhyR0tzWFdjRGZPUQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lcXRXVnM3WGtmM0UzeTJqbHJNd25meUd5bm9mUlZhMlozdUI2ZWQyQjYwOWs4d1FzMnlPTGxmSUhvenRMeHVTMUJqMW9YQ0diNGpUVjcwcXppOHpZc1RMUDJmWl9STWluR1lEdmVCNEtUOVk?oc=5",
-          "sources": [
-            {
-              "name": "서울신문",
-              "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lcXRXVnM3WGtmM0UzeTJqbHJNd25meUd5bm9mUlZhMlozdUI2ZWQyQjYwOWs4d1FzMnlPTGxmSUhvenRMeHVTMUJqMW9YQ0diNGpUVjcwcXppOHpZc1RMUDJmWl9STWluR1lEdmVCNEtUOVk?oc=5",
-              "published_at": "2026-12-04T07:05:03Z",
-              "headline": "골프존그룹, 취약계층에 4400만원 지원…임직원 550명은 복지관에서 봉사 활동"
-            },
-            {
-              "name": "지디넷코리아",
-              "group": "zdnet.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hVU5Zb2tDQnFzZm1rNzZHVlcxV2FTY3c2cl9Lend6VlV3bkEyanl3WW9GT3JBVnQxSjlfZGtYaXc1WkxleWNnUDloeUxhWE9kSHdjZDd3?oc=5",
-              "published_at": "2026-12-04T06:51:27Z",
-              "headline": "골프존그룹, 겨울철 취약계층 위한 나눔 실천"
-            },
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55ajZKVmVlTEV0RTRYSElpdHlZb1N0NnFfemNaVkZGOTlMRHdBMkdWd0NKbjA0bTZ5NUFuYUdRWk85RVNsczY1YnhDZmNiYzhyR0tzWFdjRGZPUQ?oc=5",
-              "published_at": "2026-12-04T01:31:44Z",
-              "headline": "골프존그룹, 임직원 550명 참여 겨울철 나눔 봉사"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        0,
         3,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 28
-    },
-    {
-      "topic": {
-        "id": "b2d280c783d73b61b89c",
-        "category": "연예",
-        "title": "박성온, 5일 첫 미니앨범 발표…안성훈과 협업",
-        "summary": "박성온, 5일 첫 미니앨범 발표…안성훈과 협업",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘박성온, 5일 첫 미니앨범 발표…안성훈과 협업’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "문화일보",
-        "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BZU84NmpHNFUteGVoR0x1MzhXd3pXZE03UDBXUFVUVW5IdWNaZDR1bml6Nm94QkJUZEVxQ181WTJKbmR5OC1EMmo4RFBOdEY0?oc=5",
-        "published_at": "2026-12-04T01:39:32Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 5.3,
-          "first_report_at": "2026-12-04T01:39:32Z",
-          "last_report_at": "2026-12-04T06:58:56Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BZU84NmpHNFUteGVoR0x1MzhXd3pXZE03UDBXUFVUVW5IdWNaZDR1bml6Nm94QkJUZEVxQ181WTJKbmR5OC1EMmo4RFBOdEY0?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xMFp2UWVVR3FkNU5KN21pNzB5d3VLbDRjeW9WWE92R1RPSzhIZ0kzaG1BV1dwMWFsSnplQm9uSzUyOUlfMm5PZ0ZqNHBTcTZ6UHVVc3o5eXEzV2hyMUVzetIBeEFVX3lxTE9FanUxM1ZZZ3JGS09ZdXJCWWV2NmtJQi1qRHM0R01kRExaTGJnT2hxSWstNUtRM3Q2N2N4QVhSbnZ5Q0ZxeEJvOF8wemlySkV4N1IteEF4X1ZJcXFsenJZWloySEhRb1JfUXctQjByV00tN1hBeldKUA?oc=5",
-          "sources": [
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xMFp2UWVVR3FkNU5KN21pNzB5d3VLbDRjeW9WWE92R1RPSzhIZ0kzaG1BV1dwMWFsSnplQm9uSzUyOUlfMm5PZ0ZqNHBTcTZ6UHVVc3o5eXEzV2hyMUVzetIBeEFVX3lxTE9FanUxM1ZZZ3JGS09ZdXJCWWV2NmtJQi1qRHM0R01kRExaTGJnT2hxSWstNUtRM3Q2N2N4QVhSbnZ5Q0ZxeEJvOF8wemlySkV4N1IteEF4X1ZJcXFsenJZWloySEhRb1JfUXctQjByV00tN1hBeldKUA?oc=5",
-              "published_at": "2026-12-04T06:58:56Z",
-              "headline": "박성온, 오늘 첫 미니앨범 '성온' 발매…안성훈과 타이틀곡 공동 작사"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52TVVMaXdjZ3l0Q0FDNDNDZy1HbUg4RHdFazVVV0NHSU9NdmREM2xQLVdkUUpKRlhoWXM4U3BtbnRHSUVwYkY0cVkxaWNkY1J0OG83VTBwQ29McjAtWnBtR9IBYEFVX3lxTE52TVVMaXdjZ3l0Q0FDNDNDZy1HbUg4RHdFazVVV0NHSU9NdmREM2xQLVdkUUpKRlhoWXM4U3BtbnRHSUVwYkY0cVkxaWNkY1J0OG83VTBwQ29McjAtWnBtRw?oc=5",
-              "published_at": "2026-12-04T06:13:41Z",
-              "headline": "[가요소식] 박성온, 내일 첫 미니앨범 '성온' 발표"
-            },
-            {
-              "name": "문화일보",
-              "group": "munhwa.com",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BZU84NmpHNFUteGVoR0x1MzhXd3pXZE03UDBXUFVUVW5IdWNaZDR1bml6Nm94QkJUZEVxQ181WTJKbmR5OC1EMmo4RFBOdEY0?oc=5",
-              "published_at": "2026-12-04T01:39:32Z",
-              "headline": "박성온, 5일 첫 미니앨범 발표…안성훈과 협업"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        0,
-        3,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 29
-    },
-    {
-      "topic": {
-        "id": "33cb5f77483676260eec",
-        "category": "기술·과학",
-        "title": "LG전자, 스타트업·대학과 6만시간 범용 로봇 동작 데이터 생산",
-        "summary": "LG전자, 스타트업·대학과 6만시간 범용 로봇 동작 데이터 생산",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘LG전자, 스타트업·대학과 6만시간 범용 로봇 동작 데이터 생산’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
-        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-        "source": "연합뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYUUgtc0Y0dlZjbzdZR25rMnBLMkpVTmwyQWtrWVJIZGVHTUN5dFZhbjRFSExQRFJOOWJjSno5MWlKVjUwck5IRlR0blZRM3VzalJpOU1FbG0yemVoV0UzUNIBYEFVX3lxTFBYUUgtc0Y0dlZjbzdZR25rMnBLMkpVTmwyQWtrWVJIZGVHTUN5dFZhbjRFSExQRFJOOWJjSno5MWlKVjUwck5IRlR0blZRM3VzalJpOU1FbG0yemVoV0UzUA?oc=5",
-        "published_at": "2026-12-03T00:30:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 3.1,
-          "first_report_at": "2026-12-03T00:30:00Z",
-          "last_report_at": "2026-12-03T03:34:30Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYUUgtc0Y0dlZjbzdZR25rMnBLMkpVTmwyQWtrWVJIZGVHTUN5dFZhbjRFSExQRFJOOWJjSno5MWlKVjUwck5IRlR0blZRM3VzalJpOU1FbG0yemVoV0UzUNIBYEFVX3lxTFBYUUgtc0Y0dlZjbzdZR25rMnBLMkpVTmwyQWtrWVJIZGVHTUN5dFZhbjRFSExQRFJOOWJjSno5MWlKVjUwck5IRlR0blZRM3VzalJpOU1FbG0yemVoV0UzUA?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WYnFiRWZJNHp2WWtOM1cwZFZxLTRTcDNRV1BXNjBrSS0yQlJPLXZJdUlUeVczaC1jSDB2QVp6Y09PbS04SElWaGlEdzk2Zw?oc=5",
-          "sources": [
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WYnFiRWZJNHp2WWtOM1cwZFZxLTRTcDNRV1BXNjBrSS0yQlJPLXZJdUlUeVczaC1jSDB2QVp6Y09PbS04SElWaGlEdzk2Zw?oc=5",
-              "published_at": "2026-12-03T03:34:30Z",
-              "headline": "\"로봇 상용화 지원사격\"…LG전자 6만시간 개방·정부 전주기 전략 시동"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWm81d3RwUjJsQnJ3QXhsYTM1cVVnakN6TW9Cb2FITUcteVpMcnU3Qm1oSWxpS0ZiWjVEaWNLVFVUeGRieHJOYl9WWUQ3QXJUWWdiNXpIZEVjdEdNNkJRVXlfb3dyR0psQzlpMDVGc2FFV1VuSWwta1FnWmF4QS1EczFIRl90UURRdHMxZGNRNA?oc=5",
-              "published_at": "2026-12-03T01:18:00Z",
-              "headline": "LG전자, 스타트업·대학과 로봇 학습데이터 6만시간 만든다"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYUUgtc0Y0dlZjbzdZR25rMnBLMkpVTmwyQWtrWVJIZGVHTUN5dFZhbjRFSExQRFJOOWJjSno5MWlKVjUwck5IRlR0blZRM3VzalJpOU1FbG0yemVoV0UzUNIBYEFVX3lxTFBYUUgtc0Y0dlZjbzdZR25rMnBLMkpVTmwyQWtrWVJIZGVHTUN5dFZhbjRFSExQRFJOOWJjSno5MWlKVjUwck5IRlR0blZRM3VzalJpOU1FbG0yemVoV0UzUA?oc=5",
-              "published_at": "2026-12-03T00:30:00Z",
-              "headline": "LG전자, 스타트업·대학과 6만시간 범용 로봇 동작 데이터 생산"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        3,
-        0,
         0
       ],
       "tracking_hours": 0.0,
