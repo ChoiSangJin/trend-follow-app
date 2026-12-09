@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-08T18:16:38.692156Z",
-  "tracking_started_at": "2026-12-05T20:26:26.320538Z",
+  "updated_at": "2026-12-09T03:47:24.649180Z",
+  "tracking_started_at": "2026-12-06T07:26:36.411429Z",
   "snapshot_count": 6,
   "cards": [
     {
@@ -11,7 +11,7 @@
         "category": "스포츠",
         "title": "‘골프 여제’ 박인비 세계 골프 명예의 전당 입성",
         "summary": "‘골프 여제’ 박인비 세계 골프 명예의 전당 입성",
-        "why_now": "수집 범위에서 관련 보도 20개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 17시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 23개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 23시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘‘골프 여제’ 박인비 세계 골프 명예의 전당 입성’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "국민일보",
@@ -20,13 +20,27 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 8,
-          "report_count": 20,
-          "span_hours": 17.6,
+          "report_count": 23,
+          "span_hours": 23.9,
           "first_report_at": "2026-12-07T23:01:21Z",
-          "last_report_at": "2026-12-08T16:36:02Z",
+          "last_report_at": "2026-12-08T22:54:50Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zOXc3dHJFMUg5TVZiXzVnNUp6cWw4cnBuRHBaZm01MW9nY0lUR2xRcWxPNXZrNlhfc09ydmJVSXE0V3d1R0N5djVQTFd3enRvdXc?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pUm9IeWx2U2xuNGdkNkNwSDBCZmp4WVl4Z3o4ZTAyaE9fT182cFNmWEo4aVQ5WXJDdkpoenFLd2E2TkpGZU5WM1JCaFNmWWJfUlNyRW5KQVBJeXJOWGQ0WXhreDRHeW5vdUV0R3RBUQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjk1WE9fNUFvSm1odlNoTHpjb1Q5YXY3RzFmUTU0a0V3RG1GM2lwNEg4UmJ5Tl9QM0RDSDktekNzMEdFRU5wNi1Yc0J6Tm5DRGIwVmRlNVl2eDMtM0E3TndSODZVZXJzV0RCMkEtVnY2LUl0NjV1eGxyeWJxMk1PeWdaamFSMEtuNDRHOVNCVQ?oc=5",
           "sources": [
+            {
+              "name": "news.sbs.co.kr",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjk1WE9fNUFvSm1odlNoTHpjb1Q5YXY3RzFmUTU0a0V3RG1GM2lwNEg4UmJ5Tl9QM0RDSDktekNzMEdFRU5wNi1Yc0J6Tm5DRGIwVmRlNVl2eDMtM0E3TndSODZVZXJzV0RCMkEtVnY2LUl0NjV1eGxyeWJxMk1PeWdaamFSMEtuNDRHOVNCVQ?oc=5",
+              "published_at": "2026-12-08T22:54:50Z",
+              "headline": "살아있는 전설 박인비, 세계 골프 '명예의 전당' 입성"
+            },
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BSW9JU3duUHZaWDhQemgyZnFMMzFtSGNraG94VGZETGlzVnpzb2hiVVB2dXlkSk1pVmZaMzlUWFhiTjB3QTVRcm1fUTJuX1pzemFHVlN3X3BlY2dUWE5xR1gwOG5YX1pNT0lMcHhDMVJTNDZW0gFmQVVfeXFMUElIcm9XeTVCVC1sV3FYU1dwLVlFSS1MMV9SVGNRLTYwX0c2TkszSVdMZDJwQTFuNmlTcEx2b25TUXJPU2FLNE1ienRweFZJMmVvNFR4THZidEZkOXdMN2JhcEVzZFFB?oc=5",
+              "published_at": "2026-12-08T19:30:00Z",
+              "headline": "‘여제’ 박인비, 세계 골프 명예의 전당 이름 올려"
+            },
             {
               "name": "서울신문",
               "group": "seoul.co.kr",
@@ -51,7 +65,7 @@
             {
               "name": "KBS 뉴스",
               "group": "kbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zdXoxcnBJU2drOEpsa3VtV0ZDTGxPd2ljQlRTRDdKVTczQUs4d0hBZF9JdEhOZDBVdHNpaUlVamZjdDFSVkpldW5vWG9jOTNLZ3hqMTc4R2lzbU9nRktxbnc4MzY3Zw?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvZTc1SjV3X3JMSHhzOW1yZ0owOGlYdGFKaHNCWXptRnVzRFl3WEd4RGV3Vzd4UE9CRGttMXI3Si0yTXk1aUlSNFRVMTJsUDB5WWpLNUpxZ184NTQ?oc=5",
               "published_at": "2026-12-08T12:57:00Z",
               "headline": "골프 여제 박인비, 명예의 전당 입회"
             },
@@ -68,29 +82,15 @@
               "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90cnlrdUhZLXFVaW9YRDhXWE8zQ2VJWWxsSDZWZy1KS0ZlNEtZWEZ3c2xxNFA3eUlhOVlaZGU0bkszcEZoWmRaNGlJR2dQeHB0MlVJMDd1ZDgwNGhqMTlxaGZ6WVdlV19RNFhOQm530gFzQVVfeXFMUDliSHJKek40OXhMOGRmN3VnTmZoVVhJc2Q3QW5QS2RRWWktQXpKSHZWUTVQbUlTZlFwdW05Q254bjRxYWdobjY0TGZ5cGdMc0pZa18wR0JiRk1iNkFmaEdkeDg3dTViNDl3OFZWZ1VQcFNlaw?oc=5",
               "published_at": "2026-12-08T06:15:00Z",
               "headline": "'골프 여제' 박인비, 39번째 생일에 '세계 골프 명예의 전당' 이름 새긴다"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HMEFDUkVoWG5Id0JuMkY4X3R3SWNmLWg1YVgxVGphdFJrbUVGdlY5U212ckVrcFREbXhPbWZvZ21NQlVBdTJhX0t5R1MwN1l1Q3hRcjh4NmM5ZU3SAWBBVV95cUxPVlVPTmkxSk13RHVQTjZsLUJvVFVHak16VHRKUl9jQ2NyWHpxWVRpWm1FbUpCUW1OWURVekdBLXRBTjV1bUJnQVpRY1pmU2F2TVc1bkFWWVNLVFE5ZG96aWk?oc=5",
-              "published_at": "2026-12-08T03:00:27Z",
-              "headline": "'골든 커리어 그랜드슬램' 박인비, 세계 골프 명예의 전당 입회"
-            },
-            {
-              "name": "한겨레",
-              "group": "hani.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mTHV6QmdQSTF2RmNaUlJwOFF6eHV2RlcydFBMeEMzdmJDMGxBTjF4cVA3WHEwSGZ6T2RiTHpkdmRpMXVkUjA2NzR0cXZpS2JRRld1SEhQZUhrUWNrLTVhZGhn?oc=5",
-              "published_at": "2026-12-08T02:41:00Z",
-              "headline": "박인비, 2027 세계 골프 명예의 전당 입회…내년 7월 헌액식"
             }
           ]
         }
       },
-      "source_groups": 14,
+      "source_groups": 15,
       "daily_sources": [
         0,
-        0,
-        14
+        10,
+        8
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
@@ -333,6 +333,85 @@
       "source_groups": 6,
       "daily_sources": [
         0,
+        3,
+        3
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 4
+    },
+    {
+      "topic": {
+        "id": "46e0ca4e3f441b963d64",
+        "category": "스포츠",
+        "title": "KBO 골든글러브 영예의 수상자들",
+        "summary": "KBO 골든글러브 영예의 수상자들",
+        "why_now": "수집 범위에서 관련 보도 17개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 24시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘KBO 골든글러브 영예의 수상자들’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "연합뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZ1FXU2o2TWs2eVFJYkJCOWtVWk9Bd2tIU2pKeTUyU1lxbkxicVc2WmpnUmNnVFBRdHUtNko0QU1BMTVMb01nQ2lGX0VqMENqZm01SWNCRzQwU0XSAWBBVV95cUxQaGlMbUlmLWFuLWYzNW10R1NxU01nVzJSUFU2emhhMktHbFlhYk5VdC1NT1d4SXZyTHhVWURsckVzRVZMd0FRc1ZDRmZDS1dYWFAzWVhNTWNJb1BfZUZHWGk?oc=5",
+        "published_at": "2026-12-08T10:11:22Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 6,
+          "report_count": 17,
+          "span_hours": 24.1,
+          "first_report_at": "2026-12-08T00:35:03Z",
+          "last_report_at": "2026-12-09T00:40:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5b2NqSWhMTlNmQjlURE1VMzlTeGxLTnVvTkFqVE5FdnFhY0pHS0sxOVNmZnAzRFhqMnladFM0SnRhT1NyeThFMDdBNVd5MGptQ20tRUtseXY5Z0lSS0k4LUZ5dnFZb2hQYkxHSUtQVHU?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMU1ZZFZTdjkwX1BpYVhmY0F4UW1leWZqNWpJMHVXaWZZV2xZUWtDVXhpTWpackZYSER3LVFjUXd1Z09BV29xbU94Q1NRU09TM0J5R0s4NllOUDhMZWt3S29FUUdnZTl0Z1I2YXA2d3V6SGhyM18zaFplRnJwaG5lMWJwMXYzd9IBmgFBVV95cUxNXzhLdUF5TkNxSXhiVmphbVVDNm82Tl9odDIwZHl0YUYxcFBOVlk5YzJ6Z2M0TktlX1hTRXJUQkhmMFJ1aDJEYlZld2p4ZFNINFJnbjJHeXN2Y1lvSUd4QVMtWWFDSlhkYm1uN3FXWGlxUzY5YnVrSjFNRWZjRVllVVc3cGdneXhybTFuSzEwUGwwbGZSY3dnRWRn?oc=5",
+          "sources": [
+            {
+              "name": "Chosunbiz",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMU1ZZFZTdjkwX1BpYVhmY0F4UW1leWZqNWpJMHVXaWZZV2xZUWtDVXhpTWpackZYSER3LVFjUXd1Z09BV29xbU94Q1NRU09TM0J5R0s4NllOUDhMZWt3S29FUUdnZTl0Z1I2YXA2d3V6SGhyM18zaFplRnJwaG5lMWJwMXYzd9IBmgFBVV95cUxNXzhLdUF5TkNxSXhiVmphbVVDNm82Tl9odDIwZHl0YUYxcFBOVlk5YzJ6Z2M0TktlX1hTRXJUQkhmMFJ1aDJEYlZld2p4ZFNINFJnbjJHeXN2Y1lvSUd4QVMtWWFDSlhkYm1uN3FXWGlxUzY5YnVrSjFNRWZjRVllVVc3cGdneXhybTFuSzEwUGwwbGZSY3dnRWRn?oc=5",
+              "published_at": "2026-12-09T00:40:00Z",
+              "headline": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원"
+            },
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wNEdTTDdLVzdqeV9iUnRCQk12bk5KcEtTbnJnWUV5SzVaZGgtSXEwSUtqRmwtUDRjQUJYU2pRZjZ0REF0Y3U4SExvZw?oc=5",
+              "published_at": "2026-12-08T11:36:07Z",
+              "headline": "2026년 KBO 골든글러브 영광의 주역들"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZ1FXU2o2TWs2eVFJYkJCOWtVWk9Bd2tIU2pKeTUyU1lxbkxicVc2WmpnUmNnVFBRdHUtNko0QU1BMTVMb01nQ2lGX0VqMENqZm01SWNCRzQwU0XSAWBBVV95cUxQaGlMbUlmLWFuLWYzNW10R1NxU01nVzJSUFU2emhhMktHbFlhYk5VdC1NT1d4SXZyTHhVWURsckVzRVZMd0FRc1ZDRmZDS1dYWFAzWVhNTWNJb1BfZUZHWGk?oc=5",
+              "published_at": "2026-12-08T10:11:22Z",
+              "headline": "KBO 골든글러브 영예의 수상자들"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NWm9RNVZ5S0QwcHN0dnJaMVpsOVBGTGl5MURHSUpPSDNPcXJwQXBucW5IVGJfVEhJcGN4TnotZWZIcUFYUU5tOE9WampRWFctcHBLcV9TRDRGVkhfQlZJbw?oc=5",
+              "published_at": "2026-12-08T10:01:55Z",
+              "headline": "KBO 골든글러브 시상식 수상자들"
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GRTNxWmZfTTJid29GdGI2dWpDWFRyS3g1eTIyZW9zUVRUQVhsQXVZb2xYOXVhSEV2bTBNZWFYMHUyMnZFem52TWE5MmRQQ1dSbTVzUkJjU2psc1VOdEoyWUZ3YzE5X1U1bEHSAW9BVV95cUxOaG9wa0pmd1UyR0JhQ1loaWVfSGwxXzF4N1VpMnhGM19LbTBnS2JEY2c2OU5Kc0xJUUc4LVNEVzhUbktoc0tUaGFRcHI5YkZRb2hOSElwcDFYZlRubUdkdVFhQ2g0NVppakRQcVMtSk0?oc=5",
+              "published_at": "2026-12-08T09:58:00Z",
+              "headline": "[사진]기념촬영 갖는 2026 KBO 골든글러브 영광의 얼굴들"
+            },
+            {
+              "name": "SPOTV NEWS",
+              "group": "spotvnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5b2NqSWhMTlNmQjlURE1VMzlTeGxLTnVvTkFqVE5FdnFhY0pHS0sxOVNmZnAzRFhqMnladFM0SnRhT1NyeThFMDdBNVd5MGptQ20tRUtseXY5Z0lSS0k4LUZ5dnFZb2hQYkxHSUtQVHU?oc=5",
+              "published_at": "2026-12-08T00:35:03Z",
+              "headline": "김도영 '99.4%' 양의지 넘을 수 있을까…KBO 골든글러브 투표 결과, 드디어 공개"
+            }
+          ]
+        }
+      },
+      "source_groups": 6,
+      "daily_sources": [
+        0,
         1,
         5
       ],
@@ -340,7 +419,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 4
+      "rank": 5
     },
     {
       "topic": {
@@ -411,15 +490,15 @@
       },
       "source_groups": 6,
       "daily_sources": [
-        0,
-        6,
+        2,
+        4,
         0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 5
+      "rank": 6
     },
     {
       "topic": {
@@ -498,79 +577,79 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 6
+      "rank": 7
     },
     {
       "topic": {
-        "id": "ad5f32b385c9c14d02a3",
+        "id": "21a864aa223e8552fd56",
         "category": "스포츠",
-        "title": "대구시, 대구FC K리그1 승격 맞춰 ‘iM뱅크파크’ 시설 개선 한다",
-        "summary": "대구시, 대구FC K리그1 승격 맞춰 ‘iM뱅크파크’ 시설 개선 한다",
-        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 49시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘대구시, 대구FC K리그1 승격 맞춰 ‘iM뱅크파크’ 시설 개선 한다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약",
+        "summary": "프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약",
+        "why_now": "수집 범위에서 관련 보도 15개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 58시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "서울신문",
-        "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yWWRyY2RBeWpod0xuWFZzLUJFTDVtMGlad1Bkd09JVWpIbEtRWmh2MWpHRXNpVnltbHNZaWY1YjRWWlpMbGpKQ25VZ2FibTl1bV9uR1lSSGctanBCQm9wTk5Kc2tuaHo3bDFqOA?oc=5",
-        "published_at": "2026-12-08T01:45:44Z",
+        "source": "MBC 뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fZ2hlOGRzelU2N3I5RG1vRGs3eG9sdExUbHczeEx2SkdwSVRjMVhWa0ttQ25Uc2szekdzT0tLamJGYnN2SGs3ZVBoS0liMW9TdGhER2VfNkNpcjhMMWFqUWdIM1dzV1MyRlBLWVZ1aGNOUllwMlHSAXZBVV95cUxQMHp4NUxTYmpMYWFzQ1hQLUVWN1NNYzRJWUF2U0tQaEI5MTdJRWc3NXJBbDhRRE1UWlNReVQ2cmp6NWI3RmNpNVZMYWdRUW9WNXctYkFvQ2VDampCbWg2TXc4Vm1xcDFxQ1lTUlg5eVRhcGoteERB?oc=5",
+        "published_at": "2026-12-08T01:52:46Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 5,
-          "report_count": 9,
-          "span_hours": 49.0,
-          "first_report_at": "2026-12-06T00:46:07Z",
-          "last_report_at": "2026-12-08T01:45:44Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93UG9UM3FIejZZWGh6ZWNpSGgyaUMxLTc0dUJnMHpqRURHXzJKc1c5LWxpYlItWlRQd0EyZXRFVERNVE9KTy15TmFDYVpLenJ6RFJ1SFRwVmtTTUnSAWBBVV95cUxOODVabV96bG1qaTdXVGtrZHVCSjFvRU80cjdQdVU2Vkg2MFlUVFBmYVFmU1E5RzFTLVFSb0p1UV9fWlFQbDJtM0FzTmdTZ2xacUZCamZ5WTFTT1lMVlJicmM?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yWWRyY2RBeWpod0xuWFZzLUJFTDVtMGlad1Bkd09JVWpIbEtRWmh2MWpHRXNpVnltbHNZaWY1YjRWWlpMbGpKQ25VZ2FibTl1bV9uR1lSSGctanBCQm9wTk5Kc2tuaHo3bDFqOA?oc=5",
+          "report_count": 15,
+          "span_hours": 58.3,
+          "first_report_at": "2026-12-06T04:07:00Z",
+          "last_report_at": "2026-12-08T14:23:22Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGNTFTSFJYYmw3UmV1bkZlNzU2QUJrOTM1dmtVTmZaSzdJcjhrcFU0MnNiUlBacXJiREJCR2VXWHBhWU5DZUlVcmRiX3BhYlpod0I0eTdsdXdSSFU?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWStIBYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWSg?oc=5",
           "sources": [
             {
-              "name": "서울신문",
-              "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yWWRyY2RBeWpod0xuWFZzLUJFTDVtMGlad1Bkd09JVWpIbEtRWmh2MWpHRXNpVnltbHNZaWY1YjRWWlpMbGpKQ25VZ2FibTl1bV9uR1lSSGctanBCQm9wTk5Kc2tuaHo3bDFqOA?oc=5",
-              "published_at": "2026-12-08T01:45:44Z",
-              "headline": "대구시, 대구FC K리그1 승격 맞춰 ‘iM뱅크파크’ 시설 개선 한다"
-            },
-            {
-              "name": "노컷뉴스",
-              "group": "nocutnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGbDlpRWx6TGt6ZWV3djdCRWxVSTZMWDN4aE1uMHJLdGNmbmQ3V01INzdrSUMyWDJxVVg4WnUwdjB2WGhXV01TMVp2QWpLbjhBSHc?oc=5",
-              "published_at": "2026-12-07T23:44:44Z",
-              "headline": "\"대구FC K리그1 승격 축하\" 대구시, iM뱅크파크 시설 개선 추진"
-            },
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFUWNqMW9jeFhWR21uVWV6ZC1GQ3FJa1ZFeGpjdDFUNGstdHctOE1OWmNYSU5NcExKWmVvVFRGd004ZlhBWmdyMUdMQVQxSW03aFg0cUl2cktXUQ?oc=5",
-              "published_at": "2026-12-07T07:02:15Z",
-              "headline": "대구FC, K리그1 승격...대구시, 경기장 관람 환경 개선 나선다"
-            },
-            {
               "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iVFlBN0VzOGxGQmdibFJFVThJeXVuenVmTjNyZ09xT1lkV2dKeWFjQU95cnhuMXhwZkZEMy1QWkFzbk9jQXRNcFgybW9yckppT1hHblphN0ZLb0k?oc=5",
-              "published_at": "2026-12-06T06:16:35Z",
-              "headline": "대구시, K리그1 승격 대구FC 지원 강화한다"
+              "group": "fnnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWStIBYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWSg?oc=5",
+              "published_at": "2026-12-08T14:23:22Z",
+              "headline": "프로야구 삼성, 내야수 전병우와 계약…4년 최대 총액 14억"
             },
             {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wbEpJVkRXZWc3ZmJ6c25zbWZSSFl0R0V1Nnlic0M5RUNTMzBQdk12eTlrQzAwVmo1aHl3ZDVlcmxlVFpWQUdQdWxHdHlsMDE0YWFOMXVFcUhOZ1BDRl8zc1E1cHMzUzhvLWwtbkV30gFzQVVfeXFMTnVRck8zUzJGcGNkclBBSzZzOW05akpLdWFyQktja01wanFlUDQ1eVhFS3hzLTVhTVc1X3hLN0dOMkV6WFcyZG5Bd2NOQjZEVDA4NGp2bTYxWE9STFpTWjF2ZnpCYlpsRGNaSHMxYlB3UUVaTQ?oc=5",
-              "published_at": "2026-12-06T01:20:00Z",
-              "headline": "야구 이어 축구도 경사 난 달구벌… 대구, 강등 1년 만에 K리그1 복귀"
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fZ2hlOGRzelU2N3I5RG1vRGs3eG9sdExUbHczeEx2SkdwSVRjMVhWa0ttQ25Uc2szekdzT0tLamJGYnN2SGs3ZVBoS0liMW9TdGhER2VfNkNpcjhMMWFqUWdIM1dzV1MyRlBLWVZ1aGNOUllwMlHSAXZBVV95cUxQMHp4NUxTYmpMYWFzQ1hQLUVWN1NNYzRJWUF2U0tQaEI5MTdJRWc3NXJBbDhRRE1UWlNReVQ2cmp6NWI3RmNpNVZMYWdRUW9WNXctYkFvQ2VDampCbWg2TXc4Vm1xcDFxQ1lTUlg5eVRhcGoteERB?oc=5",
+              "published_at": "2026-12-08T01:52:46Z",
+              "headline": "프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약"
+            },
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ0dqRlAtdzZ1SVN1OU83enpoNDcyT0xOWGRwdUlTb3JsMy1NZGF3RjNocUxlX09XQmtuX3RWT0dyNGk2UEZ3MTJKdmljS0lHT213QlA0bC1EVjYxVDRVaUdfUkpRVmJkSjFaNDhfTFpnVmVlZTZKajduZnNDS1pJd1dxNA?oc=5",
+              "published_at": "2026-12-08T01:46:32Z",
+              "headline": "프로야구 삼성 전병우, 4년 최대 14억원에 잔류"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbDJ2amhKRkV6WXFtbzZnUUFYQzI0MVIyM2JxaV9IbjJyZkNCeDFFYmdzdjlUci02ZGJwbHEtd2REQ0xwc1lkTUZERWhxcGpwQU1qSkhtYmtHRDJUZWx3U9IBeEFVX3lxTE1wV3lwRDRNeVY5R0NyY1dJUl93LUZPcktrMW5SWHBJTTg0MDZMdk03NnJKYkZCS2NlcWhRbmdLUWJnRmQzb1FtOVpnZkZFc2NhejFWV3ZHSkI1cnJHT09JZnVIUmJpSnhPQWhHOFZmNFpUdDNzazhNdw?oc=5",
+              "published_at": "2026-12-08T01:43:48Z",
+              "headline": "프로야구 삼성, 내부 FA 전병우 잡았다…4년 최대 14억원에 계약"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGNTFTSFJYYmw3UmV1bkZlNzU2QUJrOTM1dmtVTmZaSzdJcjhrcFU0MnNiUlBacXJiREJCR2VXWHBhWU5DZUlVcmRiX3BhYlpod0I0eTdsdXdSSFU?oc=5",
+              "published_at": "2026-12-06T04:07:00Z",
+              "headline": "프로야구 삼성, FA 투수 원태인과 4년 총액 195억원에 계약"
             }
           ]
         }
       },
       "source_groups": 5,
       "daily_sources": [
-        3,
         1,
-        2
+        4,
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 7
+      "rank": 8
     },
     {
       "topic": {
@@ -642,79 +721,79 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 8
+      "rank": 9
     },
     {
       "topic": {
-        "id": "3ab5c942cf6da73b8364",
-        "category": "스포츠",
-        "title": "FA 최대어 원태인, 삼성과 4년 총액 195억원 계약…KBO 투수 최고액(종합)",
-        "summary": "FA 최대어 원태인, 삼성과 4년 총액 195억원 계약…KBO 투수 최고액(종합)",
-        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 14시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘FA 최대어 원태인, 삼성과 4년 총액 195억원 계약…KBO 투수 최고액(종합)’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "뉴시스",
-        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yemdwdDNaczRDUkx5VThsdml3dnBQYUM4OXdQRG1IOFVDT1lJYlhTWXhoWHBBUHZWSktlZWZzRjQ3RW5KYll1WXhkcEo0bF94T0djYWlERC1CRGNxTXEtQtIBeEFVX3lxTE52TDh4VVdRdzd5UnkyT0VJTnZMWlFMaVN6Ml9MZ2Z2RFQ0STJNejRtd0pnYkh2QV90M2p4R0hybldSeFhrSHVsV09YdGJGdHFjaFowR1RsMXFPLXlzU2VmdExvdmxtUThxbExYbzBVaXhZZFhUUFphOA?oc=5",
-        "published_at": "2026-12-06T02:10:45Z",
+        "id": "5d7ced39887be0c5b921",
+        "category": "문화·예술",
+        "title": "한국문화예술위, 신임 예술극장장에 조형준·미술관장에 김지연 임명",
+        "summary": "한국문화예술위, 신임 예술극장장에 조형준·미술관장에 김지연 임명",
+        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 12시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘한국문화예술위, 신임 예술극장장에 조형준·미술관장에 김지연 임명’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "한국경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GN2tfV3JxRkZBeGs3MzM4Y3ZrN2NSV05IbmN5blpoc3p4YXFLY2cybzNKTkIwWDVaS3ZydGZWQXVBNm43bkJNLVIwczlPeGlKcEZ3M0RXNWFDZw?oc=5",
+        "published_at": "2026-12-08T06:49:58Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 5,
-          "report_count": 6,
-          "span_hours": 14.8,
-          "first_report_at": "2026-12-06T00:24:28Z",
-          "last_report_at": "2026-12-06T15:10:03Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Yd0tkbWk3NHUtczQ1dUI4VkdQMGp2VmRDVFJydHZETkZlSXJDdU5fZzZvZFF6MDFsVHZ0dWE5aFdQVDFzRVBjb0FLWGdheXRfUGtkY3VpclZiSTF5Y0ZQX9IBeEFVX3lxTE8wVmV5Ql92bTNYX0IwNlkyRjJsUnF1VVdCaDRLc3pJU1VCdXVCb05OWHIxQ2ZvTWtRc2ExVGNKNnkxWGJWb1J0M1JqcU9VWGwxaVZBc0JyM2hheVFySE5nOEZMX1h6ZmpiT1dpV3NqdUNmZ3FiTGNuRQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN1JEVVRVVGs3ZloxTFl2elkxMjc0SUxwTy1qaVRuQmtQdkUySkJXMjAxQ3RVWXRBTUp3RHJBMVBVSE1UQ0l1bi1rYjZYT09IbzRLTlkyWjBwTmZRdDhMRjJNTlB0a2pJOVNITVdVLVJLUVhBMDZNUkRic1BRdHZINg?oc=5",
+          "report_count": 8,
+          "span_hours": 12.0,
+          "first_report_at": "2026-12-08T04:38:11Z",
+          "last_report_at": "2026-12-08T16:35:32Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41cWNVdXVWZm1oV1FoQlFFNGlURDlSN2FuVW9xWlVzTXlwUnB5LUxGaFJMWnVGZUk4S2JyTFRUSFAzdWd0RVlld0RUVksxdlVLci1xY0VNWXZaQQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zRldHY29XX01TLXJOMTMtRXVfZllweHd4VTBQenI1SVpacVFCN1lKSS1sS2VrUnF0bTdQT2pQVXRfSF9VZjFwWFUyTGVUN3pEaTFTU1NIdlk2bS1aVkQ3TEFjbll3MzBBRUo4WjYwcjgzM0RIczhnNmJIUQ?oc=5",
           "sources": [
             {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN1JEVVRVVGs3ZloxTFl2elkxMjc0SUxwTy1qaVRuQmtQdkUySkJXMjAxQ3RVWXRBTUp3RHJBMVBVSE1UQ0l1bi1rYjZYT09IbzRLTlkyWjBwTmZRdDhMRjJNTlB0a2pJOVNITVdVLVJLUVhBMDZNUkRic1BRdHZINg?oc=5",
-              "published_at": "2026-12-06T15:10:03Z",
-              "headline": "'푸른 피 에이스' 원태인, 삼성 남는다…4년 195억 KBO 투수 역대 최고액"
+              "name": "서울신문",
+              "group": "fnnews.com",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zRldHY29XX01TLXJOMTMtRXVfZllweHd4VTBQenI1SVpacVFCN1lKSS1sS2VrUnF0bTdQT2pQVXRfSF9VZjFwWFUyTGVUN3pEaTFTU1NIdlk2bS1aVkQ3TEFjbll3MzBBRUo4WjYwcjgzM0RIczhnNmJIUQ?oc=5",
+              "published_at": "2026-12-08T16:35:32Z",
+              "headline": "아르코 예술극장장 조형준·미술관장 김지연"
             },
             {
-              "name": "SPOTV NEWS",
-              "group": "spotvnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qUnVsM215eDZLVGpBVlpWdVB3UVVwdlk3cjlfTFFzaUpyelBISHVwSzZwaWtrb1BaWEdKa1hrZXFDeWpCQ01vRjdsLXhxQWxiVmJKOGRoR3BVVV9sVnJRaHhhY2NDY0FBT1JucXBzbDU?oc=5",
-              "published_at": "2026-12-06T04:11:00Z",
-              "headline": "\"다른 팀 생각 없었다\" 원태인 195억 삼성 잔류! 구자욱 308억 제치고 KBO 연평균 신기록 썼다"
+              "name": "중앙일보",
+              "group": "joongang.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yUWNmb28zdWZvak4yREJEQmhySGR3Nl9SOXotNFNBTnFVZXNTS1VNdFBYU19mUGVIYWJYMmZJRENxMVdqTkhwd2pQU0UxNmFVTFlNbEV3?oc=5",
+              "published_at": "2026-12-08T06:57:56Z",
+              "headline": "한국문화예술위원회, 조형준 예술극장장, 김지연 미술관장 임명"
+            },
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GN2tfV3JxRkZBeGs3MzM4Y3ZrN2NSV05IbmN5blpoc3p4YXFLY2cybzNKTkIwWDVaS3ZydGZWQXVBNm43bkJNLVIwczlPeGlKcEZ3M0RXNWFDZw?oc=5",
+              "published_at": "2026-12-08T06:49:58Z",
+              "headline": "한국문화예술위, 신임 예술극장장에 조형준·미술관장에 김지연 임명"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDNDR4eGRlLWlaOXFFbVgwdTV2bEhZVS1QYnd5RFBqa0JCWUE4amE2LUNLSEhzNVYydFBsOTZid0h4SEswS2tLeEhSTmU2ZE1qTnRkZW1OYnN0VTZwZEZsdXA4dldUMVBGNGRGbkY3NGdmRjDSAXNBVV95cUxQQzQ0eHhkZS1pWjlxRW1YMHU1dmxIWVUtUGJ3eURQamtCQllBOGphNi1DS0hIczVWMnRQbDk2YndIeEhLMEtrS3hIUk5lNmRNak50ZGVtTmJzdFU2cGRGbHVwOHZXVDFQRjRkRm5GNzRnZkYw?oc=5",
+              "published_at": "2026-12-08T06:31:00Z",
+              "headline": "한국문화예술위, 조형준 예술극장장·김지연 미술관장 임명"
             },
             {
               "name": "뉴시스",
               "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yemdwdDNaczRDUkx5VThsdml3dnBQYUM4OXdQRG1IOFVDT1lJYlhTWXhoWHBBUHZWSktlZWZzRjQ3RW5KYll1WXhkcEo0bF94T0djYWlERC1CRGNxTXEtQtIBeEFVX3lxTE52TDh4VVdRdzd5UnkyT0VJTnZMWlFMaVN6Ml9MZ2Z2RFQ0STJNejRtd0pnYkh2QV90M2p4R0hybldSeFhrSHVsV09YdGJGdHFjaFowR1RsMXFPLXlzU2VmdExvdmxtUThxbExYbzBVaXhZZFhUUFphOA?oc=5",
-              "published_at": "2026-12-06T02:10:45Z",
-              "headline": "FA 최대어 원태인, 삼성과 4년 총액 195억원 계약…KBO 투수 최고액(종합)"
-            },
-            {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fbFM1YnV2SUhuY1VEZ2plV1lsUE5NdUNkQWdWczh1RXl4MXpuVlAyZzlicjRkT0FIdWQ4MzM3RHE1eFJpdjZhX05tNW14OHFoRWxzR2kyUHdEZXc3YjZtX0JFSUF3SXk0X1BrV1BsaXA3ZjhhQlHSAXZBVV95cUxPc3QzRHN3Y2VzU1hVVzlleEJhbEhoQzltRDliOEpMbk9KemxYdzVhZTJQSFpsZjVxWmdyVU8xVklPVXUzb3kwN2hySEp6YUJFMXFZV00xMmJzX1hXMTVidnBQdnNwZlpCR1hidkx6eDl3dURFMlhn?oc=5",
-              "published_at": "2026-12-06T02:03:40Z",
-              "headline": "프로야구 'FA 대어' 원태인, 삼성 잔류‥투수 역대 최고 '4년 195억'"
-            },
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00UmVkS3ZDQ3dvTFZXYVpsM1BNcDk3SUJtRFNNTWtIUmw4TkEyam5vVDlqYWJEMGN1ZU12Sk5wVE1NcUxtVmVFLVV4eVh2TzhJaVZkZ0ZwbXlNNXVqUW1xVjVMb3BYRHNLZmfSAW9BVV95cUxPa3BSVEdEX3RIMTBnY2NZaHhDTS1sMW9UblYzR3RNNkktYUxBcUYtdDJaQmlPQUZtRnF2eVhhZFNWdkQxMkc5MlI5OEYwaUtuQnNfQk1jNHR2cU5IemhlSy13TkZqR3M4UzdIR1ZtZ0U?oc=5",
-              "published_at": "2026-12-06T01:32:00Z",
-              "headline": "드디어 '원스테이' 오피셜 떴다! 원태인, 삼성과 4년 총액 195억 원 FA 계약→류현진 제치고 KBO 투수 최고 대우"
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0NDFqTkp0dG45aV9vZmstMUNlUWtpd2hlU2I4aEwxeERRb01NSmx5cDVNNktrSDlXQ3M0RDZkcDVVdHlZWWpQNEVhcExZX3gxWV9tdkdWYmpPREVJdmtOZNIBeEFVX3lxTFBsV0J1d1VrOFhtYjBQTzRNWkhSdmY0aHR0aHJ2OEF6aVRzV2UyNU1XQmFSc0RLaG52VkFoQi1LSnZabkZxOERTQlNOOW1kWnhORVE2NWprTUl1Um9pMGRzXzB4d3RFcXZHdE5TNy1iSlFWMjUzeGJqdw?oc=5",
+              "published_at": "2026-12-08T06:00:28Z",
+              "headline": "아르코미술관장에 김지연·예술극장장에 조형준 임명"
             }
           ]
         }
       },
       "source_groups": 5,
       "daily_sources": [
-        5,
         0,
-        0
+        0,
+        5
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 9
+      "rank": 10
     },
     {
       "topic": {
@@ -779,64 +858,129 @@
       "source_groups": 5,
       "daily_sources": [
         0,
-        0,
-        5
+        4,
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 10
+      "rank": 11
     },
     {
       "topic": {
-        "id": "2f0ebca0df12355bb851",
+        "id": "86f8d2ce53272c30156e",
         "category": "스포츠",
-        "title": "프로야구 삼성, 내야수 전병우와 계약…4년 최대 총액 14억",
-        "summary": "프로야구 삼성, 내야수 전병우와 계약…4년 최대 총액 14억",
-        "why_now": "수집 범위에서 관련 보도 19개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 60시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로야구 삼성, 내야수 전병우와 계약…4년 최대 총액 14억’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "손흥민, 10년 만의 '방출 위기'…물갈이 대상 되나→LAFC 美 프로무대 명장 영입→현지 매체 \"쏘니 역습 축구와는 맞지 않아\"",
+        "summary": "손흥민, 10년 만의 '방출 위기'…물갈이 대상 되나→LAFC 美 프로무대 명장 영입→현지 매체 \"쏘니 역습 축구와는 맞지 않아\"",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 69시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘손흥민, 10년 만의 '방출 위기'…물갈이 대상 되나→LAFC 美 프로무대 명장 영입→현지 매체 \"쏘니 역습 축구와는 맞지 않아\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "연합뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWStIBYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWSg?oc=5",
-        "published_at": "2026-12-08T14:23:22Z",
+        "source": "www.xportsnews.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0LWY4d3EwRTk5bmNqZGhxb29SaElIeW55NGdQMjVFQlRBWVVYQVhZLVlYYjdmazloU2JJMk9rTnViR25kYXY5WnFxVWtsdm9iaG1YWQ?oc=5",
+        "published_at": "2026-12-06T05:18:04Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 19,
-          "span_hours": 60.8,
-          "first_report_at": "2026-12-06T01:37:58Z",
-          "last_report_at": "2026-12-08T14:23:22Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15R2NTdUJUWEh2ajNfOWV3Rm85aURDU2NHUDNEVXhKMzhTdlRtNzNfVmtLbmhIMDY1NHpoS2dpUUlsYVpjSFZtV2p1cktZUnRoM1RWSDZFRXE1TE3SAWBBVV95cUxOcEhoZGZZaFZKRWRvcnlycnAtUjM0OFZKRFJWSERZNmh0MW9kYndSUWs1cFFGYjh6a0NhZ2dBRVBCN2ItT0hMZWdYTFNybHoyR2FZMFlGS3RvakNhTEItbkM?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWStIBYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWSg?oc=5",
+          "report_count": 6,
+          "span_hours": 69.1,
+          "first_report_at": "2026-12-06T05:18:04Z",
+          "last_report_at": "2026-12-09T02:24:33Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0LWY4d3EwRTk5bmNqZGhxb29SaElIeW55NGdQMjVFQlRBWVVYQVhZLVlYYjdmazloU2JJMk9rTnViR25kYXY5WnFxVWtsdm9iaG1YWQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5d2IyRGdxcUpNS19PMmN5TE9abkxUWkNCWXJ6Q1NEMUVlanVhM0l3Y0RGWmZEeUZZTmJtOVd6bGtCV1RNUHVuc3pqYkdhWGlEVlk3bmFOWXNMZVBESTlVaWVVaGJVOTVZVmdWZS1EM2c?oc=5",
           "sources": [
             {
-              "name": "연합뉴스",
-              "group": "fnnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWStIBYEFVX3lxTE5PNDhEX0Q4elQ3QzI4U3pleFFHYTJVOXI3OGw3RHhZTTBkc2VnX3BMcWsxQkVlckd5QXd6UDZ2dEI5VjhPeEwyamZUbjNucjhnLUNrTzM1ZjBNeEN3NndWSg?oc=5",
-              "published_at": "2026-12-08T14:23:22Z",
-              "headline": "프로야구 삼성, 내야수 전병우와 계약…4년 최대 총액 14억"
+              "name": "SPOTV NEWS",
+              "group": "spotvnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5d2IyRGdxcUpNS19PMmN5TE9abkxUWkNCWXJ6Q1NEMUVlanVhM0l3Y0RGWmZEeUZZTmJtOVd6bGtCV1RNUHVuc3pqYkdhWGlEVlk3bmFOWXNMZVBESTlVaWVVaGJVOTVZVmdWZS1EM2c?oc=5",
+              "published_at": "2026-12-09T02:24:33Z",
+              "headline": "\"34세 손흥민, 전방 압박할 수 있나\" LAFC 새 감독 밑에서 혹독한 전망…SON 침투는 여전히 공포, 나이 잊을 활동량 필요"
             },
             {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fZ2hlOGRzelU2N3I5RG1vRGs3eG9sdExUbHczeEx2SkdwSVRjMVhWa0ttQ25Uc2szekdzT0tLamJGYnN2SGs3ZVBoS0liMW9TdGhER2VfNkNpcjhMMWFqUWdIM1dzV1MyRlBLWVZ1aGNOUllwMlHSAXZBVV95cUxQMHp4NUxTYmpMYWFzQ1hQLUVWN1NNYzRJWUF2U0tQaEI5MTdJRWc3NXJBbDhRRE1UWlNReVQ2cmp6NWI3RmNpNVZMYWdRUW9WNXctYkFvQ2VDampCbWg2TXc4Vm1xcDFxQ1lTUlg5eVRhcGoteERB?oc=5",
-              "published_at": "2026-12-08T01:52:46Z",
-              "headline": "프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약"
-            },
-            {
-              "name": "조선일보",
+              "name": "스포츠조선",
               "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ0dqRlAtdzZ1SVN1OU83enpoNDcyT0xOWGRwdUlTb3JsMy1NZGF3RjNocUxlX09XQmtuX3RWT0dyNGk2UEZ3MTJKdmljS0lHT213QlA0bC1EVjYxVDRVaUdfUkpRVmJkSjFaNDhfTFpnVmVlZTZKajduZnNDS1pJd1dxNA?oc=5",
-              "published_at": "2026-12-08T01:46:32Z",
-              "headline": "프로야구 삼성 전병우, 4년 최대 14억원에 잔류"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XUWd3NlFFRmg4Z3NhRWhkSHo4b3I4LWlyRXJpN3R2dlY4MHBVMVJHbG01Q2kyYXZEaWpxTG5BVEhpQWl6QTlCNFp2QW9LaDBLSmxGZk1rbC13U1c2YVYwZkhJWHE1SUpVeW1JWlVyajJmUHBUcGR4WWl0QjZmZw?oc=5",
+              "published_at": "2026-12-08T16:14:27Z",
+              "headline": "[오피셜]깜짝 '공식발표', '韓 귀국 완료' 손흥민 방출 날벼락 대신 우승 도전...LAFC 더 강해진다, 분데스 출신 디렉터 선임, \"전문성 보탤 것\""
             },
             {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbDJ2amhKRkV6WXFtbzZnUUFYQzI0MVIyM2JxaV9IbjJyZkNCeDFFYmdzdjlUci02ZGJwbHEtd2REQ0xwc1lkTUZERWhxcGpwQU1qSkhtYmtHRDJUZWx3U9IBeEFVX3lxTE1wV3lwRDRNeVY5R0NyY1dJUl93LUZPcktrMW5SWHBJTTg0MDZMdk03NnJKYkZCS2NlcWhRbmdLUWJnRmQzb1FtOVpnZkZFc2NhejFWV3ZHSkI1cnJHT09JZnVIUmJpSnhPQWhHOFZmNFpUdDNzazhNdw?oc=5",
-              "published_at": "2026-12-08T01:43:48Z",
-              "headline": "프로야구 삼성, 내부 FA 전병우 잡았다…4년 최대 14억원에 계약"
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05MGFVMlg1c0d3S2Vsam1nMFZ4bzVZVjJNYjVFVkR6Z1NFWWE5a0QzckFEaFZBeXl4bVc3MWJ6X095U2NWQXFvbkNONE5OU2h5SmRjWFBRdGh5cUpLcE5TcERHONIBY0FVX3lxTE05MGFVMlg1c0d3S2Vsam1nMFZ4bzVZVjJNYjVFVkR6Z1NFWWE5a0QzckFEaFZBeXl4bVc3MWJ6X095U2NWQXFvbkNONE5OU2h5SmRjWFBRdGh5cUpLcE5TcERHOA?oc=5",
+              "published_at": "2026-12-06T08:15:00Z",
+              "headline": "손흥민은 무죄! “LAFC 단장이 책임져야 한다” 美 매체 지적 “두 슈퍼스타 뒷바침할 수 있는 팀이 필요해”"
+            },
+            {
+              "name": "www.xportsnews.com",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0LWY4d3EwRTk5bmNqZGhxb29SaElIeW55NGdQMjVFQlRBWVVYQVhZLVlYYjdmazloU2JJMk9rTnViR25kYXY5WnFxVWtsdm9iaG1YWQ?oc=5",
+              "published_at": "2026-12-06T05:18:04Z",
+              "headline": "손흥민, 10년 만의 '방출 위기'…물갈이 대상 되나→LAFC 美 프로무대 명장 영입→현지 매체 \"쏘니 역습 축구와는 맞지 않아\""
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        2,
+        1,
+        2
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 12
+    },
+    {
+      "topic": {
+        "id": "8265805101acf9ddb687",
+        "category": "스포츠",
+        "title": "\"대구FC K리그1 승격 축하\" 대구시, iM뱅크파크 시설 개선 추진",
+        "summary": "\"대구FC K리그1 승격 축하\" 대구시, iM뱅크파크 시설 개선 추진",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 43시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘\"대구FC K리그1 승격 축하\" 대구시, iM뱅크파크 시설 개선 추진’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "노컷뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGbDlpRWx6TGt6ZWV3djdCRWxVSTZMWDN4aE1uMHJLdGNmbmQ3V01INzdrSUMyWDJxVVg4WnUwdjB2WGhXV01TMVp2QWpLbjhBSHc?oc=5",
+        "published_at": "2026-12-07T23:44:44Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 6,
+          "span_hours": 43.5,
+          "first_report_at": "2026-12-06T06:16:35Z",
+          "last_report_at": "2026-12-08T01:45:44Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iVFlBN0VzOGxGQmdibFJFVThJeXVuenVmTjNyZ09xT1lkV2dKeWFjQU95cnhuMXhwZkZEMy1QWkFzbk9jQXRNcFgybW9yckppT1hHblphN0ZLb0k?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yWWRyY2RBeWpod0xuWFZzLUJFTDVtMGlad1Bkd09JVWpIbEtRWmh2MWpHRXNpVnltbHNZaWY1YjRWWlpMbGpKQ25VZ2FibTl1bV9uR1lSSGctanBCQm9wTk5Kc2tuaHo3bDFqOA?oc=5",
+          "sources": [
+            {
+              "name": "서울신문",
+              "group": "seoul.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yWWRyY2RBeWpod0xuWFZzLUJFTDVtMGlad1Bkd09JVWpIbEtRWmh2MWpHRXNpVnltbHNZaWY1YjRWWlpMbGpKQ25VZ2FibTl1bV9uR1lSSGctanBCQm9wTk5Kc2tuaHo3bDFqOA?oc=5",
+              "published_at": "2026-12-08T01:45:44Z",
+              "headline": "대구시, 대구FC K리그1 승격 맞춰 ‘iM뱅크파크’ 시설 개선 한다"
+            },
+            {
+              "name": "노컷뉴스",
+              "group": "nocutnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGbDlpRWx6TGt6ZWV3djdCRWxVSTZMWDN4aE1uMHJLdGNmbmQ3V01INzdrSUMyWDJxVVg4WnUwdjB2WGhXV01TMVp2QWpLbjhBSHc?oc=5",
+              "published_at": "2026-12-07T23:44:44Z",
+              "headline": "\"대구FC K리그1 승격 축하\" 대구시, iM뱅크파크 시설 개선 추진"
+            },
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFUWNqMW9jeFhWR21uVWV6ZC1GQ3FJa1ZFeGpjdDFUNGstdHctOE1OWmNYSU5NcExKWmVvVFRGd004ZlhBWmdyMUdMQVQxSW03aFg0cUl2cktXUQ?oc=5",
+              "published_at": "2026-12-07T07:02:15Z",
+              "headline": "대구FC, K리그1 승격...대구시, 경기장 관람 환경 개선 나선다"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iVFlBN0VzOGxGQmdibFJFVThJeXVuenVmTjNyZ09xT1lkV2dKeWFjQU95cnhuMXhwZkZEMy1QWkFzbk9jQXRNcFgybW9yckppT1hHblphN0ZLb0k?oc=5",
+              "published_at": "2026-12-06T06:16:35Z",
+              "headline": "대구시, K리그1 승격 대구FC 지원 강화한다"
             }
           ]
         }
@@ -845,13 +989,13 @@
       "daily_sources": [
         2,
         3,
-        4
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 11
+      "rank": 13
     },
     {
       "topic": {
@@ -916,7 +1060,137 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 12
+      "rank": 14
+    },
+    {
+      "topic": {
+        "id": "4e1aca86213c9eae9e7b",
+        "category": "스포츠",
+        "title": "신세계면세점, 제주항공과 맞손...골프멤버십 제휴",
+        "summary": "신세계면세점, 제주항공과 맞손...골프멤버십 제휴",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 19시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘신세계면세점, 제주항공과 맞손...골프멤버십 제휴’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "머니투데이",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZclIyRXNLT3hrNXhfUEVpVWVidDJfUlEwRGFFRDNyRVZOcTRyd0taOWlfUzlLMWZtNmtXU3A2RUtxVTJkSEtzT2ZtM0ZvclBocE8wSzNmQkJ2c2ZISFd2UExnZmppLVV2emfSAW9BVV95cUxOLXNTV1BlbDNuc2dEeWptMnota3pySDFoM01kWmJ2a0xXbWJKRDdTTS16UU83dE5mcTB3d05CWXZkd004TlFsNDVoVUw4WVZVcU9tMjNVYVQ2VGlSMzJnejEzaW5YX1E0a2lRblBvZ1E?oc=5",
+        "published_at": "2026-12-08T19:50:20Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 6,
+          "span_hours": 19.6,
+          "first_report_at": "2026-12-08T00:11:33Z",
+          "last_report_at": "2026-12-08T19:50:20Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ncUc0d3Y4TGFiXzVESDNHbWd6VTlxVG5mRkd1VTNSbzZLQmlFNzBqXzF1Wm4yaWRlcVlDWU14T25fSER1V25ndGdISDA5cDdDWDF2LVVEdTQ0R1JlUi1R?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZclIyRXNLT3hrNXhfUEVpVWVidDJfUlEwRGFFRDNyRVZOcTRyd0taOWlfUzlLMWZtNmtXU3A2RUtxVTJkSEtzT2ZtM0ZvclBocE8wSzNmQkJ2c2ZISFd2UExnZmppLVV2emfSAW9BVV95cUxOLXNTV1BlbDNuc2dEeWptMnota3pySDFoM01kWmJ2a0xXbWJKRDdTTS16UU83dE5mcTB3d05CWXZkd004TlFsNDVoVUw4WVZVcU9tMjNVYVQ2VGlSMzJnejEzaW5YX1E0a2lRblBvZ1E?oc=5",
+          "sources": [
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZclIyRXNLT3hrNXhfUEVpVWVidDJfUlEwRGFFRDNyRVZOcTRyd0taOWlfUzlLMWZtNmtXU3A2RUtxVTJkSEtzT2ZtM0ZvclBocE8wSzNmQkJ2c2ZISFd2UExnZmppLVV2emfSAW9BVV95cUxOLXNTV1BlbDNuc2dEeWptMnota3pySDFoM01kWmJ2a0xXbWJKRDdTTS16UU83dE5mcTB3d05CWXZkd004TlFsNDVoVUw4WVZVcU9tMjNVYVQ2VGlSMzJnejEzaW5YX1E0a2lRblBvZ1E?oc=5",
+              "published_at": "2026-12-08T19:50:20Z",
+              "headline": "신세계면세점, 제주항공과 맞손...골프멤버십 제휴"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "group": "fnnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HWnExRlRHX3l3VjY0aEFRRFprd3hEU3Yyd3F3ZHpXTlZ4VnlLRjQxQnc3RzNuenpxazBUR3h5YVc2RzJfXy1YOHBWWjg2MEhlZXdTTW5aMFZkdw?oc=5",
+              "published_at": "2026-12-08T05:36:20Z",
+              "headline": "해외 골프여행객 잡는다…신세계免, 제주항공 골프멤버십 제휴"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qMngzbHVhWjBJQlo2d2l1NDU3OEdlU3owRnZzdmlROGJaODh5U1B0SWZDUmg2LUZRcWNqbmtlM2ZWWnJabVJnUTlCWFZXSFNOWVBqN2hENFVwZlZ3aDVaZtIBYEFVX3lxTE1qMngzbHVhWjBJQlo2d2l1NDU3OEdlU3owRnZzdmlROGJaODh5U1B0SWZDUmg2LUZRcWNqbmtlM2ZWWnJabVJnUTlCWFZXSFNOWVBqN2hENFVwZlZ3aDVaZg?oc=5",
+              "published_at": "2026-12-08T00:43:04Z",
+              "headline": "신세계면세점, 제주항공과 골프멤버십 무료·할인 제휴"
+            },
+            {
+              "name": "지디넷코리아",
+              "group": "zdnet.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLcE1RakpPZEMxUGFsMXBwMzd5Z0dsa2dTY2w4Y1ZZazJFWjlCaDhtc1ZxajJyM2NQSVRPcW5kR2JJNHNUampMeEktOUt3STZFSWd1RUdn?oc=5",
+              "published_at": "2026-12-08T00:39:59Z",
+              "headline": "신세계면세점, 제주항공 골프멤버십 제휴…장비 수하물 혜택 더한다"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        0,
+        3,
+        2
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 15
+    },
+    {
+      "topic": {
+        "id": "cd6c95443ed4a0e2744c",
+        "category": "문화·예술",
+        "title": "국립현대미술관, '소망나무' 행사…아동 미술 심리치료 지원",
+        "summary": "국립현대미술관, '소망나무' 행사…아동 미술 심리치료 지원",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 17시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘국립현대미술관, '소망나무' 행사…아동 미술 심리치료 지원’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "연합뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SbHZpNFppMmhiQU1qbnBUUGs4OFdXZVpBZUtZaWlnTnNJNkJDZXFJdE9LbWl1am92dWtJS2hvRGdrbjhPa3FMUld3TXZmQlNTV24wa2ktUi1VeTTSAWBBVV95cUxOZGpXT24wWVJXWHVQZVJ0T0xObHZLbE5pYW5Ka3FVWHBKNHpuYkdaT3RJazFOaWcwbzc4V2d2Wno1Z29mZjczQmtzZzNEQTU0ck9BSHJ5czFHajlvaUVOUk4?oc=5",
+        "published_at": "2026-12-08T08:37:07Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 4,
+          "span_hours": 17.8,
+          "first_report_at": "2026-12-08T03:40:08Z",
+          "last_report_at": "2026-12-08T21:30:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85OVM3SENZWVphd3pvS2oyWDRWODZiNk54VzA5MHJpLXE3cDgteXNnVlVZU0VjaXFVU2NBcjhNdG1nYm1zQUFGV05ET3A2NHFCV2MwZkkwNFJnWE41NWFpLQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMUhTZnVWdEI1Sm1jR21Vd3AxRG9rOC05TG5ESnVEamNvZFlta25Rd24zVl9za2RVMERLY0NlY3ZHbjhKN1lSdUhLb01WVmtnZ0pxb0lLY0VKQQ?oc=5",
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "group": "fnnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMUhTZnVWdEI1Sm1jR21Vd3AxRG9rOC05TG5ESnVEamNvZFlta25Rd24zVl9za2RVMERLY0NlY3ZHbjhKN1lSdUhLb01WVmtnZ0pxb0lLY0VKQQ?oc=5",
+              "published_at": "2026-12-08T21:30:00Z",
+              "headline": "국립현대미술관에 '소망나무'…새해 소원 적고 아동 미술치료 후원"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SbHZpNFppMmhiQU1qbnBUUGs4OFdXZVpBZUtZaWlnTnNJNkJDZXFJdE9LbWl1am92dWtJS2hvRGdrbjhPa3FMUld3TXZmQlNTV24wa2ktUi1VeTTSAWBBVV95cUxOZGpXT24wWVJXWHVQZVJ0T0xObHZLbE5pYW5Ka3FVWHBKNHpuYkdaT3RJazFOaWcwbzc4V2d2Wno1Z29mZjczQmtzZzNEQTU0ck9BSHJ5czFHajlvaUVOUk4?oc=5",
+              "published_at": "2026-12-08T08:37:07Z",
+              "headline": "국립현대미술관, '소망나무' 행사…아동 미술 심리치료 지원"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JalBfOEJvWW5QR2tEdTlhdGN2N25KVlZadEl6WGZwbVdNTFAtN0xLb2hzTV9uaExHQ2s1Q1VQXzNnSlZUdnpYd3Jub3JLeUxXY3M5UXZqYTVfZndmMUV5LdIBeEFVX3lxTFBhTXQxaG56MTJJNmNJdVpBVU0wM0laMW5aSFVxMlhacnBVWWtyWWI3OHZJTXRuaXhkRkg3NjRvVldqT2xLdS05SnJ6a3JBcmVvdzlqblNaZWZxSVlNVmZneGctc3N6WXlvSWstU3VBNmhhQzZMci1oZQ?oc=5",
+              "published_at": "2026-12-08T05:53:56Z",
+              "headline": "국립현대미술관 '소망나무'…국내 시설아동 미술심리치료 지원"
+            },
+            {
+              "name": "아시아경제",
+              "group": "asiae.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85OVM3SENZWVphd3pvS2oyWDRWODZiNk54VzA5MHJpLXE3cDgteXNnVlVZU0VjaXFVU2NBcjhNdG1nYm1zQUFGV05ET3A2NHFCV2MwZkkwNFJnWE41NWFpLQ?oc=5",
+              "published_at": "2026-12-08T03:40:08Z",
+              "headline": "새해 소원 하나에 나눔을 더하다…국립현대미술관 '소망나무'"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        0,
+        1,
+        3
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 16
     },
     {
       "topic": {
@@ -974,14 +1248,14 @@
       "source_groups": 4,
       "daily_sources": [
         0,
-        3,
-        1
+        4,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 13
+      "rank": 17
     },
     {
       "topic": {
@@ -1040,63 +1314,63 @@
       "daily_sources": [
         0,
         4,
-        1
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 14
+      "rank": 18
     },
     {
       "topic": {
-        "id": "5d7ced39887be0c5b921",
-        "category": "문화·예술",
-        "title": "한국문화예술위, 신임 예술극장장에 조형준·미술관장에 김지연 임명",
-        "summary": "한국문화예술위, 신임 예술극장장에 조형준·미술관장에 김지연 임명",
-        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 12시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘한국문화예술위, 신임 예술극장장에 조형준·미술관장에 김지연 임명’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
-        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-        "source": "한국경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GN2tfV3JxRkZBeGs3MzM4Y3ZrN2NSV05IbmN5blpoc3p4YXFLY2cybzNKTkIwWDVaS3ZydGZWQXVBNm43bkJNLVIwczlPeGlKcEZ3M0RXNWFDZw?oc=5",
-        "published_at": "2026-12-08T06:49:58Z",
+        "id": "c693251efeb908105739",
+        "category": "스포츠",
+        "title": "프로농구 올스타전, 내년 1월 철거 앞둔 잠실학생체육관서 개최",
+        "summary": "프로농구 올스타전, 내년 1월 철거 앞둔 잠실학생체육관서 개최",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘프로농구 올스타전, 내년 1월 철거 앞둔 잠실학생체육관서 개최’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "동아일보",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWYVhIRndfRHFxd192cGhXbVZrdS1JdW9zM2lyQUpGeTJaYm53YkZiQzF4ZWNLWVRlQVJISUJ0NTR2bWpxVVNTVTA2Tjlid29CTENNWmpnQ0htanBMaWZCR1hENXdwX2IwU2taZm9KR3puSXBl0gFmQVVfeXFMTjdzMk56bG5tajl1UVRoWm45VXJvQTdYS3QwVVpCLUYtZUJDNUN5eWhuTWN6TnhESHBoOWJFakZWMGY1dGloR0J5N2VPTzJCUFphNWdKdE9iRXVlX2w3ck5UcGI4SG5n?oc=5",
+        "published_at": "2026-12-09T01:27:20Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 7,
-          "span_hours": 12.0,
-          "first_report_at": "2026-12-08T04:38:11Z",
-          "last_report_at": "2026-12-08T16:35:32Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41cWNVdXVWZm1oV1FoQlFFNGlURDlSN2FuVW9xWlVzTXlwUnB5LUxGaFJMWnVGZUk4S2JyTFRUSFAzdWd0RVlld0RUVksxdlVLci1xY0VNWXZaQQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zRldHY29XX01TLXJOMTMtRXVfZllweHd4VTBQenI1SVpacVFCN1lKSS1sS2VrUnF0bTdQT2pQVXRfSF9VZjFwWFUyTGVUN3pEaTFTU1NIdlk2bS1aVkQ3TEFjbll3MzBBRUo4WjYwcjgzM0RIczhnNmJIUQ?oc=5",
+          "report_count": 5,
+          "span_hours": 0.8,
+          "first_report_at": "2026-12-09T00:38:00Z",
+          "last_report_at": "2026-12-09T01:27:20Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91bUFnd3QyNUxrV0xpUk5xR2gyTVVrLWVEZF9ucWpMRUVUQXdZeGpybXdIWTZOcERWSXE1N0JzMXMwLVhnNkExS3VGLU1mcGZRZUp6UmNNWG5nenc?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWYVhIRndfRHFxd192cGhXbVZrdS1JdW9zM2lyQUpGeTJaYm53YkZiQzF4ZWNLWVRlQVJISUJ0NTR2bWpxVVNTVTA2Tjlid29CTENNWmpnQ0htanBMaWZCR1hENXdwX2IwU2taZm9KR3puSXBl0gFmQVVfeXFMTjdzMk56bG5tajl1UVRoWm45VXJvQTdYS3QwVVpCLUYtZUJDNUN5eWhuTWN6TnhESHBoOWJFakZWMGY1dGloR0J5N2VPTzJCUFphNWdKdE9iRXVlX2w3ck5UcGI4SG5n?oc=5",
           "sources": [
             {
-              "name": "서울신문",
-              "group": "fnnews.com",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zRldHY29XX01TLXJOMTMtRXVfZllweHd4VTBQenI1SVpacVFCN1lKSS1sS2VrUnF0bTdQT2pQVXRfSF9VZjFwWFUyTGVUN3pEaTFTU1NIdlk2bS1aVkQ3TEFjbll3MzBBRUo4WjYwcjgzM0RIczhnNmJIUQ?oc=5",
-              "published_at": "2026-12-08T16:35:32Z",
-              "headline": "아르코 예술극장장 조형준·미술관장 김지연"
-            },
-            {
-              "name": "중앙일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yUWNmb28zdWZvak4yREJEQmhySGR3Nl9SOXotNFNBTnFVZXNTS1VNdFBYU19mUGVIYWJYMmZJRENxMVdqTkhwd2pQU0UxNmFVTFlNbEV3?oc=5",
-              "published_at": "2026-12-08T06:57:56Z",
-              "headline": "한국문화예술위원회, 조형준 예술극장장, 김지연 미술관장 임명"
-            },
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GN2tfV3JxRkZBeGs3MzM4Y3ZrN2NSV05IbmN5blpoc3p4YXFLY2cybzNKTkIwWDVaS3ZydGZWQXVBNm43bkJNLVIwczlPeGlKcEZ3M0RXNWFDZw?oc=5",
-              "published_at": "2026-12-08T06:49:58Z",
-              "headline": "한국문화예술위, 신임 예술극장장에 조형준·미술관장에 김지연 임명"
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWYVhIRndfRHFxd192cGhXbVZrdS1JdW9zM2lyQUpGeTJaYm53YkZiQzF4ZWNLWVRlQVJISUJ0NTR2bWpxVVNTVTA2Tjlid29CTENNWmpnQ0htanBMaWZCR1hENXdwX2IwU2taZm9KR3puSXBl0gFmQVVfeXFMTjdzMk56bG5tajl1UVRoWm45VXJvQTdYS3QwVVpCLUYtZUJDNUN5eWhuTWN6TnhESHBoOWJFakZWMGY1dGloR0J5N2VPTzJCUFphNWdKdE9iRXVlX2w3ck5UcGI4SG5n?oc=5",
+              "published_at": "2026-12-09T01:27:20Z",
+              "headline": "프로농구 올스타전, 내년 1월 철거 앞둔 잠실학생체육관서 개최"
             },
             {
               "name": "뉴시스",
               "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0NDFqTkp0dG45aV9vZmstMUNlUWtpd2hlU2I4aEwxeERRb01NSmx5cDVNNktrSDlXQ3M0RDZkcDVVdHlZWWpQNEVhcExZX3gxWV9tdkdWYmpPREVJdmtOZNIBeEFVX3lxTFBsV0J1d1VrOFhtYjBQTzRNWkhSdmY0aHR0aHJ2OEF6aVRzV2UyNU1XQmFSc0RLaG52VkFoQi1LSnZabkZxOERTQlNOOW1kWnhORVE2NWprTUl1Um9pMGRzXzB4d3RFcXZHdE5TNy1iSlFWMjUzeGJqdw?oc=5",
-              "published_at": "2026-12-08T06:00:28Z",
-              "headline": "아르코미술관장에 김지연·예술극장장에 조형준 임명"
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVTHl2dURiNTV4VmZ5d3U4VFdEMEh6aTlhbzZMeXVobkZZRTBqWGJPc0loZ09vNWExQWpIZFQyelRrN1VTRVUwU2RkS1JGUDRJVXlqU1NZcllJRUhiUmFGNUdaeW9vZXkxRGU0VUNrdktPVDZoNmxwS9IBeEFVX3lxTFBVTHl2dURiNTV4VmZ5d3U4VFdEMEh6aTlhbzZMeXVobkZZRTBqWGJPc0loZ09vNWExQWpIZFQyelRrN1VTRVUwU2RkS1JGUDRJVXlqU1NZcllJRUhiUmFGNUdaeW9vZXkxRGU0VUNrdktPVDZoNmxwSw?oc=5",
+              "published_at": "2026-12-09T01:25:21Z",
+              "headline": "프로농구 올스타전, 철거 앞둔 잠실학생체육관서 내년 1월 개최"
+            },
+            {
+              "name": "news.sbs.co.kr",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xRm5wWGEzZjAtY2Z5YVFkUHJUaXZfOUlFZldyTUtyUmdOX3I2TjYtTkZieVFGNEZLZVFTTmtQaklsSlpSYWlVN0VYSkQ0elk4QnctX25Id0piMzdTb2tnWUM2MU9IZw?oc=5",
+              "published_at": "2026-12-09T01:14:00Z",
+              "headline": "프로농구 올스타전, 내년 1월 잠실학생체육관서 개최"
+            },
+            {
+              "name": "일간스포츠",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91bUFnd3QyNUxrV0xpUk5xR2gyTVVrLWVEZF9ucWpMRUVUQXdZeGpybXdIWTZOcERWSXE1N0JzMXMwLVhnNkExS3VGLU1mcGZRZUp6UmNNWG5nenc?oc=5",
+              "published_at": "2026-12-09T00:38:00Z",
+              "headline": "‘KBL 출범 30주년·철거 전 마지막 무대’ 2026~27 프로농구 올스타전, 내년 1월 잠실학생체육관서 열린다"
             }
           ]
         }
@@ -1111,72 +1385,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 15
-    },
-    {
-      "topic": {
-        "id": "4e1aca86213c9eae9e7b",
-        "category": "스포츠",
-        "title": "신세계면세점, 제주항공과 맞손...골프멤버십 제휴",
-        "summary": "신세계면세점, 제주항공과 맞손...골프멤버십 제휴",
-        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘신세계면세점, 제주항공과 맞손...골프멤버십 제휴’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "머니투데이",
-        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZclIyRXNLT3hrNXhfUEVpVWVidDJfUlEwRGFFRDNyRVZOcTRyd0taOWlfUzlLMWZtNmtXU3A2RUtxVTJkSEtzT2ZtM0ZvclBocE8wSzNmQkJ2c2ZISFd2UExnZmppLVV2emfSAW9BVV95cUxOLXNTV1BlbDNuc2dEeWptMnota3pySDFoM01kWmJ2a0xXbWJKRDdTTS16UU83dE5mcTB3d05CWXZkd004TlFsNDVoVUw4WVZVcU9tMjNVYVQ2VGlSMzJnejEzaW5YX1E0a2lRblBvZ1E?oc=5",
-        "published_at": "2026-12-08T00:46:20Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 6,
-          "span_hours": 5.4,
-          "first_report_at": "2026-12-08T00:11:33Z",
-          "last_report_at": "2026-12-08T05:36:20Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ncUc0d3Y4TGFiXzVESDNHbWd6VTlxVG5mRkd1VTNSbzZLQmlFNzBqXzF1Wm4yaWRlcVlDWU14T25fSER1V25ndGdISDA5cDdDWDF2LVVEdTQ0R1JlUi1R?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HWnExRlRHX3l3VjY0aEFRRFprd3hEU3Yyd3F3ZHpXTlZ4VnlLRjQxQnc3RzNuenpxazBUR3h5YVc2RzJfXy1YOHBWWjg2MEhlZXdTTW5aMFZkdw?oc=5",
-          "sources": [
-            {
-              "name": "파이낸셜뉴스",
-              "group": "fnnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HWnExRlRHX3l3VjY0aEFRRFprd3hEU3Yyd3F3ZHpXTlZ4VnlLRjQxQnc3RzNuenpxazBUR3h5YVc2RzJfXy1YOHBWWjg2MEhlZXdTTW5aMFZkdw?oc=5",
-              "published_at": "2026-12-08T05:36:20Z",
-              "headline": "해외 골프여행객 잡는다…신세계免, 제주항공 골프멤버십 제휴"
-            },
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZclIyRXNLT3hrNXhfUEVpVWVidDJfUlEwRGFFRDNyRVZOcTRyd0taOWlfUzlLMWZtNmtXU3A2RUtxVTJkSEtzT2ZtM0ZvclBocE8wSzNmQkJ2c2ZISFd2UExnZmppLVV2emfSAW9BVV95cUxOLXNTV1BlbDNuc2dEeWptMnota3pySDFoM01kWmJ2a0xXbWJKRDdTTS16UU83dE5mcTB3d05CWXZkd004TlFsNDVoVUw4WVZVcU9tMjNVYVQ2VGlSMzJnejEzaW5YX1E0a2lRblBvZ1E?oc=5",
-              "published_at": "2026-12-08T00:46:20Z",
-              "headline": "신세계면세점, 제주항공과 맞손...골프멤버십 제휴"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qMngzbHVhWjBJQlo2d2l1NDU3OEdlU3owRnZzdmlROGJaODh5U1B0SWZDUmg2LUZRcWNqbmtlM2ZWWnJabVJnUTlCWFZXSFNOWVBqN2hENFVwZlZ3aDVaZtIBYEFVX3lxTE1qMngzbHVhWjBJQlo2d2l1NDU3OEdlU3owRnZzdmlROGJaODh5U1B0SWZDUmg2LUZRcWNqbmtlM2ZWWnJabVJnUTlCWFZXSFNOWVBqN2hENFVwZlZ3aDVaZg?oc=5",
-              "published_at": "2026-12-08T00:43:04Z",
-              "headline": "신세계면세점, 제주항공과 골프멤버십 무료·할인 제휴"
-            },
-            {
-              "name": "지디넷코리아",
-              "group": "zdnet.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLcE1RakpPZEMxUGFsMXBwMzd5Z0dsa2dTY2w4Y1ZZazJFWjlCaDhtc1ZxajJyM2NQSVRPcW5kR2JJNHNUampMeEktOUt3STZFSWd1RUdn?oc=5",
-              "published_at": "2026-12-08T00:39:59Z",
-              "headline": "신세계면세점, 제주항공 골프멤버십 제휴…장비 수하물 혜택 더한다"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        0,
-        0,
-        4
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 16
+      "rank": 19
     },
     {
       "topic": {
@@ -1241,123 +1450,65 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 17
+      "rank": 20
     },
     {
       "topic": {
-        "id": "4ad3905c71460bd4079e",
+        "id": "979fc2c3a42da03902ff",
         "category": "스포츠",
-        "title": "손흥민 대반전 신호탄 떴는데…'공격수 커리어 하이 제조기' MLS 우승 감독 부임→美 언론의 뜻밖의 우려 \"34세 SON, 충분한 활동량 보여줄 수 있을까\"",
-        "summary": "손흥민 대반전 신호탄 떴는데…'공격수 커리어 하이 제조기' MLS 우승 감독 부임→美 언론의 뜻밖의 우려 \"34세 SON, 충분한 활동량 보여줄 수 있을까\"",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 69시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘손흥민 대반전 신호탄 떴는데…'공격수 커리어 하이 제조기' MLS 우승 감독 부임→美 언론의 뜻밖의 우려 \"34세 SON, 충분한 활동량 보여줄 수 있을까\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "이강인 2호 도움에도 웃지 못했다…아틀레티코, 베티스와 11골 난타전 끝 ‘충격패’",
+        "summary": "이강인 2호 도움에도 웃지 못했다…아틀레티코, 베티스와 11골 난타전 끝 ‘충격패’",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 39시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘이강인 2호 도움에도 웃지 못했다…아틀레티코, 베티스와 11골 난타전 끝 ‘충격패’’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "SPOTV NEWS",
-        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54Z0tGT1p4YUFDb0dINzFMY2pIRFRyc1hzZkdHZ0puUE83QWJ3RFJySEVqVVJCR3l1MDFfVUQzVmQyVFpCT280OGs5d3I2QmU0V3hJYXVnN0FuakhTWkx6RXVHVlJiVWZ4b0t2aVJOT0g?oc=5",
-        "published_at": "2026-12-08T18:01:36Z",
+        "source": "일간스포츠",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2REhxdHVIajJRVDdFc3dKUEdLcW11MFc2RGt5Qzh6dS02N0VyV19XUHhidVAxMzNETlVhZXZCMGJKdkotbXhUQl9aUFBvQUxvTUh4cE9JZ0lTN0E?oc=5",
+        "published_at": "2026-12-07T00:11:00Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 3,
-          "report_count": 5,
-          "span_hours": 69.9,
-          "first_report_at": "2026-12-05T20:05:00Z",
-          "last_report_at": "2026-12-08T18:01:36Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fWThPSFJ4OTRHVnJvM3hSYWhvOU1tV2pWY0p1NWVpMWw5VV9oY2M4WV93ZlZuQ21MT0JfMHlOWWFFcjhuQ2ZURTRYbjZheVRQbUlORFowekpmVnlZaGfSAWNBVV95cUxNT09xYUtwcWMxWHc4U1hfWHdpN0JkcUhwek5hQWFic2lKbjY1cEwtdk5fMDN0eEptSTVFcEpNS0JuNU4wLWhEd05HME1fR1Rqcy1EcHV6ZUFBV3NOZ0NlekQ0NFU?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54Z0tGT1p4YUFDb0dINzFMY2pIRFRyc1hzZkdHZ0puUE83QWJ3RFJySEVqVVJCR3l1MDFfVUQzVmQyVFpCT280OGs5d3I2QmU0V3hJYXVnN0FuakhTWkx6RXVHVlJiVWZ4b0t2aVJOT0g?oc=5",
+          "report_count": 4,
+          "span_hours": 39.9,
+          "first_report_at": "2026-12-06T06:30:00Z",
+          "last_report_at": "2026-12-07T22:25:27Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yNVplZk1uWEdfNFFxaTlobDNfRzdCUXV4OWFjVENXd3JiX0M3a1FVa2tZMlBIc2xBZFdjdVlsSXo2eFJWR3I4S3ZuRzlyWnFBc3YxQ2NIRlFYOUgzeUlCMDh0WW5BNmJGcXUtVExaUmY?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vVlpVdHJkRlBGT2VCTHZYN2xWOHRXaGZqLXBSdGwtOXlocUpJNUhXLWtWM2dPXzJIemVYOVpZenFscnNrWWlDUVpNd0VEY3lpTlV4dUF0RUZleHUzQjBwUmhNZWdlVml0SzNHdTJDSkw?oc=5",
           "sources": [
             {
               "name": "SPOTV NEWS",
               "group": "spotvnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54Z0tGT1p4YUFDb0dINzFMY2pIRFRyc1hzZkdHZ0puUE83QWJ3RFJySEVqVVJCR3l1MDFfVUQzVmQyVFpCT280OGs5d3I2QmU0V3hJYXVnN0FuakhTWkx6RXVHVlJiVWZ4b0t2aVJOT0g?oc=5",
-              "published_at": "2026-12-08T18:01:36Z",
-              "headline": "손흥민 대반전 신호탄 떴는데…'공격수 커리어 하이 제조기' MLS 우승 감독 부임→美 언론의 뜻밖의 우려 \"34세 SON, 충분한 활동량 보여줄 수 있을까\""
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vVlpVdHJkRlBGT2VCTHZYN2xWOHRXaGZqLXBSdGwtOXlocUpJNUhXLWtWM2dPXzJIemVYOVpZenFscnNrWWlDUVpNd0VEY3lpTlV4dUF0RUZleHUzQjBwUmhNZWdlVml0SzNHdTJDSkw?oc=5",
+              "published_at": "2026-12-07T22:25:27Z",
+              "headline": "이강인, 대체 무슨 골을 넣었길래…스페인 유력지 감탄 \"불과 몇 센티미터가 예술 작품 지웠다\" 환상적인 오버헤드킥 골 취소→아틀레티코, 5골 넣고도 충격패 \"이번 라운드 최고 골 될 수 있었다\""
             },
             {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aejN0Y3N3SklPbk9xWlFkTUhqRkU1aXdjSUllaDNhX29qMlpkSVRRSEhwdXppbUpXSjNUN2tsY2lseE1paVJBOUdIbnB3U3h4RFVkbExQMmh6a1pUNEkzMkhwMGN5WWxYYUZJR0pfTkJKS1JEdVpuVXQtQnJ6dw?oc=5",
-              "published_at": "2026-12-07T15:30:33Z",
-              "headline": "'손흥민 굿바이?' LAFC 충격의 공식발표 절대 없다...MLS 1티어 확인 \"SON, 새 감독 체제서 맹활약 예상\""
+              "name": "일간스포츠",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2REhxdHVIajJRVDdFc3dKUEdLcW11MFc2RGt5Qzh6dS02N0VyV19XUHhidVAxMzNETlVhZXZCMGJKdkotbXhUQl9aUFBvQUxvTUh4cE9JZ0lTN0E?oc=5",
+              "published_at": "2026-12-07T00:11:00Z",
+              "headline": "이강인 2호 도움에도 웃지 못했다…아틀레티코, 베티스와 11골 난타전 끝 ‘충격패’"
             },
             {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fWThPSFJ4OTRHVnJvM3hSYWhvOU1tV2pWY0p1NWVpMWw5VV9oY2M4WV93ZlZuQ21MT0JfMHlOWWFFcjhuQ2ZURTRYbjZheVRQbUlORFowekpmVnlZaGfSAWNBVV95cUxNT09xYUtwcWMxWHc4U1hfWHdpN0JkcUhwek5hQWFic2lKbjY1cEwtdk5fMDN0eEptSTVFcEpNS0JuNU4wLWhEd05HME1fR1Rqcy1EcHV6ZUFBV3NOZ0NlekQ0NFU?oc=5",
-              "published_at": "2026-12-05T20:05:00Z",
-              "headline": "“손흥민 부활시킬 수 있나?” 美 언론 의문점 던졌다 “LAFC 새 감독, SON+부앙가 기용 문제가 가장 큰 ..."
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50WW5OUUx2TE9xcEljbkNyWUVqeFl6SzVnaDVILUttVzRZenc5VGtkdFhtb1hCT251OEtXZ05qZVFwSk40VmI4OFdIdE96eHpPQXFJQU9qbkY1TGtydmpXMw?oc=5",
+              "published_at": "2026-12-06T13:27:00Z",
+              "headline": "'바르셀로나전 패배 후 불화설' 아틀레티코 마드리드…이강인 선발 제외 예측 '공격진 유일한 변화'"
             }
           ]
         }
       },
       "source_groups": 3,
       "daily_sources": [
-        2,
+        3,
         1,
-        1
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 18
-    },
-    {
-      "topic": {
-        "id": "381874c53039e5aa0ed8",
-        "category": "스포츠",
-        "title": "김도영 삼진 잡은 20세 빼빼마른 대만 투수, KBO 오퍼 거절 비화 공개 \"왕옌청에 물어봤더니...\"",
-        "summary": "김도영 삼진 잡은 20세 빼빼마른 대만 투수, KBO 오퍼 거절 비화 공개 \"왕옌청에 물어봤더니...\"",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 52시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘김도영 삼진 잡은 20세 빼빼마른 대만 투수, KBO 오퍼 거절 비화 공개 \"왕옌청에 물어봤더니...\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "머니투데이",
-        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CYWJBMEhtZVgwMkpXNlVqc3Q0WXBzX2VFRy1uVi1BdXlET21ZMEZuOWRiVEFMLVQ5ZjJRb0tzaF9ZVDJUVDZtNThYSDVzSWtBWkxTQ3dRdy1RX1VpV0tZejU3ZWEtZDQza2fSAW9BVV95cUxNckt2aFBISWVJMF9tT3RIYmRsZW9zRWQzeThoMlRheDlRM2ZqVkd3c3BDWGZ0cDNoSWtTRWJ6Zk1xOTVEVmVrQjhpb2hKZGhTa2N6SFU2SmlvX2VRWWxHT2RPaXJORER0VHg4V19UWnc?oc=5",
-        "published_at": "2026-12-05T19:44:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 52.9,
-          "first_report_at": "2026-12-05T19:44:00Z",
-          "last_report_at": "2026-12-08T00:35:03Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CYWJBMEhtZVgwMkpXNlVqc3Q0WXBzX2VFRy1uVi1BdXlET21ZMEZuOWRiVEFMLVQ5ZjJRb0tzaF9ZVDJUVDZtNThYSDVzSWtBWkxTQ3dRdy1RX1VpV0tZejU3ZWEtZDQza2fSAW9BVV95cUxNckt2aFBISWVJMF9tT3RIYmRsZW9zRWQzeThoMlRheDlRM2ZqVkd3c3BDWGZ0cDNoSWtTRWJ6Zk1xOTVEVmVrQjhpb2hKZGhTa2N6SFU2SmlvX2VRWWxHT2RPaXJORER0VHg4V19UWnc?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5b2NqSWhMTlNmQjlURE1VMzlTeGxLTnVvTkFqVE5FdnFhY0pHS0sxOVNmZnAzRFhqMnladFM0SnRhT1NyeThFMDdBNVd5MGptQ20tRUtseXY5Z0lSS0k4LUZ5dnFZb2hQYkxHSUtQVHU?oc=5",
-          "sources": [
-            {
-              "name": "SPOTV NEWS",
-              "group": "spotvnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5b2NqSWhMTlNmQjlURE1VMzlTeGxLTnVvTkFqVE5FdnFhY0pHS0sxOVNmZnAzRFhqMnladFM0SnRhT1NyeThFMDdBNVd5MGptQ20tRUtseXY5Z0lSS0k4LUZ5dnFZb2hQYkxHSUtQVHU?oc=5",
-              "published_at": "2026-12-08T00:35:03Z",
-              "headline": "김도영 '99.4%' 양의지 넘을 수 있을까…KBO 골든글러브 투표 결과, 드디어 공개"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
-              "published_at": "2026-12-06T17:50:00Z",
-              "headline": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\""
-            },
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CYWJBMEhtZVgwMkpXNlVqc3Q0WXBzX2VFRy1uVi1BdXlET21ZMEZuOWRiVEFMLVQ5ZjJRb0tzaF9ZVDJUVDZtNThYSDVzSWtBWkxTQ3dRdy1RX1VpV0tZejU3ZWEtZDQza2fSAW9BVV95cUxNckt2aFBISWVJMF9tT3RIYmRsZW9zRWQzeThoMlRheDlRM2ZqVkd3c3BDWGZ0cDNoSWtTRWJ6Zk1xOTVEVmVrQjhpb2hKZGhTa2N6SFU2SmlvX2VRWWxHT2RPaXJORER0VHg4V19UWnc?oc=5",
-              "published_at": "2026-12-05T19:44:00Z",
-              "headline": "김도영 삼진 잡은 20세 빼빼마른 대만 투수, KBO 오퍼 거절 비화 공개 \"왕옌청에 물어봤더니...\""
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        2,
-        0,
-        1
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 19
+      "rank": 21
     },
     {
       "topic": {
@@ -1407,73 +1558,15 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
         1,
+        0,
         2
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 20
-    },
-    {
-      "topic": {
-        "id": "f364870414f9d131e07f",
-        "category": "세계뉴스",
-        "title": "이란 외무장관 \"미국과의 상황 언제든 통제불능 빠질 수 있어\"",
-        "summary": "이란 외무장관 \"미국과의 상황 언제든 통제불능 빠질 수 있어\"",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 32시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘이란 외무장관 \"미국과의 상황 언제든 통제불능 빠질 수 있어\"’라는 소식을 봤어요. 최근 글로벌 소식 중 관심이 갔던 변화가 있어요?",
-        "context": "국가·사람 전체를 단정하지 말고 사실과 해석을 구분해 이야기해 보세요.",
-        "source": "한국경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FOG5VM3FQQ0xqc2JVQVZROVYyMFptdkdOejlfUF9Za0EyZklFREt3TWxGQUktbEZlalF4NnFNSHVGVWFYU01wX1duRXhTOG42WWlhX3hZSk1OUQ?oc=5",
-        "published_at": "2026-12-05T22:54:08Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 32.1,
-          "first_report_at": "2026-12-05T22:01:19Z",
-          "last_report_at": "2026-12-07T06:09:36Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jeDBRakk1dzNOWVI1bjhSc0lvWEZ4ZjkxUzA1cG9Jb0VqaHlHNjVaVDBEUkp1c0poYldPUWtBQW1PdHN3c1VlWnVSNElTYnlPWGFZSVlGSENZWHfSAWBBVV95cUxNVzFQc3BIWi1OOUNHc2lPQm9MZjFWRkNybHp0U0lwdFdZMmdyWHlOZ0VPb1JpUkxneTlBbEU1aDU4VkFPQ0JiUmphRnF3MW1KWHV5aWNxNnBTMks3YzhUcDk?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOEJZdDdYdkFydjlfNURrSmpzZHJQMFA2UzhzSGdSeHZGNTVPa0h2bnRLakowaDcyYWkwajFpU1d6Q3cyckZNRUJ3SXRQVnhyaHc4UW5lMUtNT2FjR1Izd2F0Q3Bac0VRMmNGYThyWExhczEz0gF0QVVfeXFMTUtwM05pam9pWE04LWtIbnYtSTBkNllkRzdlRTVoWFZzZ05BZ0tuaW5pR29iTW45ZkNxMEdvN2dWcE81QWhKQ2VnaC1GczVoTlVaaXlGV3RTX3ljZWx5bHdGMTNtZTYycWFucnNiblJFMVNGaHY?oc=5",
-          "sources": [
-            {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOEJZdDdYdkFydjlfNURrSmpzZHJQMFA2UzhzSGdSeHZGNTVPa0h2bnRLakowaDcyYWkwajFpU1d6Q3cyckZNRUJ3SXRQVnhyaHc4UW5lMUtNT2FjR1Izd2F0Q3Bac0VRMmNGYThyWExhczEz0gF0QVVfeXFMTUtwM05pam9pWE04LWtIbnYtSTBkNllkRzdlRTVoWFZzZ05BZ0tuaW5pR29iTW45ZkNxMEdvN2dWcE81QWhKQ2VnaC1GczVoTlVaaXlGV3RTX3ljZWx5bHdGMTNtZTYycWFucnNiblJFMVNGaHY?oc=5",
-              "published_at": "2026-12-07T06:09:36Z",
-              "headline": "이란 외무 \"미국 공격 불구 외교의 문 열려 있어\""
-            },
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FOG5VM3FQQ0xqc2JVQVZROVYyMFptdkdOejlfUF9Za0EyZklFREt3TWxGQUktbEZlalF4NnFNSHVGVWFYU01wX1duRXhTOG42WWlhX3hZSk1OUQ?oc=5",
-              "published_at": "2026-12-05T22:54:08Z",
-              "headline": "이란 외무장관 \"미국과의 상황 언제든 통제불능 빠질 수 있어\""
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jeDBRakk1dzNOWVI1bjhSc0lvWEZ4ZjkxUzA1cG9Jb0VqaHlHNjVaVDBEUkp1c0poYldPUWtBQW1PdHN3c1VlWnVSNElTYnlPWGFZSVlGSENZWHfSAWBBVV95cUxNVzFQc3BIWi1OOUNHc2lPQm9MZjFWRkNybHp0U0lwdFdZMmdyWHlOZ0VPb1JpUkxneTlBbEU1aDU4VkFPQ0JiUmphRnF3MW1KWHV5aWNxNnBTMks3YzhUcDk?oc=5",
-              "published_at": "2026-12-05T22:01:19Z",
-              "headline": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\"(종합)"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        2,
-        1,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 21
+      "rank": 22
     },
     {
       "topic": {
@@ -1523,15 +1616,15 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
-        2,
+        1,
+        1,
         1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 22
+      "rank": 23
     },
     {
       "topic": {
@@ -1581,15 +1674,73 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
         2,
+        0,
         2
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 23
+      "rank": 24
+    },
+    {
+      "topic": {
+        "id": "8bcf703f8f54c5fc0c63",
+        "category": "세계뉴스",
+        "title": "뉴욕 지하철서 폭행당한 중국계 요리사 숨져… 시민 추모 행진",
+        "summary": "뉴욕 지하철서 폭행당한 중국계 요리사 숨져… 시민 추모 행진",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 29시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘뉴욕 지하철서 폭행당한 중국계 요리사 숨져… 시민 추모 행진’라는 소식을 봤어요. 최근 글로벌 소식 중 관심이 갔던 변화가 있어요?",
+        "context": "국가·사람 전체를 단정하지 말고 사실과 해석을 구분해 이야기해 보세요.",
+        "source": "동아일보",
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jT2hMLURjTzBfQ0ozQXRRa3VqeHc1V09fUy1OOEtQNGFBSkl3MGxKcmVCWThwZHJycHpUVFhscFoyRWdlZ1R5VFZKTkttbVlrTXNwQVl1UlJHUHQ5WTBoTi05WkVZdHktMnRGRS14TFI1eknSAWZBVV95cUxQdnFONHU5b0xtTk5aZTA4TjBnRTdFcjlmX3JYRkJhTFRuS3hBSEZwTHprVHhUd3RaTnVTVlZVaDBBeWtjWGppakp4cWRoMXRTMGJsRHA5OTFiS2ZYaDFDcVJUTUZVOHc?oc=5",
+        "published_at": "2026-12-06T19:30:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 29.6,
+          "first_report_at": "2026-12-06T19:30:00Z",
+          "last_report_at": "2026-12-08T01:07:35Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jT2hMLURjTzBfQ0ozQXRRa3VqeHc1V09fUy1OOEtQNGFBSkl3MGxKcmVCWThwZHJycHpUVFhscFoyRWdlZ1R5VFZKTkttbVlrTXNwQVl1UlJHUHQ5WTBoTi05WkVZdHktMnRGRS14TFI1eknSAWZBVV95cUxQdnFONHU5b0xtTk5aZTA4TjBnRTdFcjlmX3JYRkJhTFRuS3hBSEZwTHprVHhUd3RaTnVTVlZVaDBBeWtjWGppakp4cWRoMXRTMGJsRHA5OTFiS2ZYaDFDcVJUTUZVOHc?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zV3I2X1hyU1V6UkdHb2RJLTQzUjQyN05VTFRiU2ZDcXlZdk0tMGtPMEczcmZlS1BETkhKWGs5cDVmR2ptVHJnbl83M1JTMUxxM2c?oc=5",
+          "sources": [
+            {
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zV3I2X1hyU1V6UkdHb2RJLTQzUjQyN05VTFRiU2ZDcXlZdk0tMGtPMEczcmZlS1BETkhKWGs5cDVmR2ptVHJnbl83M1JTMUxxM2c?oc=5",
+              "published_at": "2026-12-08T01:07:35Z",
+              "headline": "뉴욕 지하철서 10대들 폭행에 중국계 남성 사망…최고 종신형도 가능"
+            },
+            {
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuRk9GOFZqRy1xNHBaV1RLMWl6YmEwZW5ObW8yR2pRYUZmcTlOVXlmR2xfc2lVR2NVSU90WllnemtZS1B2U2xvYjNuRG9ycXNpTWFicXh4WjVwY3BIQkNnTVRLajVENkZJX0R5aS1Ham85UThF0gF0QVVfeXFMT0FaRUN5VVBlSUtFNVVWYmU0YXpoRWNMT0RjM2hpQTVqaVlfa1JTSW1OSGYzMkZQVXlTaUJHM1g0ZlQ2eFhzbG5PcGJxNHNkRXNtdXRMS2ZJMlFUNkdaVU1oWm1jUWpZMXFYTm1fSW50ZW5JcjQ?oc=5",
+              "published_at": "2026-12-08T00:42:35Z",
+              "headline": "뉴욕 지하철 중국계 이민자 폭행 사망‥10대 2명 살인 혐의 기소"
+            },
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jT2hMLURjTzBfQ0ozQXRRa3VqeHc1V09fUy1OOEtQNGFBSkl3MGxKcmVCWThwZHJycHpUVFhscFoyRWdlZ1R5VFZKTkttbVlrTXNwQVl1UlJHUHQ5WTBoTi05WkVZdHktMnRGRS14TFI1eknSAWZBVV95cUxQdnFONHU5b0xtTk5aZTA4TjBnRTdFcjlmX3JYRkJhTFRuS3hBSEZwTHprVHhUd3RaTnVTVlZVaDBBeWtjWGppakp4cWRoMXRTMGJsRHA5OTFiS2ZYaDFDcVJUTUZVOHc?oc=5",
+              "published_at": "2026-12-06T19:30:00Z",
+              "headline": "뉴욕 지하철서 폭행당한 중국계 요리사 숨져… 시민 추모 행진"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        1,
+        2,
+        0
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 25
     },
     {
       "topic": {
@@ -1639,15 +1790,131 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
-        3,
+        1,
+        2,
         1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 24
+      "rank": 26
+    },
+    {
+      "topic": {
+        "id": "a559723ecd81f3b19811",
+        "category": "연예",
+        "title": "뉴진스, 해린·혜인 ‘2진스’로 새 앨범···민지는 연기·하니 솔로 활동",
+        "summary": "뉴진스, 해린·혜인 ‘2진스’로 새 앨범···민지는 연기·하니 솔로 활동",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 22시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘뉴진스, 해린·혜인 ‘2진스’로 새 앨범···민지는 연기·하니 솔로 활동’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
+        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
+        "source": "경향신문",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44aGZoNUJCOHMybkNtaHktSHY0UUxHQUVTMjNYRDExemkwRTkxc09IT0JRMDhWMVFSLXVURlBwRHoxVHprT3QxR21nRUlINTZRb3EzR3l5dDhMZw?oc=5",
+        "published_at": "2026-12-08T05:19:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 4,
+          "span_hours": 22.1,
+          "first_report_at": "2026-12-08T05:07:00Z",
+          "last_report_at": "2026-12-09T03:14:58Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84TzNPeTZ2Y21adDdGbmZBUWpSQUxFcGNJODF0YlRSMG0zU2xsVXFrUTByYzBIVjZTQ2J3aFNfMndVbGt4MUpWc1VXRWJ0NFoyLWF0MndCZ1FFa3NQN1HSAWNBVV95cUxOdW14SnJnNDQtaXR4WURFNGMxZExoVlVZLUFYRDhQaHVmSm5ROEtjWDJxeHVwMzVpQ1d5dUVnQVVjQTZlRFpJcmVfSnFQWmNqaEFmV0xXa3VENUNUdjllOUJQV1k?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YWG9Uam96TmZyb2dLdFlBRW9EcE41YWhRUFI2OXJQQ2tHSEhseFVVWDlPdzZxbllvU0hBRGFacThTMkRDa1NqRGVETTFSTlU0?oc=5",
+          "sources": [
+            {
+              "name": "문화일보",
+              "group": "munhwa.com",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YWG9Uam96TmZyb2dLdFlBRW9EcE41YWhRUFI2OXJQQ2tHSEhseFVVWDlPdzZxbllvU0hBRGFacThTMkRDa1NqRGVETTFSTlU0?oc=5",
+              "published_at": "2026-12-09T03:14:58Z",
+              "headline": "뉴진스, 내년 2인조 컴백… 해린·혜인, 신곡 발표예정"
+            },
+            {
+              "name": "전자신문",
+              "group": "etnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nZTI1enhZZ05kaGFSSkRtNHFSdnB4Z1ZRNGtpUGpUazJVemNNeTJHam1Xd1RuVjZDcXhtVnZXSU0xMW5aWVc3Z1ZFWHd5UQ?oc=5",
+              "published_at": "2026-12-08T07:03:30Z",
+              "headline": "해린·혜인 새 앨범, 민지 연기, 하니 솔로…뉴진스의 새 챕터 [공식]"
+            },
+            {
+              "name": "경향신문",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44aGZoNUJCOHMybkNtaHktSHY0UUxHQUVTMjNYRDExemkwRTkxc09IT0JRMDhWMVFSLXVURlBwRHoxVHprT3QxR21nRUlINTZRb3EzR3l5dDhMZw?oc=5",
+              "published_at": "2026-12-08T05:19:00Z",
+              "headline": "뉴진스, 해린·혜인 ‘2진스’로 새 앨범···민지는 연기·하니 솔로 활동"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        0,
+        0,
+        3
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 27
+    },
+    {
+      "topic": {
+        "id": "720086a0b345544222f1",
+        "category": "스포츠",
+        "title": "‘외국인 감독 다수 유입?’ 2027시즌 K리그, 새바람 불까…현직 감독들 입 모아 “리그 경쟁력 키울 기회” [김영훈의 슈퍼스타K]",
+        "summary": "‘외국인 감독 다수 유입?’ 2027시즌 K리그, 새바람 불까…현직 감독들 입 모아 “리그 경쟁력 키울 기회” [김영훈의 슈퍼스타K]",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 21시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘‘외국인 감독 다수 유입?’ 2027시즌 K리그, 새바람 불까…현직 감독들 입 모아 “리그 경쟁력 키울 기회” [김영훈의 슈퍼스타K]’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "매일경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yZ0dudVVqTFBPWlJGMHYyMFVWdUJpSXhIMlgzOFpXbjRwaV84QkNlS2N2LUxhUVRydzZnSjRjRmxWOUVfQU9SQjR5RFV5WUh5STBv?oc=5",
+        "published_at": "2026-12-07T21:59:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 4,
+          "span_hours": 21.9,
+          "first_report_at": "2026-12-07T21:59:00Z",
+          "last_report_at": "2026-12-08T19:50:15Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yZ0dudVVqTFBPWlJGMHYyMFVWdUJpSXhIMlgzOFpXbjRwaV84QkNlS2N2LUxhUVRydzZnSjRjRmxWOUVfQU9SQjR5RFV5WUh5STBv?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tWktNTXNrWHpZUmlsbnQxTE1hMTdOZFVtYWhuTktHeEtEM1lfX1FnT3lCRUYwcndqWXZlbjE0aWVpb25pdFVwVHFienkwRmcwSDFIRER6NDAxbnlXek5KYjNkX2hfYnJlZUHSAW9BVV95cUxQSlJZQmV0eTBjTkRtWFV2WWJ3MFJYcG8xLXJjTmFVRU5oeWtwc3BzSkV6SGJzZFFOMHE1dWtuQWZlb3BsNnR2MUl3OUt2WFFzME5LSHQ5Z2czZldJTFBodXBhdGRrLTRPTjZLWmhvM28?oc=5",
+          "sources": [
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tWktNTXNrWHpZUmlsbnQxTE1hMTdOZFVtYWhuTktHeEtEM1lfX1FnT3lCRUYwcndqWXZlbjE0aWVpb25pdFVwVHFienkwRmcwSDFIRER6NDAxbnlXek5KYjNkX2hfYnJlZUHSAW9BVV95cUxQSlJZQmV0eTBjTkRtWFV2WWJ3MFJYcG8xLXJjTmFVRU5oeWtwc3BzSkV6SGJzZFFOMHE1dWtuQWZlb3BsNnR2MUl3OUt2WFFzME5LSHQ5Z2czZldJTFBodXBhdGRrLTRPTjZLWmhvM28?oc=5",
+              "published_at": "2026-12-08T19:50:15Z",
+              "headline": "2027시즌 K리그 누빌 '최초 커스텀 공인구'... 아디다스 'K LEAGUE PRO' 베일 벗었다"
+            },
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iM3VaSDJFazZsQmZMSG5BdTJGZERkRXEyNklwbG9qdmFZcVdRMTZNcmY0RWRUMElZM3lwVElDU253Sktvem0zZm9oZ2lodWxpaWViNUc5aUQtTnNIN3fSAWNBVV95cUxQMmIyeUpPT0pON01EMUZydHVDVWZjRWZhVXc2WFFZS2dYaF81MlUtbVluZllmYmZNbHZDSVlXcEYzZDJMby1hUTJpUGpzQlVhc1hIQ3lBN2l5VWVWQlloMnVwX28?oc=5",
+              "published_at": "2026-12-08T06:17:00Z",
+              "headline": "외국인 감독 합류 예고된 K리그, 정경호 강원 감독은 경쟁이 반갑다 “같이 하는 것 자체가 배울 기회”"
+            },
+            {
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yZ0dudVVqTFBPWlJGMHYyMFVWdUJpSXhIMlgzOFpXbjRwaV84QkNlS2N2LUxhUVRydzZnSjRjRmxWOUVfQU9SQjR5RFV5WUh5STBv?oc=5",
+              "published_at": "2026-12-07T21:59:00Z",
+              "headline": "‘외국인 감독 다수 유입?’ 2027시즌 K리그, 새바람 불까…현직 감독들 입 모아 “리그 경쟁력 키울 기회” [김영훈의 슈퍼스타K]"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        0,
+        2,
+        2
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 28
     },
     {
       "topic": {
@@ -1698,14 +1965,14 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        1,
-        2
+        2,
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 25
+      "rank": 29
     },
     {
       "topic": {
@@ -1756,240 +2023,8 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        2,
-        1
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 26
-    },
-    {
-      "topic": {
-        "id": "e2e7e14064f416d88f6e",
-        "category": "연예",
-        "title": "‘가능한 사랑’, 美 골든글로브 4개 부문 후보…역대 한국 영화 최다",
-        "summary": "‘가능한 사랑’, 美 골든글로브 4개 부문 후보…역대 한국 영화 최다",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 13시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘‘가능한 사랑’, 美 골든글로브 4개 부문 후보…역대 한국 영화 최다’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "스포츠동아",
-        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03UmtLNUdwQmV5Z2tjS01mbGJYRXlPQktPVlIzcDNOdU5yREhsUENLa1dmSGdCeWFucTd5aHVfM2o2UndCbERvMHVKSTJMN0YxbGZTaFFscmpLemhXb0RlRXVNaWJOS2hXcEktWXd3?oc=5",
-        "published_at": "2026-12-07T22:39:25Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 13.8,
-          "first_report_at": "2026-12-07T22:39:25Z",
-          "last_report_at": "2026-12-08T12:28:07Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03UmtLNUdwQmV5Z2tjS01mbGJYRXlPQktPVlIzcDNOdU5yREhsUENLa1dmSGdCeWFucTd5aHVfM2o2UndCbERvMHVKSTJMN0YxbGZTaFFscmpLemhXb0RlRXVNaWJOS2hXcEktWXd3?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTBVZ3pHREZncDVuSWJHdmJ3bC1ZdjlCa1NfYlE1cG9QekVGOEpORmthQlhoY2p3dlJvTGlwaDEya3FmbElsaEVFaDAzMEcydjZqcUgwb1dYWEVXRVJKbW51ekxUaWxoVmVwaGRtc09XeW44OHAxZzhPS3JlVG0zYTdRUmIzMTE4X2d2bmdjb9IBZkFVX3lxTE5SN0t1RE5MLWJnb3JlbHczTFRHOERlM3hGVk5md1NhcUxUMmExdHpKcFJsb2JJWVFhdE01Nzd0RkxUb0NxdmpoNTBsTWJjOTIxZ1lTOFBYYmZEMDFPZEJVU2c1ZkJZUQ?oc=5",
-          "sources": [
-            {
-              "name": "SBS 뉴스",
-              "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTBVZ3pHREZncDVuSWJHdmJ3bC1ZdjlCa1NfYlE1cG9QekVGOEpORmthQlhoY2p3dlJvTGlwaDEya3FmbElsaEVFaDAzMEcydjZqcUgwb1dYWEVXRVJKbW51ekxUaWxoVmVwaGRtc09XeW44OHAxZzhPS3JlVG0zYTdRUmIzMTE4X2d2bmdjb9IBZkFVX3lxTE5SN0t1RE5MLWJnb3JlbHczTFRHOERlM3hGVk5md1NhcUxUMmExdHpKcFJsb2JJWVFhdE01Nzd0RkxUb0NxdmpoNTBsTWJjOTIxZ1lTOFBYYmZEMDFPZEJVU2c1ZkJZUQ?oc=5",
-              "published_at": "2026-12-08T12:28:07Z",
-              "headline": "'가능한 사랑' 한국 영화 역대 최다 골든글로브 부문 후보"
-            },
-            {
-              "name": "YTN",
-              "group": "ytn.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kV0ZRUU52NzBQMkRFSHk2UXd4QkJ2cW5UazJlcTA3TkRhM2l4UDZuSUg2WkpHSjRENkpHcDFmR0thb2VEVzVJZHdKbWNXaDNSNG9RSzEyQ2hrdzFCQ1RVdDZNaTZ1dVVJNFpnb1lTeDhVQ3JzUkE?oc=5",
-              "published_at": "2026-12-08T00:35:00Z",
-              "headline": "‘가능한 사랑’, 골든 글로브 4개 부문 후보…한국 영화 역대 최다 노미네이션(종합)"
-            },
-            {
-              "name": "스포츠동아",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03UmtLNUdwQmV5Z2tjS01mbGJYRXlPQktPVlIzcDNOdU5yREhsUENLa1dmSGdCeWFucTd5aHVfM2o2UndCbERvMHVKSTJMN0YxbGZTaFFscmpLemhXb0RlRXVNaWJOS2hXcEktWXd3?oc=5",
-              "published_at": "2026-12-07T22:39:25Z",
-              "headline": "‘가능한 사랑’, 美 골든글로브 4개 부문 후보…역대 한국 영화 최다"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        0,
-        0,
-        3
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 27
-    },
-    {
-      "topic": {
-        "id": "70ce2f1e90617fdb631d",
-        "category": "스포츠",
-        "title": "이강인 리그 2호 도움...AT는 대혼전 끝에 5대6 충격적 역전패",
-        "summary": "이강인 리그 2호 도움...AT는 대혼전 끝에 5대6 충격적 역전패",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 13시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘이강인 리그 2호 도움...AT는 대혼전 끝에 5대6 충격적 역전패’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "조선일보",
-        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXhnRjNhN1BLallCOWd0ZXZLZ001Unp2Q19sbzg4NFRWSjRuZjdEeXNpejF3bUtZTmktSTJyLUVmYzJ4WGNYalRWR0F5enMySnIybXdYT0IySWRBd3lwUUw2eS1jbUVoR0FTMnRjdkNkVk1XYzJpZldrLU5YX2xyVG5HUzNfZUpsdVhV?oc=5",
-        "published_at": "2026-12-06T22:27:37Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 13.4,
-          "first_report_at": "2026-12-06T22:27:37Z",
-          "last_report_at": "2026-12-07T11:53:35Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXhnRjNhN1BLallCOWd0ZXZLZ001Unp2Q19sbzg4NFRWSjRuZjdEeXNpejF3bUtZTmktSTJyLUVmYzJ4WGNYalRWR0F5enMySnIybXdYT0IySWRBd3lwUUw2eS1jbUVoR0FTMnRjdkNkVk1XYzJpZldrLU5YX2xyVG5HUzNfZUpsdVhV?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWVA5cGw4SzNqdzdBVHpvY29NanZBRHlfOFZEWi1YdEtURlNZWDQ2OFY0cFBWVm9HTXBNb2ZOTndlVW9nWkQ1LVl4eGcyWFpaangyV1JaVTfSAVRBVV95cUxPWmVTamZKOVN0aGFmSkxFQklseXlsMEJocUNFTmNaSk1lcGtBZkhidUxMSzhlcEpmVGdYLU14ZE9Gb3JXaDdKUWp2SmJrb1dBQUNsbXY?oc=5",
-          "sources": [
-            {
-              "name": "세계일보",
-              "group": "segye.com",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWVA5cGw4SzNqdzdBVHpvY29NanZBRHlfOFZEWi1YdEtURlNZWDQ2OFY0cFBWVm9HTXBNb2ZOTndlVW9nWkQ1LVl4eGcyWFpaangyV1JaVTfSAVRBVV95cUxPWmVTamZKOVN0aGFmSkxFQklseXlsMEJocUNFTmNaSk1lcGtBZkhidUxMSzhlcEpmVGdYLU14ZE9Gb3JXaDdKUWp2SmJrb1dBQUNsbXY?oc=5",
-              "published_at": "2026-12-07T11:53:35Z",
-              "headline": "이강인, 시즌 2호 도움… ATM, 5-6 역전패"
-            },
-            {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93VVM0MVItQWE2SGpjUUl0S0hfOW1QMGtVZGxsVFJGQjhubFpub0lGUTB0OVU1Vi1YVzBpWnExRWY4MFNFUlhJRmFzV2lzUnlrS1pGdm0zdmhiZm1EMnc0ajAtYURVckxBQ0FBbVBUaEljY2xvcUHSAXZBVV95cUxOYW41dHZTUE5DQ2FCVXlOMXo3VDdzTnRnUmlPOTliMFVWUGgtQTI4bGhQUExRWUpnVDJfTUdlVlhCSG02V08yVC0ycVRiSEIxQk10MGQtblNORngzLXFMemg3RUo4M3BPQUUweG1HUXRWTV9BZXRn?oc=5",
-              "published_at": "2026-12-07T03:43:48Z",
-              "headline": "이강인, 리그 2호 도움‥아틀레티코, 난타전 끝에 5-6 패배"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXhnRjNhN1BLallCOWd0ZXZLZ001Unp2Q19sbzg4NFRWSjRuZjdEeXNpejF3bUtZTmktSTJyLUVmYzJ4WGNYalRWR0F5enMySnIybXdYT0IySWRBd3lwUUw2eS1jbUVoR0FTMnRjdkNkVk1XYzJpZldrLU5YX2xyVG5HUzNfZUpsdVhV?oc=5",
-              "published_at": "2026-12-06T22:27:37Z",
-              "headline": "이강인 리그 2호 도움...AT는 대혼전 끝에 5대6 충격적 역전패"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        0,
         3,
         0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 28
-    },
-    {
-      "topic": {
-        "id": "a4cb48495793075b17bf",
-        "category": "스포츠",
-        "title": "이동국 이후 11년 만의 대기록…이동경, K리그 2년 연속 ‘최고의 별’",
-        "summary": "이동국 이후 11년 만의 대기록…이동경, K리그 2년 연속 ‘최고의 별’",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 10시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘이동국 이후 11년 만의 대기록…이동경, K리그 2년 연속 ‘최고의 별’’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "동아일보",
-        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGenNwaHBKdlo0REY4blhUZFpvaW5KYzVtejNvYUV1WHRnR1VCT0k1c2Y4OVRCNFBlNElBQkVvRUFDb3Qzb3FLLTl1d09vcUZTTmM0ODBYYU9VNUdMNFBjRC0yVzFOa3p6OEROQnczTlp5VGlm0gFmQVVfeXFMTlZPazRQVnAzSlNBVjhOYS1QMnYzc2dtMEFrdC1saDNJNkxSaktHaXUxWlk4YUVIeWNxai0zYlk1cUpXcFJOV2YtSGhSU096OXpGMGZEM3dRdlhxWDZkLXFKblFXTE9R?oc=5",
-        "published_at": "2026-12-07T10:25:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 10.6,
-          "first_report_at": "2026-12-07T10:25:00Z",
-          "last_report_at": "2026-12-07T21:00:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGenNwaHBKdlo0REY4blhUZFpvaW5KYzVtejNvYUV1WHRnR1VCT0k1c2Y4OVRCNFBlNElBQkVvRUFDb3Qzb3FLLTl1d09vcUZTTmM0ODBYYU9VNUdMNFBjRC0yVzFOa3p6OEROQnczTlp5VGlm0gFmQVVfeXFMTlZPazRQVnAzSlNBVjhOYS1QMnYzc2dtMEFrdC1saDNJNkxSaktHaXUxWlk4YUVIeWNxai0zYlk1cUpXcFJOV2YtSGhSU096OXpGMGZEM3dRdlhxWDZkLXFKblFXTE9R?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xc19xY2E1dGZxSzFlU0RDSEg1ZHlWTVpkQlV6ckhPS0lEZ29fY1dReTd6MExpQnR3YlVLVS1zSWpkNTh4dWlpZUYyaGgyd090UG9yWVNRMDJ4UzNlWjJXbdIBeEFVX3lxTFB0RmZOUmFBRm16dHNxYmZhcVYzcWNzeHdIaUFFTnlfYUNXdkxpVmdTRXlONllDT3ZJZ1EwSjlXSTdFWEZmX1BQdU1OOEs5OWstbE1rNHlCbnFDVTBpWVZrUklMZEdMT2NxaGkxb0pVVURUS1BNNVh1eA?oc=5",
-          "sources": [
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xc19xY2E1dGZxSzFlU0RDSEg1ZHlWTVpkQlV6ckhPS0lEZ29fY1dReTd6MExpQnR3YlVLVS1zSWpkNTh4dWlpZUYyaGgyd090UG9yWVNRMDJ4UzNlWjJXbdIBeEFVX3lxTFB0RmZOUmFBRm16dHNxYmZhcVYzcWNzeHdIaUFFTnlfYUNXdkxpVmdTRXlONllDT3ZJZ1EwSjlXSTdFWEZmX1BQdU1OOEs5OWstbE1rNHlCbnFDVTBpWVZrUklMZEdMT2NxaGkxb0pVVURUS1BNNVh1eA?oc=5",
-              "published_at": "2026-12-07T21:00:00Z",
-              "headline": "2년 연속 '최고의 별' 이동경, 'K리그 전설' 이동국과 어깨 나란히"
-            },
-            {
-              "name": "한겨레",
-              "group": "hani.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oTzF5OTFwSm1NamNYVWpRVEc5XzZPSFl6Ul8zRjRvR1JWdEZTYVp2a19iMG9kVW1KMTJaVWVjeXRYMU1xcTFWcFVzamhkb1R1YWNOamhOdXpwaEpzdUExYUhDelo?oc=5",
-              "published_at": "2026-12-07T10:25:00Z",
-              "headline": "2026 K리그 ‘별 중의 별’ 울산 이동경…“한 번도 힘든 상 2년 연속 기뻐”"
-            },
-            {
-              "name": "동아일보",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGenNwaHBKdlo0REY4blhUZFpvaW5KYzVtejNvYUV1WHRnR1VCT0k1c2Y4OVRCNFBlNElBQkVvRUFDb3Qzb3FLLTl1d09vcUZTTmM0ODBYYU9VNUdMNFBjRC0yVzFOa3p6OEROQnczTlp5VGlm0gFmQVVfeXFMTlZPazRQVnAzSlNBVjhOYS1QMnYzc2dtMEFrdC1saDNJNkxSaktHaXUxWlk4YUVIeWNxai0zYlk1cUpXcFJOV2YtSGhSU096OXpGMGZEM3dRdlhxWDZkLXFKblFXTE9R?oc=5",
-              "published_at": "2026-12-07T10:25:00Z",
-              "headline": "이동국 이후 11년 만의 대기록…이동경, K리그 2년 연속 ‘최고의 별’"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        0,
-        2,
-        1
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 29
-    },
-    {
-      "topic": {
-        "id": "33481d47877bfe427ab1",
-        "category": "스포츠",
-        "title": "프로농구 LG, 24점 차로 SK 완파…'승률 5할' 고지 눈앞에",
-        "summary": "프로농구 LG, 24점 차로 SK 완파…'승률 5할' 고지 눈앞에",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 10시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로농구 LG, 24점 차로 SK 완파…'승률 5할' 고지 눈앞에’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "SBS 뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTEJ5ODk2ZEU3Vi15dXRkLVB2emlqdVBrRWJ6ZlEwNDBlZjRDSGJjOUlPeFpZUHNuaTZqRm1OM2hyako4WUhtQlU3S3hnUTFkRFRwZ2Q2RXd4V0lnZ3MtM2xfSEpMVFAyOWVCUGlmNFpXSkswaHVEQVQydnZ0SmFHaVM4RGZYcHpKeVRaZF9DSdIBZkFVX3lxTFA5R0RVUkhjZ0VMMnpaV1NITVEtYmdyQUJYdDliekx0Z1Q4eUJzVFdTSjkxbDRyVXpjb28tZW1KeEJHdmQxNGRzYmI3SlBSdklXLTlHOHFyR0VGVm51d0NuSW5ON0pidw?oc=5",
-        "published_at": "2026-12-07T22:49:53Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 4,
-          "span_hours": 10.4,
-          "first_report_at": "2026-12-07T12:23:23Z",
-          "last_report_at": "2026-12-07T22:49:53Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vRmhxSE5aWnh2ZG9pZ3M4WW11ZTcyN3VXcDdDN1k1cWlHejhKUl9meEoyVGMwQ3gwRVFjSTNhYzNUQXhtVkprQzROc3c0MVo3d0xLQVJEZVFkUQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTEJ5ODk2ZEU3Vi15dXRkLVB2emlqdVBrRWJ6ZlEwNDBlZjRDSGJjOUlPeFpZUHNuaTZqRm1OM2hyako4WUhtQlU3S3hnUTFkRFRwZ2Q2RXd4V0lnZ3MtM2xfSEpMVFAyOWVCUGlmNFpXSkswaHVEQVQydnZ0SmFHaVM4RGZYcHpKeVRaZF9DSdIBZkFVX3lxTFA5R0RVUkhjZ0VMMnpaV1NITVEtYmdyQUJYdDliekx0Z1Q4eUJzVFdTSjkxbDRyVXpjb28tZW1KeEJHdmQxNGRzYmI3SlBSdklXLTlHOHFyR0VGVm51d0NuSW5ON0pidw?oc=5",
-          "sources": [
-            {
-              "name": "SBS 뉴스",
-              "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTEJ5ODk2ZEU3Vi15dXRkLVB2emlqdVBrRWJ6ZlEwNDBlZjRDSGJjOUlPeFpZUHNuaTZqRm1OM2hyako4WUhtQlU3S3hnUTFkRFRwZ2Q2RXd4V0lnZ3MtM2xfSEpMVFAyOWVCUGlmNFpXSkswaHVEQVQydnZ0SmFHaVM4RGZYcHpKeVRaZF9DSdIBZkFVX3lxTFA5R0RVUkhjZ0VMMnpaV1NITVEtYmdyQUJYdDliekx0Z1Q4eUJzVFdTSjkxbDRyVXpjb28tZW1KeEJHdmQxNGRzYmI3SlBSdklXLTlHOHFyR0VGVm51d0NuSW5ON0pidw?oc=5",
-              "published_at": "2026-12-07T22:49:53Z",
-              "headline": "프로농구 LG, 24점 차로 SK 완파…'승률 5할' 고지 눈앞에"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RY1Jva0Y3MVRxX1FRblJlQ1JBbEUxV21qX3pCaE5IaHhCWXJ1bEVrQVNuQzFEWG1mU29RRDA2Z2VBZ3lEQVJFeUgybzlzSC1pZ1RXcnl0S2V4aDDSAWBBVV95cUxPZy1NNEYzdzFmcTRhRGZ6MVhITHBzWEd1enpDc21Jd1drQ0F4Z2hGdWlYeGQyYkFPanVQS0JkUGRQRi1SaDI2MGhtbnZSQjBRZThlcld0bVR1M0swZEROYzA?oc=5",
-              "published_at": "2026-12-07T12:26:26Z",
-              "headline": "프로농구 LG, SK 완파하고 단독 5위…'생일' 양준석 3점포 3방"
-            },
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vRmhxSE5aWnh2ZG9pZ3M4WW11ZTcyN3VXcDdDN1k1cWlHejhKUl9meEoyVGMwQ3gwRVFjSTNhYzNUQXhtVkprQzROc3c0MVo3d0xLQVJEZVFkUQ?oc=5",
-              "published_at": "2026-12-07T12:23:23Z",
-              "headline": "프로농구 LG, '부상 병동' SK에 24점 차 대승…단독 5위 도약"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        0,
-        3,
-        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
