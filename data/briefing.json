@@ -2,7 +2,7 @@
   "schema_version": 2,
   "region": "KR",
   "edition": "daily",
-  "updated_at": "2026-12-11T09:13:06.925025Z",
+  "updated_at": "2026-12-12T05:50:50.431969Z",
   "cards": [
     {
       "id": "52a9262a16035c940564",
@@ -55,7 +55,7 @@
       "category": "문화",
       "title": "그 시절에게 보내는 안녕…정승환, 신곡 '훨훨' 발매",
       "summary": "그 시절에게 보내는 안녕…정승환, 신곡 '훨훨' 발매",
-      "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 2시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "이전 수집(12.11 18:13 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
       "opener": "‘그 시절에게 보내는 안녕…정승환, 신곡 '훨훨' 발매’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
       "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
       "source": "전자신문",
@@ -87,14 +87,15 @@
           }
         ]
       },
-      "selection_rank": 1
+      "selection_rank": 1,
+      "last_collected_at": "2026-12-11T09:13:06.925025Z"
     },
     {
       "id": "cc8b14a2e8a2bb698525",
       "category": "스포츠",
       "title": "KBO 이사회, 박근찬 사무총장 연임 의결···2029년까지 임기 수행",
       "summary": "KBO 이사회, 박근찬 사무총장 연임 의결···2029년까지 임기 수행",
-      "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
       "opener": "‘KBO 이사회, 박근찬 사무총장 연임 의결···2029년까지 임기 수행’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
       "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
       "source": "스포츠경향",
@@ -103,7 +104,7 @@
       "evidence": "headline",
       "coverage": {
         "source_groups": 6,
-        "report_count": 7,
+        "report_count": 8,
         "span_hours": 3.6,
         "first_report_at": "2026-12-10T05:49:00Z",
         "last_report_at": "2026-12-10T09:25:00Z",
@@ -118,18 +119,18 @@
             "headline": "KBO 박근찬 사무총장 연임 확정…임기는 2029년 12월까지"
           },
           {
-            "name": "머니투데이",
-            "group": "mt.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zYnI2WVZIOENra1h2Q2lDNUljaFpNdC16Tk4xYnlvSkNJN2EwR29OSm5VN0FaZm5NaUo0YUowMlpNTDhNdE1FeWxDRGMwRmo2ajdyT0N4U0Y5WmpPQ1pzTHZ3cGp3R19jdUHSAW9BVV95cUxNbFZ0Und0bFVhM1FCNmxrSFYzVFJxdEdoSEFZa1BQanhpRWVRbGxhZFdKMUdBTjhyczhjaGxCVlF1YXAzNWYwalg3RWpNMzJ4cExqOFJGZG92VnJ4ZHNVV09yTXpTYllwMnJnWEJrWjQ?oc=5",
-            "published_at": "2026-12-10T09:01:00Z",
-            "headline": "[공식발표] '1277만 관중 시대' 이끈 KBO 박근찬 사무총장 연임 확정, 2029년까지 3년 더 책임진다"
-          },
-          {
             "name": "조선일보",
             "group": "chosun.com",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdW1nTzM5QUNUY1cwVURtQ1hKYk96QTAtOHB0ajF3Mklvd1o2Y2FBbEZzeVRtS1VRcDdaZTZfOTlQaURVdWVNRXNWT1JUYVFfbGROM2QtMTBZSGt1SVRtekVQNER6SER4TkFpQU84SnJhcEdsN1pobWZpdTVUZXcyRjR0SQ?oc=5",
             "published_at": "2026-12-10T08:52:00Z",
             "headline": "박근찬 KBO 사무총장 연임 의결…2029년 12월까지 임기 수행"
+          },
+          {
+            "name": "일간스포츠",
+            "group": "edaily.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hMjBhM2FodExVWW8yZXhzMmR0ZG94R2xJYkQ3d3FGZldIUVpYU3hiMWpiUWtwNnYza0g2djVDS3VOdVpxc0JmUVFHREdybHA5cVZZVjJKOE03T2s?oc=5",
+            "published_at": "2026-12-10T06:46:00Z",
+            "headline": "KBO 이사회, 박근찬 사무총장 연임 의결"
           },
           {
             "name": "뉴시스",
@@ -139,18 +140,18 @@
             "headline": "박근찬 KBO 사무총장, 이사회서 연임 의결…임기 2029년까지"
           },
           {
+            "name": "뉴스1",
+            "group": "wire:뉴스1",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2YWNEZWpYQmtrYmFLSlhJVE0zZ1R2cVBBazdqcTJxZ3dfSDlQb2hmaTVkUmJXUHFRTFNIblFnanhPekZJbFdHS2FUSmYyRzF6UWtSNVRXRQ?oc=5",
+            "published_at": "2026-12-10T06:29:56Z",
+            "headline": "박근찬 KBO 사무총장, 이사회서 연임 의결…2029년까지 임기"
+          },
+          {
             "name": "스포츠경향",
             "group": "khan.co.kr",
             "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85R2hqckNQUldqVkVtWnl1NlVaUjhuT2ZoVmdLRjd4RG9QMDkxTzgzNmJPOUliWkN1QzRUdk5DTW5XakNwdVJ3NFNDSVdTcG1jT21JLWtNWnp0R0ZqdHfSAWNBVV95cUxPdnhLNS1aMmt6ZUlHUXROeDFfZ1RTRU93SzVCVGhBd1ZuUmhJS05DODlSM2FRQWJqS014UUNva2JiczFNNHRSRl9mT1R5VHFTUzBWaVFlNGl1b0NhWXNzdVFDSGs?oc=5",
             "published_at": "2026-12-10T06:15:00Z",
             "headline": "KBO 이사회, 박근찬 사무총장 연임 의결···2029년까지 임기 수행"
-          },
-          {
-            "name": "연합뉴스",
-            "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BbDRDWm1vOWNkYUFoaHBWNVdzVTRyNk40dDVTVlRjSUZzUGtnb2xRdncwdXQ2SDYzbDZmVVZEOVdab1FoMTJwZ0x6Y2lMNTZEVVl6NjVTU2ZpWGPSAWBBVV95cUxPSkNzakdfeUtheHJOaTBDSkU4dG9tU2xyX3VrT2dwRDVwTlIwV1hFSzZlNkc4NmVIcEhONkVVMnlfWFhYTVNMbGozWHJjOXJ6OWJpYTk0bWlib2lBUGdkcmk?oc=5",
-            "published_at": "2026-12-10T06:06:24Z",
-            "headline": "KBO 이사회, 박근찬 사무총장 연임 의결"
           }
         ]
       },
@@ -232,81 +233,39 @@
       "last_collected_at": "2026-12-09T20:51:13.718585Z"
     },
     {
-      "id": "00bd49b7ddfaf5ca4b25",
+      "id": "1c27a029f06870522c79",
       "category": "생활",
-      "title": "국힘 배현진 \"강유정, 스쿨존 속도 등 교통법규 모두 26건 위반\"",
-      "summary": "국힘 배현진 \"강유정, 스쿨존 속도 등 교통법규 모두 26건 위반\"",
-      "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 45시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘국힘 배현진 \"강유정, 스쿨존 속도 등 교통법규 모두 26건 위반\"’라는 소식을 봤어요. 이런 변화가 일상에 도움이 될 것 같아요?",
+      "title": "횡성군, 성평등가족부 주관 ‘가족친화인증’ 재인증",
+      "summary": "횡성군, 성평등가족부 주관 ‘가족친화인증’ 재인증",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 13시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘횡성군, 성평등가족부 주관 ‘가족친화인증’ 재인증’라는 소식을 봤어요. 이런 변화가 일상에 도움이 될 것 같아요?",
       "context": "제도 시행일과 적용 대상은 원문·공식 안내를 확인하고, 정치적 입장이나 개인 사정을 단정하지 마세요.",
-      "source": "YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iY08wdF9TQ2xQQ2Z2anE5eTJ0VU1nRV9iQ0FVcGc3eG9aWlBDTTdsTExQNHpaSzRzejBPcTRqZlZEZzEtdW0tcWYyUC14MThoNklmSUpEM3IzU1dlQXc?oc=5",
-      "published_at": "2026-12-09T13:59:00Z",
+      "source": "세계일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KaFBmTHN6MmJaS2dQLVRNNmd5Z05sMVFzaTFmTUpkWDRvVGg3UmFISW9OUkJTZWFXN2JNWkZoNDh3VDZILXYtMnl0Y0NJMFN20gFUQVVfeXFMTzZ4VFF2TGpBN183Nno1NEc0TVllQndVYW03bmZkLUhmQnN6V2xPakQxOTNTZHNPV2I5WVFmQUVwQWFoM1BHNHZCYmpUeEF4d2ozZ2xZ?oc=5",
+      "published_at": "2026-12-10T14:30:00Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 8,
-        "report_count": 11,
-        "span_hours": 45.0,
-        "first_report_at": "2026-12-09T05:52:00Z",
-        "last_report_at": "2026-12-11T02:50:45Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aSmFCRElobEIzcF9mSkxwZVRmQmJ5ZmlzWkRGTzducmVCYk9QM3o3RFFCSGFlbUs3MHkzemRRRkhaYURWcjA3NTQ4Q05ZRkJwcjJFU2lIeGZXNDg?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pckJhZnVLV0xhakdxSjctcTdRLXRLNW9kX2FpZWVrVi1qRm1PQ0ZZLW9CT0FTT0R5bVl0bS1YeDdjTXNNR0tPd211RlIyS18ySWFvRE16dktkYknSAWBBVV95cUxNNEt5RnlOU2cxSnNBZmFPS0ZHTUhPaGZHY3prcTRhTkNsbC1jczNNUkVhc0ZzbG53M2VSOVd4c29rcnVqSW40d2RiMHFBczZrSWJtWk5MSkNreVltbm05M0w?oc=5",
+        "source_groups": 2,
+        "report_count": 2,
+        "span_hours": 13.5,
+        "first_report_at": "2026-12-10T01:00:40Z",
+        "last_report_at": "2026-12-10T14:30:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tUU9MLXhtME5RMXVRSms0Y0pIQXM2YUpnRTlGbkZuUEtJdUFjb29BTkd5UGQ4dmtEWlF1ZTVDWXR5VWxyRTFpaDRCT090NGNBdFBaZGdOdVlmWlXSAWBBVV95cUxPek1idFhjMk9KdDRacGphLWJGUHNBYkVzUEVFQzRkbWpwNzliOTctSjltUVQyZWdnbVpyaGF0VWVxdGRJN1p5ODdvUHplRzFjU1RxV2Npa0RhTW9keHJ5ajQ?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KaFBmTHN6MmJaS2dQLVRNNmd5Z05sMVFzaTFmTUpkWDRvVGg3UmFISW9OUkJTZWFXN2JNWkZoNDh3VDZILXYtMnl0Y0NJMFN20gFUQVVfeXFMTzZ4VFF2TGpBN183Nno1NEc0TVllQndVYW03bmZkLUhmQnN6V2xPakQxOTNTZHNPV2I5WVFmQUVwQWFoM1BHNHZCYmpUeEF4d2ozZ2xZ?oc=5",
         "sources": [
+          {
+            "name": "세계일보",
+            "group": "segye.com",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KaFBmTHN6MmJaS2dQLVRNNmd5Z05sMVFzaTFmTUpkWDRvVGg3UmFISW9OUkJTZWFXN2JNWkZoNDh3VDZILXYtMnl0Y0NJMFN20gFUQVVfeXFMTzZ4VFF2TGpBN183Nno1NEc0TVllQndVYW03bmZkLUhmQnN6V2xPakQxOTNTZHNPV2I5WVFmQUVwQWFoM1BHNHZCYmpUeEF4d2ozZ2xZ?oc=5",
+            "published_at": "2026-12-10T14:30:00Z",
+            "headline": "횡성군, 성평등가족부 주관 ‘가족친화인증’ 재인증"
+          },
           {
             "name": "연합뉴스",
             "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pckJhZnVLV0xhakdxSjctcTdRLXRLNW9kX2FpZWVrVi1qRm1PQ0ZZLW9CT0FTT0R5bVl0bS1YeDdjTXNNR0tPd211RlIyS18ySWFvRE16dktkYknSAWBBVV95cUxNNEt5RnlOU2cxSnNBZmFPS0ZHTUhPaGZHY3prcTRhTkNsbC1jczNNUkVhc0ZzbG53M2VSOVd4c29rcnVqSW40d2RiMHFBczZrSWJtWk5MSkNreVltbm05M0w?oc=5",
-            "published_at": "2026-12-11T02:50:45Z",
-            "headline": "여야, 강유정 교통법규 위반 이력 질타…자료 제출 놓고는 공방"
-          },
-          {
-            "name": "동아일보",
-            "group": "donga.com",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CVUhERVFZQkhKQXpqMVlZZllYYVNiaS0yRzU0U0E0S0NMQ1dnaE5aQVFQeWVJSWx2R01rV1RySU9DT3ZQQ1FyMVYtVU92MmlTR050MVI0eVUzVVY0RU1WWjNneHJpM0Y1ekdZQnBvcFhfaU1ReHRz0gFmQVVfeXFMT3RBYXdDMktEVnR5aFNtY3NobHFXTnpUM0ZoZk9CTHlZOExNdkVzN1VFXzBndHh6bV9LUkhvNU9MMzRTVnRPdGtBX2hoWkMza2s3RUVmaE9idzJJd2lRRGFkb2RjV2Rn?oc=5",
-            "published_at": "2026-12-11T02:29:00Z",
-            "headline": "‘교통위반 26건’ 강유정 “모두 내가 운전한건 아니지만 송구”"
-          },
-          {
-            "name": "파이낸셜뉴스",
-            "group": "fnnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBncE5GeFh1d3RqRC0tRTFlZjJweHVFWGl1RWNzVENSTUpiWU0wcHVLOExySURaQlVXMl9IVXBtZWYwYndrakJoSE1vakVSSlZpOXBRRzdaaTBpZw?oc=5",
-            "published_at": "2026-12-09T22:26:45Z",
-            "headline": "배현진 \"강유정, 벌금 100만원 등 교통법규 26차례 위반…포르쉐 운전 본인이 안했나\""
-          },
-          {
-            "name": "YTN",
-            "group": "ytn.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iY08wdF9TQ2xQQ2Z2anE5eTJ0VU1nRV9iQ0FVcGc3eG9aWlBDTTdsTExQNHpaSzRzejBPcTRqZlZEZzEtdW0tcWYyUC14MThoNklmSUpEM3IzU1dlQXc?oc=5",
-            "published_at": "2026-12-09T13:59:00Z",
-            "headline": "국힘 배현진 \"강유정, 스쿨존 속도 등 교통법규 모두 26건 위반\""
-          },
-          {
-            "name": "서울신문",
-            "group": "seoul.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LVFRITlE1d1ViZVVCNEx5U0w5MFYwa1FPWEl3VHNKUS0yaS1kODF0ZXF2aUp3T2gtNGFxcXVFZjUyb2R2MUlkQV9SZUxmejNpRzBLdVQ1blBpR3lRQjBOZ0IycUhwaEpyd2R4c21ZZw?oc=5",
-            "published_at": "2026-12-09T08:27:38Z",
-            "headline": "한준호만? 강유정도…“스쿨존·실버존 ‘쌩쌩’, 교통법규 위반 총 26건”"
-          },
-          {
-            "name": "중앙일보",
-            "group": "joongang.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84TUhWYmNSdzNWRkY5UjZzYTg4ald6NzFqN2VhMlJlSXFsUnRpLWszWXl0Nk1xclktbENwUVBYNC1DNGUwcnpsYlNUT19CS1dHUXZwMmFn?oc=5",
-            "published_at": "2026-12-09T06:45:18Z",
-            "headline": "강유정, 스쿨존 8건이 전부 아니었다…교통법규 위반 총 26건"
-          },
-          {
-            "name": "머니투데이",
-            "group": "mt.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EQVktVDNwYnN2ODBOdzJ3SkNYTXNTWl94S19mX0NqdFpFRGtKWFJpZFEzc3Fxd1drdVBnblM1OEkzTDVYbzdLaDZEUGhkcDBjUUEtVjZodVpxYUR6bmEteUNDaTFNdjN4cDAtU9IBckFVX3lxTE4xOU1rTlU4YmtWRnlNVEZZTHE3Zk5XalA0VzNrcVBJQ1FjaXVtd29VM3dlVlJLc1h2UGp6OUswRjR3akFXd3Y2Uy1DNk82cGp3cnNhMUJaN3RmQzh0ZWNrckV4THR3Q0IzbFNheDRSendvQQ?oc=5",
-            "published_at": "2026-12-09T06:26:56Z",
-            "headline": "배현진 \"강유정, 1년 12차례 교통법규 위반에 100만원 벌금…해명하라\""
-          },
-          {
-            "name": "뉴스1",
-            "group": "wire:뉴스1",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3MDFRZ21RUzdUM1dpTjlmNTVaZXdhT1FrOHV4NThYcU5tVmhhUE9sX3FmVllvNlVQa1FJMkxsQ2laakxSUVZJMVZEUUVTWm1GZm5TU2t6c0xTUQ?oc=5",
-            "published_at": "2026-12-09T06:17:51Z",
-            "headline": "배현진 \"강유정, 스쿨존 등 교통 위반 총 26건…2023년에만 12차례\""
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tUU9MLXhtME5RMXVRSms0Y0pIQXM2YUpnRTlGbkZuUEtJdUFjb29BTkd5UGQ4dmtEWlF1ZTVDWXR5VWxyRTFpaDRCT090NGNBdFBaZGdOdVlmWlXSAWBBVV95cUxPek1idFhjMk9KdDRacGphLWJGUHNBYkVzUEVFQzRkbWpwNzliOTctSjltUVQyZWdnbVpyaGF0VWVxdGRJN1p5ODdvUHplRzFjU1RxV2Npa0RhTW9keHJ5ajQ?oc=5",
+            "published_at": "2026-12-10T01:00:40Z",
+            "headline": "횡성군, 가족친화인증 재인증…일·가정 양립 노력 인정"
           }
         ]
       },
