@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-16T17:10:19.259329Z",
+  "updated_at": "2026-12-17T00:01:36.982990Z",
   "tracking_started_at": "2026-12-14T07:49:58.843698Z",
-  "snapshot_count": 4,
+  "snapshot_count": 5,
   "cards": [
     {
       "topic": {
@@ -89,10 +89,10 @@
       "source_groups": 8,
       "daily_sources": [
         7,
-        2,
+        1,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -100,78 +100,85 @@
     },
     {
       "topic": {
-        "id": "8784c3709ce9804a65e7",
-        "category": "스포츠",
-        "title": "‘골대 강타+자책골 유도’ 이강인의 빛바랜 맹활약…아틀레티코 4경기째 무승",
-        "summary": "‘골대 강타+자책골 유도’ 이강인의 빛바랜 맹활약…아틀레티코 4경기째 무승",
-        "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 55시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘‘골대 강타+자책골 유도’ 이강인의 빛바랜 맹활약…아틀레티코 4경기째 무승’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "스포츠경향",
-        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90bUZLREt6dGJiSTZQMGtRc3pGV0h6X2hMeEtWTVU1dE5aRGdhMkNhdmVaeWFtT3poNjBsNFUyYjUxdXFxdDNxZ3F3cnlvNVFEeU83Sjc2OF9iZHotelHSAWNBVV95cUxQSzl0OUUwUWQ3RC05ZldKcFE0Y2xxMWNNX2FUMVgzbXdfUEN4ZWYyRHRMVGx0WkNkeTk5bkdPcXZkSVBDcjBTa19pYXdsbFFiV1U3bFkzRXV6Wi1xemdWaS1NNzQ?oc=5",
-        "published_at": "2026-12-13T23:20:00Z",
+        "id": "fbe1daf617bb42794c29",
+        "category": "기술·과학",
+        "title": "LG전자 피지컬 AI 기술, 글로벌 안전 인증 획득",
+        "summary": "LG전자 피지컬 AI 기술, 글로벌 안전 인증 획득",
+        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 69시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘LG전자 피지컬 AI 기술, 글로벌 안전 인증 획득’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+        "source": "주간동아",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PYkQ0aUI3QmhyTDk3TGJmcGFtQ0paTWJYN1IzSEpRWFItVUw5UU9YNmthODh6S2g5ck53R2M1TS03eTB2V1ZOMzVsNW1EYmNiTUlmWERucXNjZEtEQjNhdUpvV0NhckpM?oc=5",
+        "published_at": "2026-12-16T22:00:01Z",
         "evidence": "headline",
         "coverage": {
-          "source_groups": 6,
-          "report_count": 10,
-          "span_hours": 55.2,
-          "first_report_at": "2026-12-13T22:56:26Z",
-          "last_report_at": "2026-12-16T06:10:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QMG1IZ0dCTXhyakFtUzBfazZCWE1kbHR5bmRzMEVzS2VjckZ0LXFjbUkycTVyUWk3M3R3TVFyQzVBOW9RQTA5bFpmTDhveEhEeVFzRkxhbVJfU0V3UFB2adIBeEFVX3lxTFBtN01DYnFCU2owdlJxWFF2Rmp1cGVDbm9Cd0JJRVdydzFZNmF5OVl2cFdBQlpXdkFOTFdDR1dSYi1TeUJkUXFoM3VUUW5iNHRxRVFQdm1xd0xvRVRQV21acXVaT1pOVzNxQzNkLUprVWxLLV9QV19Faw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcTVNeDUyTmVnUjBrODdCX3pXdm1uMURZUi0yNnhkV1VyNXBrdnNLeUs5R3lRVFpuNDFyTlFjS01oV0h3NjkzT1FEYTBxa0kwajRCcXNBWkVCdkE?oc=5",
+          "source_groups": 7,
+          "report_count": 9,
+          "span_hours": 69.0,
+          "first_report_at": "2026-12-14T01:00:00Z",
+          "last_report_at": "2026-12-16T22:00:01Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lcUU1SnFhSmpMVDh3RTVVTkZLdm1BdHQxbi10Zmx6a2p4ckZ4djgwcENHQTZPbkk2MHA2U01OV1dhWVl2WlpnZHVSQ2I1QTEtS1RCbHF1ZDluU2ZDbHd6R1lZTzJHSURxWV94MzdFQm5VcEFoZW85TtIBeEFVX3lxTE9lcUU1SnFhSmpMVDh3RTVVTkZLdm1BdHQxbi10Zmx6a2p4ckZ4djgwcENHQTZPbkk2MHA2U01OV1dhWVl2WlpnZHVSQ2I1QTEtS1RCbHF1ZDluU2ZDbHd6R1lZTzJHSURxWV94MzdFQm5VcEFoZW85Tg?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PYkQ0aUI3QmhyTDk3TGJmcGFtQ0paTWJYN1IzSEpRWFItVUw5UU9YNmthODh6S2g5ck53R2M1TS03eTB2V1ZOMzVsNW1EYmNiTUlmWERucXNjZEtEQjNhdUpvV0NhckpM?oc=5",
           "sources": [
             {
-              "name": "일간스포츠",
+              "name": "주간동아",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PYkQ0aUI3QmhyTDk3TGJmcGFtQ0paTWJYN1IzSEpRWFItVUw5UU9YNmthODh6S2g5ck53R2M1TS03eTB2V1ZOMzVsNW1EYmNiTUlmWERucXNjZEtEQjNhdUpvV0NhckpM?oc=5",
+              "published_at": "2026-12-16T22:00:01Z",
+              "headline": "LG전자 피지컬 AI 기술, 글로벌 안전 인증 획득"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MeUVTcHUyNDZjSVFDaE45NGxEeEltZzR6OTF1VHlWeDdhVEpQaWg2ZGI2VUljUldTSkJnQ1ExSVA1Qy1WemFyc1JTeUxGNWstQ2Q3bmRXNENGQ0MydGpKMEE2OTl2LTY4S19mUEo1dHRKWjDSAXNBVV95cUxNTHlFU3B1MjQ2Y0lRQ2hOOTRsRHhJbWc0ejkxdVR5Vng3YVRKUGloNmRiNlVJY1JXU0pCZ0NRMUlQNUMtVnphcnNSU3lMRjVrLUNkN25kVzRDRkNDMnRqSjBBNjk5di02OEtfZlBKNXR0Slow?oc=5",
+              "published_at": "2026-12-14T04:25:00Z",
+              "headline": "LG전자, 피지컬AI 국제 안전인증 획득... \"국내외 로봇기업 중 처음\""
+            },
+            {
+              "name": "전자신문",
+              "group": "etnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WTGJFdjVtOVV0NjFyMXpPSFd6MlFHVm1DYWZuMjhqcUZxekJqNklNa1lYcjIyWXduYlRIaGNZSnp5d2dWUTNHT2I2WFZ2QQ?oc=5",
+              "published_at": "2026-12-14T03:40:34Z",
+              "headline": "LG전자, 피지컬 AI 기술 글로벌 안전 인증 획득...로봇 상용화 '한걸음'"
+            },
+            {
+              "name": "한겨레",
+              "group": "hani.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMUctQ2pvdFpaQnk5NkRJUWEzaUREUW5xejVsRWxPMzlqSGdudW9fU1dhSmJNdzBnc0N5TVQyWW12Y1M2UGZScWtTVlEyUS1iRGhZM0YyUnZVNXhYVmhHd3E3b1lHd2dyb0E?oc=5",
+              "published_at": "2026-12-14T02:26:00Z",
+              "headline": "LG전자, ‘로봇용’ 피지컬 AI 안전 글로벌 인증 획득"
+            },
+            {
+              "name": "IT조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jSDdtMFlPODNGZ29iOVo2Q0Z5ZEFGQnZjb2xLUTFFenpyXzdVbF9jc3Q5LVl1YUZWbU9ZTlVKSzRXTGZkWXJPTlAyZFpQRkVIUEh2cWNZSFp0Z0sxdEdTT2NXbGt0WWNhcTY1SHpHRlA1UGM30gF0QVVfeXFMT2NIN20wWU84M0Znb2I5WjZDRnlkQUZCdmNvbEtRMUV6enJfN1VsX2NzdDktWXVhRlZtT1lOVUpLNFdMZmRZck9OUDJkWlBGRUhQSHZxY1lIWnRnSzF0R1NPY1dsa3RZY2FxNjVIekdGUDVQYzc?oc=5",
+              "published_at": "2026-12-14T01:20:44Z",
+              "headline": "LG전자, 로봇 피지컬 AI 안전 인증 획득"
+            },
+            {
+              "name": "마켓인",
               "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcTVNeDUyTmVnUjBrODdCX3pXdm1uMURZUi0yNnhkV1VyNXBrdnNLeUs5R3lRVFpuNDFyTlFjS01oV0h3NjkzT1FEYTBxa0kwajRCcXNBWkVCdkE?oc=5",
-              "published_at": "2026-12-16T06:10:00Z",
-              "headline": "‘韓 최고’ 이강인, 몸값 507억원 유지…아틀레티코서 7번째로 높다"
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sbm9Hd0Z1cnp4NlBwQ0ZXNzdkZDBNOUFhS2tJYU94d1JHUWd6MER4cEgxT2ZRTkpyUmluTktsRXZTRUVIRTNGa1ljVG1GSWIwdnFfUmVBemV4aWtBS1Q1Q0cxdVVxVUVDSC1IcmRZaHRDM3M?oc=5",
+              "published_at": "2026-12-14T01:00:05Z",
+              "headline": "LG전자, 로봇 AI 첫 UL 안전 인증…테네시 공장 실증 데이터 활용"
             },
             {
               "name": "뉴시스",
               "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tbFk0dVJfUy1iMlZodm5FUU5DUXNNcXIycFpHMGNCSUloNGgzblgxdVh5ZnZXMk4yWnVmV0dxeEI1SXhWSW1JWVp1LUlMMVZ5dU5KTVdzcHhKQkVmY0UxWtIBeEFVX3lxTE1HY01GRzUweGtFN2dyRG5ibU1TZjMxQzBWS2YtUlBFV0RxNHFrcVZ5VEl1TEFtU3owVzZ1ZklMNXUwUWpzYXNnNEh2WklpVVVWWVBOQW1fWVktUXhyaEpNeF96c3gweWkzaFdnN3dVZ1J6cVcya1MwZA?oc=5",
-              "published_at": "2026-12-15T22:00:00Z",
-              "headline": "'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다"
-            },
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jM0tCSjBzQ1dtdmdBZ2ZhV1Z0S3RtUW1qUnlXQTh0bGJ6WEZ6NjJkMWZwNXBwR3RYeXFDR2VmS3MwZHNOamxOanJJSGgzRmJSTlFVbUdqbjN6c3IzZG5NTW5iY1VNUQ?oc=5",
-              "published_at": "2026-12-15T09:30:00Z",
-              "headline": "\"이강인 걷어차 버리겠다\"…아틀레티코 홈 팬들의 뜨거운 환영, 아기레 감독 \"평생 감사할 클럽\""
-            },
-            {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NeFlGQjdqbWRQb1RSUHFEeXdTMTVtMFROMzNXdXRlYlF6M0kwUHFjTEhpZmVzajFwVXlrNGdvOWphaVZscGNmX3lnQV9SSEFTR1diVjB5UFVkTXB0QUtZeGRVOWNyeENlamFpMW1ScXdYcGUwamNQTmp0Wm9VZw?oc=5",
-              "published_at": "2026-12-14T02:47:00Z",
-              "headline": "\"충격\" 韓 축구 에이스 이강인 작심 발언! \"정말 속상하다…점검하고 개선해야한다\" 발렌시아와 2-2 무승부 '12월 0승'"
-            },
-            {
-              "name": "SPOTV NEWS",
-              "group": "spotvnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtSTlZTnRwMUhSQlgyOE9pQ1lYU09Fa3dyaWkxVTgwMlBpd2ZLNWRTX21yMWIzOEVhSkl6S1pDcDBDa3B5cjF0b0V1QXRUZG9uWmtrS0hqaVhkQmJMeVpaMWpfR0JWUVVpX3lJbFUwN3Y?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lcUU1SnFhSmpMVDh3RTVVTkZLdm1BdHQxbi10Zmx6a2p4ckZ4djgwcENHQTZPbkk2MHA2U01OV1dhWVl2WlpnZHVSQ2I1QTEtS1RCbHF1ZDluU2ZDbHd6R1lZTzJHSURxWV94MzdFQm5VcEFoZW85TtIBeEFVX3lxTE9lcUU1SnFhSmpMVDh3RTVVTkZLdm1BdHQxbi10Zmx6a2p4ckZ4djgwcENHQTZPbkk2MHA2U01OV1dhWVl2WlpnZHVSQ2I1QTEtS1RCbHF1ZDluU2ZDbHd6R1lZTzJHSURxWV94MzdFQm5VcEFoZW85Tg?oc=5",
               "published_at": "2026-12-14T01:00:00Z",
-              "headline": "'이강인, 자책골 유도'→공격수 중 최고 평점 '맹활약'...아틀레티코는 발렌시아와 2-2 무승부 '답답한 흐름 계속'"
-            },
-            {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90bUZLREt6dGJiSTZQMGtRc3pGV0h6X2hMeEtWTVU1dE5aRGdhMkNhdmVaeWFtT3poNjBsNFUyYjUxdXFxdDNxZ3F3cnlvNVFEeU83Sjc2OF9iZHotelHSAWNBVV95cUxQSzl0OUUwUWQ3RC05ZldKcFE0Y2xxMWNNX2FUMVgzbXdfUEN4ZWYyRHRMVGx0WkNkeTk5bkdPcXZkSVBDcjBTa19pYXdsbFFiV1U3bFkzRXV6Wi1xemdWaS1NNzQ?oc=5",
-              "published_at": "2026-12-13T23:20:00Z",
-              "headline": "‘골대 강타+자책골 유도’ 이강인의 빛바랜 맹활약…아틀레티코 4경기째 무승"
+              "headline": "LG전자, 피지컬 AI 글로벌 안전 인증 획득…안전 신뢰성 높인다"
             }
           ]
         }
       },
-      "source_groups": 6,
+      "source_groups": 7,
       "daily_sources": [
-        5,
-        1,
-        2
+        6,
+        0,
+        1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -250,7 +257,7 @@
         6,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -325,11 +332,11 @@
       },
       "source_groups": 6,
       "daily_sources": [
-        0,
-        6,
+        2,
+        4,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -408,90 +415,11 @@
         0,
         6
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 5
-    },
-    {
-      "topic": {
-        "id": "fbe1daf617bb42794c29",
-        "category": "기술·과학",
-        "title": "LG전자, 로봇 피지컬 AI 안전 인증 획득",
-        "summary": "LG전자, 로봇 피지컬 AI 안전 인증 획득",
-        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘LG전자, 로봇 피지컬 AI 안전 인증 획득’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
-        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-        "source": "IT조선",
-        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jSDdtMFlPODNGZ29iOVo2Q0Z5ZEFGQnZjb2xLUTFFenpyXzdVbF9jc3Q5LVl1YUZWbU9ZTlVKSzRXTGZkWXJPTlAyZFpQRkVIUEh2cWNZSFp0Z0sxdEdTT2NXbGt0WWNhcTY1SHpHRlA1UGM30gF0QVVfeXFMT2NIN20wWU84M0Znb2I5WjZDRnlkQUZCdmNvbEtRMUV6enJfN1VsX2NzdDktWXVhRlZtT1lOVUpLNFdMZmRZck9OUDJkWlBGRUhQSHZxY1lIWnRnSzF0R1NPY1dsa3RZY2FxNjVIekdGUDVQYzc?oc=5",
-        "published_at": "2026-12-14T01:20:44Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 6,
-          "report_count": 8,
-          "span_hours": 3.4,
-          "first_report_at": "2026-12-14T01:00:00Z",
-          "last_report_at": "2026-12-14T04:25:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lcUU1SnFhSmpMVDh3RTVVTkZLdm1BdHQxbi10Zmx6a2p4ckZ4djgwcENHQTZPbkk2MHA2U01OV1dhWVl2WlpnZHVSQ2I1QTEtS1RCbHF1ZDluU2ZDbHd6R1lZTzJHSURxWV94MzdFQm5VcEFoZW85TtIBeEFVX3lxTE9lcUU1SnFhSmpMVDh3RTVVTkZLdm1BdHQxbi10Zmx6a2p4ckZ4djgwcENHQTZPbkk2MHA2U01OV1dhWVl2WlpnZHVSQ2I1QTEtS1RCbHF1ZDluU2ZDbHd6R1lZTzJHSURxWV94MzdFQm5VcEFoZW85Tg?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MeUVTcHUyNDZjSVFDaE45NGxEeEltZzR6OTF1VHlWeDdhVEpQaWg2ZGI2VUljUldTSkJnQ1ExSVA1Qy1WemFyc1JTeUxGNWstQ2Q3bmRXNENGQ0MydGpKMEE2OTl2LTY4S19mUEo1dHRKWjDSAXNBVV95cUxNTHlFU3B1MjQ2Y0lRQ2hOOTRsRHhJbWc0ejkxdVR5Vng3YVRKUGloNmRiNlVJY1JXU0pCZ0NRMUlQNUMtVnphcnNSU3lMRjVrLUNkN25kVzRDRkNDMnRqSjBBNjk5di02OEtfZlBKNXR0Slow?oc=5",
-          "sources": [
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MeUVTcHUyNDZjSVFDaE45NGxEeEltZzR6OTF1VHlWeDdhVEpQaWg2ZGI2VUljUldTSkJnQ1ExSVA1Qy1WemFyc1JTeUxGNWstQ2Q3bmRXNENGQ0MydGpKMEE2OTl2LTY4S19mUEo1dHRKWjDSAXNBVV95cUxNTHlFU3B1MjQ2Y0lRQ2hOOTRsRHhJbWc0ejkxdVR5Vng3YVRKUGloNmRiNlVJY1JXU0pCZ0NRMUlQNUMtVnphcnNSU3lMRjVrLUNkN25kVzRDRkNDMnRqSjBBNjk5di02OEtfZlBKNXR0Slow?oc=5",
-              "published_at": "2026-12-14T04:25:00Z",
-              "headline": "LG전자, 피지컬AI 국제 안전인증 획득... \"국내외 로봇기업 중 처음\""
-            },
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WTGJFdjVtOVV0NjFyMXpPSFd6MlFHVm1DYWZuMjhqcUZxekJqNklNa1lYcjIyWXduYlRIaGNZSnp5d2dWUTNHT2I2WFZ2QQ?oc=5",
-              "published_at": "2026-12-14T03:40:34Z",
-              "headline": "LG전자, 피지컬 AI 기술 글로벌 안전 인증 획득...로봇 상용화 '한걸음'"
-            },
-            {
-              "name": "한겨레",
-              "group": "hani.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMUctQ2pvdFpaQnk5NkRJUWEzaUREUW5xejVsRWxPMzlqSGdudW9fU1dhSmJNdzBnc0N5TVQyWW12Y1M2UGZScWtTVlEyUS1iRGhZM0YyUnZVNXhYVmhHd3E3b1lHd2dyb0E?oc=5",
-              "published_at": "2026-12-14T02:26:00Z",
-              "headline": "LG전자, ‘로봇용’ 피지컬 AI 안전 글로벌 인증 획득"
-            },
-            {
-              "name": "IT조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jSDdtMFlPODNGZ29iOVo2Q0Z5ZEFGQnZjb2xLUTFFenpyXzdVbF9jc3Q5LVl1YUZWbU9ZTlVKSzRXTGZkWXJPTlAyZFpQRkVIUEh2cWNZSFp0Z0sxdEdTT2NXbGt0WWNhcTY1SHpHRlA1UGM30gF0QVVfeXFMT2NIN20wWU84M0Znb2I5WjZDRnlkQUZCdmNvbEtRMUV6enJfN1VsX2NzdDktWXVhRlZtT1lOVUpLNFdMZmRZck9OUDJkWlBGRUhQSHZxY1lIWnRnSzF0R1NPY1dsa3RZY2FxNjVIekdGUDVQYzc?oc=5",
-              "published_at": "2026-12-14T01:20:44Z",
-              "headline": "LG전자, 로봇 피지컬 AI 안전 인증 획득"
-            },
-            {
-              "name": "마켓인",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sbm9Hd0Z1cnp4NlBwQ0ZXNzdkZDBNOUFhS2tJYU94d1JHUWd6MER4cEgxT2ZRTkpyUmluTktsRXZTRUVIRTNGa1ljVG1GSWIwdnFfUmVBemV4aWtBS1Q1Q0cxdVVxVUVDSC1IcmRZaHRDM3M?oc=5",
-              "published_at": "2026-12-14T01:00:05Z",
-              "headline": "LG전자, 로봇 AI 첫 UL 안전 인증…테네시 공장 실증 데이터 활용"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lcUU1SnFhSmpMVDh3RTVVTkZLdm1BdHQxbi10Zmx6a2p4ckZ4djgwcENHQTZPbkk2MHA2U01OV1dhWVl2WlpnZHVSQ2I1QTEtS1RCbHF1ZDluU2ZDbHd6R1lZTzJHSURxWV94MzdFQm5VcEFoZW85TtIBeEFVX3lxTE9lcUU1SnFhSmpMVDh3RTVVTkZLdm1BdHQxbi10Zmx6a2p4ckZ4djgwcENHQTZPbkk2MHA2U01OV1dhWVl2WlpnZHVSQ2I1QTEtS1RCbHF1ZDluU2ZDbHd6R1lZTzJHSURxWV94MzdFQm5VcEFoZW85Tg?oc=5",
-              "published_at": "2026-12-14T01:00:00Z",
-              "headline": "LG전자, 피지컬 AI 글로벌 안전 인증 획득…안전 신뢰성 높인다"
-            }
-          ]
-        }
-      },
-      "source_groups": 6,
-      "daily_sources": [
-        6,
-        0,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 6
     },
     {
       "topic": {
@@ -555,87 +483,15 @@
       },
       "source_groups": 5,
       "daily_sources": [
-        2,
+        3,
         1,
-        2
+        1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 7
-    },
-    {
-      "topic": {
-        "id": "7850f73e07e095c36e3f",
-        "category": "경제·주식",
-        "title": "[월가프리뷰]오라클·마이크론 실적에 AI 투심 회복 달렸다",
-        "summary": "[월가프리뷰]오라클·마이크론 실적에 AI 투심 회복 달렸다",
-        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 25시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘[월가프리뷰]오라클·마이크론 실적에 AI 투심 회복 달렸다’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
-        "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
-        "source": "뉴스1",
-        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aUzdObnRfYVNhMUhocmtyZDNpVVdBbDFXNVAzWGJDcWhIQy1yN2RNV05MYlJmZzl2aHhESVBUNjFMSVFPRVJEQ2pQdWVtSGJmRktMdG5KTDA?oc=5",
-        "published_at": "2026-12-13T22:00:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 8,
-          "span_hours": 25.4,
-          "first_report_at": "2026-12-13T20:35:00Z",
-          "last_report_at": "2026-12-14T21:59:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpLWE0Z0RrRFduSG5vWnZXaGZzVDQ2UWVMNUVUNVJkQ2FSbU1fTkFEV2RMV2d2RDFHMjAya3VjZ3dkSGJsVUM4dU9qdk42TzJ5SkluSkNZSDBEeUlEbzNfakRjekt2Vm9P0gFuQVVfeXFMTlAzREN4OC1TU0NCUmtQanllSjRicmMzWVNnS0pwSzZUOWF5X0ZqM2VSa19nY2NxM3JnZEJYOWlGeDBXa2tTdFg1UkdmM1B6YUM4NWdDMzJITlBrTjcyVHZROVlPQjlFVUpIWWhSM1E?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50Q1Q2U3ZiQUNuUnJGOU5qNDdJMVlQU0owVGV0cDI2bmpTb2JvVXpjdTBOQkluRTFiVUVEUW5yV3dnNGFKQmtuaEhyUnZIRE1Venk40gFYQVVfeXFMT3R0TlZLekNENFVjTHEwMG05QkJiX1dqVTNWS0t4bjlBeEh6di05R014U1dxSFNYanNEZE9fbzAyaFJjeUY4ZXhoWmd1WURmSnJfOGtfWW5wWg?oc=5",
-          "sources": [
-            {
-              "name": "SBS Biz",
-              "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50Q1Q2U3ZiQUNuUnJGOU5qNDdJMVlQU0owVGV0cDI2bmpTb2JvVXpjdTBOQkluRTFiVUVEUW5yV3dnNGFKQmtuaEhyUnZIRE1Venk40gFYQVVfeXFMT3R0TlZLekNENFVjTHEwMG05QkJiX1dqVTNWS0t4bjlBeEh6di05R014U1dxSFNYanNEZE9fbzAyaFJjeUY4ZXhoWmd1WURmSnJfOGtfWW5wWg?oc=5",
-              "published_at": "2026-12-14T21:59:00Z",
-              "headline": "오라클·마이크론 실적 발표 촉각…AI 논란 해소 관건 [마켓 브리핑]"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SbHU1Y3dWSXhEUkpRcmdab0xuRUZ5YUxkOEVIRlRLNjlvX01vb1c2ekNxVkJfTnhrZzhIVEJienBob1ZYLVVESS0yN3B0Vml0YjRDMDN1QXh4QTB6TUZZT9IBeEFVX3lxTE52QXAxeE1rRXhvclpmQ0pGTjhKZW82aFM1TW9oT09yZk1uQkY2QjJzd3IzOC1MS19hYklZRnYybDloWml4QzlfSlVaUVdUVWpHMHV0N2oxX0tZM0JIQWJDMTRVSlo4VzV0cF85c0MtN3BGOEQ3MUMxYQ?oc=5",
-              "published_at": "2026-12-14T21:00:00Z",
-              "headline": "산타랠리 올까? 오라클·마이크론에 달렸다…실적 관전 포인트는"
-            },
-            {
-              "name": "JTBC",
-              "group": "jtbc.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BeGNSWXhVWl9KbFdRMmVwdldORUdUVk05V0l6Q0loUG1lUkJ4QkVvN05lOVhUcHk3aVlVaWx0VGpfZVhWTGNDdnhZSnBtanZIY1Ywbg?oc=5",
-              "published_at": "2026-12-14T07:25:00Z",
-              "headline": "국제유가 급락, 미국 반도체주 급등에 5100선 회복한 코스피...이번 주 오라클, 마이크론 실적 발표가 분수령"
-            },
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aUzdObnRfYVNhMUhocmtyZDNpVVdBbDFXNVAzWGJDcWhIQy1yN2RNV05MYlJmZzl2aHhESVBUNjFMSVFPRVJEQ2pQdWVtSGJmRktMdG5KTDA?oc=5",
-              "published_at": "2026-12-13T22:00:00Z",
-              "headline": "[월가프리뷰]오라클·마이크론 실적에 AI 투심 회복 달렸다"
-            },
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uX0Z2Q0dWUTg2LVBISDJpZDVBQV8xdWt1RE1PWmxSVlVjV1RuNHNrakRPSUxGNG5YZlg2WlJwV0U2b0lXd2FUNUFST3lGZlVhRE5z?oc=5",
-              "published_at": "2026-12-13T21:50:40Z",
-              "headline": "AI 투자 불안, 실적으로 잠재울까? 오라클·마이크론 관전 포인트와 서학개미의 선택 [이번주 미 증시는]"
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        4,
-        2,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 8
+      "rank": 6
     },
     {
       "topic": {
@@ -703,11 +559,11 @@
         3,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 9
+      "rank": 7
     },
     {
       "topic": {
@@ -772,35 +628,35 @@
       "source_groups": 5,
       "daily_sources": [
         0,
-        4,
-        1
+        5,
+        0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 10
+      "rank": 8
     },
     {
       "topic": {
-        "id": "27a4c6e3eb93e2011e2b",
+        "id": "d7d8971b3099c8fcbe9b",
         "category": "문화·예술",
-        "title": "BTS·빅뱅·임영웅 한눈에… 고양시, 크리스마스 맞이 ‘고양콘 특별전’ 개최",
-        "summary": "BTS·빅뱅·임영웅 한눈에… 고양시, 크리스마스 맞이 ‘고양콘 특별전’ 개최",
-        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 6시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘BTS·빅뱅·임영웅 한눈에… 고양시, 크리스마스 맞이 ‘고양콘 특별전’ 개최’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "title": "BTS∙빅뱅과 해피 크리스마스… ‘고양콘 특별전’ 18일 개막",
+        "summary": "BTS∙빅뱅과 해피 크리스마스… ‘고양콘 특별전’ 18일 개막",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘BTS∙빅뱅과 해피 크리스마스… ‘고양콘 특별전’ 18일 개막’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
         "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-        "source": "문화일보",
-        "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92bmtPc3RTcWh5eGNjUU1ha29kQnBxNHhMckl1Q3RQaUhBSThjX244bXFSY0thYWppeUNqa0h6ZXRTNC1VTEFia3VtOTFWNlFr?oc=5",
-        "published_at": "2026-12-13T22:53:10Z",
+        "source": "세계일보",
+        "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KZnZBc2RNeG1kN01qRXBESnA1SVNMYi1FN3BHanFtQzlkZFpfYmw3ZFRqV29kZDB5elBZdzAwX2hISW8tX0xscnplQ19yeEdh0gFUQVVfeXFMTi16MXZnQjZRM0pWLUFtMEJTeS12TEhDMmRZZXJuYzlxc3BhM1ZTaTEySEZwblhfdndJNzdkTGpNR2F5VW5OWlMyZnlrbm41Nk9CUEda?oc=5",
+        "published_at": "2026-12-14T00:35:14Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 5,
           "report_count": 6,
-          "span_hours": 6.5,
-          "first_report_at": "2026-12-13T22:53:10Z",
+          "span_hours": 4.8,
+          "first_report_at": "2026-12-14T00:35:14Z",
           "last_report_at": "2026-12-14T05:23:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92bmtPc3RTcWh5eGNjUU1ha29kQnBxNHhMckl1Q3RQaUhBSThjX244bXFSY0thYWppeUNqa0h6ZXRTNC1VTEFia3VtOTFWNlFr?oc=5",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KZnZBc2RNeG1kN01qRXBESnA1SVNMYi1FN3BHanFtQzlkZFpfYmw3ZFRqV29kZDB5elBZdzAwX2hISW8tX0xscnplQ19yeEdh0gFUQVVfeXFMTi16MXZnQjZRM0pWLUFtMEJTeS12TEhDMmRZZXJuYzlxc3BhM1ZTaTEySEZwblhfdndJNzdkTGpNR2F5VW5OWlMyZnlrbm41Nk9CUEda?oc=5",
           "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MNi1sdG1EYlVkQWVYOWpVY1pPS09fWVNOaFR3YTZqSDFBZTJWeTdmRERockhrR3Z5T3VDSFZDSXdJUnBaRHhvNk0tQU1IM1E5NjdkM3VndDFuamM?oc=5",
           "sources": [
             {
@@ -818,6 +674,13 @@
               "headline": "BTS·빅뱅 한자리에…고양콘 특별전 열린다"
             },
             {
+              "name": "국민일보",
+              "group": "kmib.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vaUl0aktnbEtySXJJS2Y4X3hQNmxGcU1Zd1lQNHdiaC0zcEV4X1dzelRqN2tuY3dFZi1tX3dyMmhFQk1KMDNKREk0Q2JkZHFMQ1BvR2ZxNkg?oc=5",
+              "published_at": "2026-12-14T01:40:26Z",
+              "headline": "고양콘 특별전 18일 개막⋯BTS·임영웅 핸드프린팅·굿즈 공개"
+            },
+            {
               "name": "스포츠동아",
               "group": "donga.com",
               "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xYm9OM2tiMXZtUEEwbkJJVklnaE5xcVRJWndVUUk2VTR0dnFZNV9vcEFBbGtNUVA5S2lOQVZtMWRlZm8wU2oxTFZ6UXMxZ01lcElCOWNPemV5NVlpRmYzRGdKXzE5bE44VmtPb1VOM21wdw?oc=5",
@@ -830,13 +693,6 @@
               "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KZnZBc2RNeG1kN01qRXBESnA1SVNMYi1FN3BHanFtQzlkZFpfYmw3ZFRqV29kZDB5elBZdzAwX2hISW8tX0xscnplQ19yeEdh0gFUQVVfeXFMTi16MXZnQjZRM0pWLUFtMEJTeS12TEhDMmRZZXJuYzlxc3BhM1ZTaTEySEZwblhfdndJNzdkTGpNR2F5VW5OWlMyZnlrbm41Nk9CUEda?oc=5",
               "published_at": "2026-12-14T00:35:14Z",
               "headline": "BTS∙빅뱅과 해피 크리스마스… ‘고양콘 특별전’ 18일 개막"
-            },
-            {
-              "name": "문화일보",
-              "group": "munhwa.com",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92bmtPc3RTcWh5eGNjUU1ha29kQnBxNHhMckl1Q3RQaUhBSThjX244bXFSY0thYWppeUNqa0h6ZXRTNC1VTEFia3VtOTFWNlFr?oc=5",
-              "published_at": "2026-12-13T22:53:10Z",
-              "headline": "BTS·빅뱅·임영웅 한눈에… 고양시, 크리스마스 맞이 ‘고양콘 특별전’ 개최"
             }
           ]
         }
@@ -847,11 +703,11 @@
         0,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 11
+      "rank": 9
     },
     {
       "topic": {
@@ -919,7 +775,137 @@
         5,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 10
+    },
+    {
+      "topic": {
+        "id": "a9b660265fc56c35a110",
+        "category": "스포츠",
+        "title": "'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다",
+        "summary": "'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 70시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "뉴시스",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tbFk0dVJfUy1iMlZodm5FUU5DUXNNcXIycFpHMGNCSUloNGgzblgxdVh5ZnZXMk4yWnVmV0dxeEI1SXhWSW1JWVp1LUlMMVZ5dU5KTVdzcHhKQkVmY0UxWtIBeEFVX3lxTE1HY01GRzUweGtFN2dyRG5ibU1TZjMxQzBWS2YtUlBFV0RxNHFrcVZ5VEl1TEFtU3owVzZ1ZklMNXUwUWpzYXNnNEh2WklpVVVWWVBOQW1fWVktUXhyaEpNeF96c3gweWkzaFdnN3dVZ1J6cVcya1MwZA?oc=5",
+        "published_at": "2026-12-15T22:00:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 5,
+          "span_hours": 70.8,
+          "first_report_at": "2026-12-14T00:34:49Z",
+          "last_report_at": "2026-12-16T23:20:22Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmViWG5uOENwOWlEbkFHOGVFcXNiVS0zeWVQekNWcTdzanhKY1VPRWVQajNSNEoyYkZ4T3g4SXRlYlYtVlgycXdoTTdfem5vUnotejJYY3NVbjhBb0NDMWdYbktFUkVDR0NPMzRwSjNvREZrd1BTSy01U3E0S2pXVg?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fMHB0Y0xYY2k3LXg0TUM3UGdiRkdKTGdJRXdCR3dpWlo2a1lfQjJZd0t3ZGV5QU81Ql9zSi1Ld2YzblFEVG9WRzlOVVJXNG9CcVBvWmMtRTdTblU2Z0s1Rw?oc=5",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fMHB0Y0xYY2k3LXg0TUM3UGdiRkdKTGdJRXdCR3dpWlo2a1lfQjJZd0t3ZGV5QU81Ql9zSi1Ld2YzblFEVG9WRzlOVVJXNG9CcVBvWmMtRTdTblU2Z0s1Rw?oc=5",
+              "published_at": "2026-12-16T23:20:22Z",
+              "headline": "'예리한 패스' 이강인, 아틀레티코 이적 후 첫 한 경기 도움 2개"
+            },
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtU0puZ3dMcVNnVFlJRG5oSVF6R1lheDVwbXI1c2N5UEtOQ1hvX3FwNWRGUGxaSHRCdVpmS2ZsaWotTmtvS1RxOURqbkRFaGZMS2w1WFItbXM0UkppT0FYOA?oc=5",
+              "published_at": "2026-12-16T21:48:04Z",
+              "headline": "'기회 창출 5회→2도움' 미친 활약! 이강인, 아틀레티코 16강 진출 견인…빅 찬스 미스는 유일한 아쉬움"
+            },
+            {
+              "name": "일간스포츠",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcTVNeDUyTmVnUjBrODdCX3pXdm1uMURZUi0yNnhkV1VyNXBrdnNLeUs5R3lRVFpuNDFyTlFjS01oV0h3NjkzT1FEYTBxa0kwajRCcXNBWkVCdkE?oc=5",
+              "published_at": "2026-12-16T06:10:00Z",
+              "headline": "‘韓 최고’ 이강인, 몸값 507억원 유지…아틀레티코서 7번째로 높다"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tbFk0dVJfUy1iMlZodm5FUU5DUXNNcXIycFpHMGNCSUloNGgzblgxdVh5ZnZXMk4yWnVmV0dxeEI1SXhWSW1JWVp1LUlMMVZ5dU5KTVdzcHhKQkVmY0UxWtIBeEFVX3lxTE1HY01GRzUweGtFN2dyRG5ibU1TZjMxQzBWS2YtUlBFV0RxNHFrcVZ5VEl1TEFtU3owVzZ1ZklMNXUwUWpzYXNnNEh2WklpVVVWWVBOQW1fWVktUXhyaEpNeF96c3gweWkzaFdnN3dVZ1J6cVcya1MwZA?oc=5",
+              "published_at": "2026-12-15T22:00:00Z",
+              "headline": "'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        1,
+        1,
+        3
+      ],
+      "tracking_hours": 6.8,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 11
+    },
+    {
+      "topic": {
+        "id": "82afe5843ec739bac44b",
+        "category": "스포츠",
+        "title": "정점식 “李, 트럼프와 골프 쳤나…TF 지출 내역 공개하라”",
+        "summary": "정점식 “李, 트럼프와 골프 쳤나…TF 지출 내역 공개하라”",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 23시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘정점식 “李, 트럼프와 골프 쳤나…TF 지출 내역 공개하라”’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "매일경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UOE8yNGg2VGVMT2xlTU5IcWJmaGMzQ1VzODRhWUhYQ0xaQzkyLWNwT2FGbWd0M1VWMUM1NjF1Y2JDZnltV2tNVG9Sc0NvRFBPSzNmcnJn?oc=5",
+        "published_at": "2026-12-16T00:17:23Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 4,
+          "span_hours": 23.2,
+          "first_report_at": "2026-12-15T23:28:53Z",
+          "last_report_at": "2026-12-16T22:42:42Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUVdiTmVLS3M5OTlOTG1ycFlpTU51VTM2amZacXdJX2wzb0tFV2ZiWXl6eG81UHB3LVR4VnM0UGJJalVqNy1OZDA0V3N5dkRGR1lyakxhc0VkeHB4WU1vZ0EwcTBlel94aFY2TTkxT3hBdk51a2FSS1pGY2tRajViSw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QSUhicmlZRkVtR00tRXo2TjFwYzRVQnU1SG9VQy01d1IzX1oyS0x0d1hxYlRqeFpIaHhRbEx2a045SmxaYmE2Z3pNX05rdVI4?oc=5",
+          "sources": [
+            {
+              "name": "문화일보",
+              "group": "munhwa.com",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QSUhicmlZRkVtR00tRXo2TjFwYzRVQnU1SG9VQy01d1IzX1oyS0x0d1hxYlRqeFpIaHhRbEx2a045SmxaYmE2Z3pNX05rdVI4?oc=5",
+              "published_at": "2026-12-16T22:42:42Z",
+              "headline": "“李, 트럼프와 골프 쳤나…TF까지 만들었는데” 정점식의 말"
+            },
+            {
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UOE8yNGg2VGVMT2xlTU5IcWJmaGMzQ1VzODRhWUhYQ0xaQzkyLWNwT2FGbWd0M1VWMUM1NjF1Y2JDZnltV2tNVG9Sc0NvRFBPSzNmcnJn?oc=5",
+              "published_at": "2026-12-16T00:17:23Z",
+              "headline": "정점식 “李, 트럼프와 골프 쳤나…TF 지출 내역 공개하라”"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WSVBKbnNtUkhUZlQxczMwNnR1M2cwN2pETjllamJiOVJPUTB0RTVVcDhCZTliSE9lMWYxdUdNc3VzN2pQTnhfY3BTcnVVRW1pdmVUbWlUZFJaTVZGTGREV9IBeEFVX3lxTFAwQkZmNjdad2w3M1RTTUFPQWNnMUppVmM3eS1QX1NkNl9yS01HMGF2LTRuR1psWDBQMlpwcjJJSnBZNlEyWHp5alhrcnFwUHlqTkNpUm5DLXVFUEZxTU03VktKc2pBLUJwZG9sbi11ZmJ1QzF6ZjN2Zg?oc=5",
+              "published_at": "2026-12-15T23:32:41Z",
+              "headline": "정점식 \"李, 트럼프와 골프 쳤나…'골프 TF' 내역 공개하라\""
+            },
+            {
+              "name": "이데일리",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUVdiTmVLS3M5OTlOTG1ycFlpTU51VTM2amZacXdJX2wzb0tFV2ZiWXl6eG81UHB3LVR4VnM0UGJJalVqNy1OZDA0V3N5dkRGR1lyakxhc0VkeHB4WU1vZ0EwcTBlel94aFY2TTkxT3hBdk51a2FSS1pGY2tRajViSw?oc=5",
+              "published_at": "2026-12-15T23:28:53Z",
+              "headline": "정점식 \"李-트럼프 골프 불발…청와대는 TF 왜 만들었나\""
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        0,
+        2,
+        2
+      ],
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -981,10 +967,10 @@
       "source_groups": 4,
       "daily_sources": [
         0,
-        3,
-        1
+        4,
+        0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1049,7 +1035,7 @@
         1,
         4
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1114,7 +1100,7 @@
         0,
         4
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1179,7 +1165,7 @@
         0,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1244,7 +1230,7 @@
         0,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1252,61 +1238,126 @@
     },
     {
       "topic": {
-        "id": "701f6c1b35fd3fd009db",
+        "id": "375d1b5211f18206f8e6",
         "category": "스포츠",
-        "title": "`4부리그 클럽과 대결` 아틀레티코, 로테이션 불가피…이강인 선발 출격 엇갈린 전망",
-        "summary": "`4부리그 클럽과 대결` 아틀레티코, 로테이션 불가피…이강인 선발 출격 엇갈린 전망",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 66시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘`4부리그 클럽과 대결` 아틀레티코, 로테이션 불가피…이강인 선발 출격 엇갈린 전망’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "이강인, 이적 후 첫 ‘멀티 도움’… 4부 아로사에 5대0 완승",
+        "summary": "이강인, 이적 후 첫 ‘멀티 도움’… 4부 아로사에 5대0 완승",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘이강인, 이적 후 첫 ‘멀티 도움’… 4부 아로사에 5대0 완승’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "마이데일리",
-        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83QUd2SkdlTVFzRWFVNDA1ZzVtRm1ZWE41MVJOd0lPT3ZBMUVpbk9FanJXWVhVWnI1eGZCS25wc0I1LWdlVjYzMXk3MUpyLTBvUnFLUlFjdXVpQlNWV1hHV1VBYjFSdw?oc=5",
-        "published_at": "2026-12-16T14:22:00Z",
+        "source": "조선일보",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYVBNaGRkR3QtcE1GOHNtM2FwUmMwSk9uYzlJa183MER6SmZsaUs4eU5vbVc3X0wwN3BMLWFENUVHT1BwWnJCN01GSGJJRXNneGQ0R2xoZWlSeXpuZHVBWDQ3ZlptTXZRNVJlWmNORUctT2lDWGI4Y2ItT3M0NHZnSnJUMC05ZnhvaG84?oc=5",
+        "published_at": "2026-12-16T23:32:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 4,
+          "span_hours": 1.7,
+          "first_report_at": "2026-12-16T21:48:00Z",
+          "last_report_at": "2026-12-16T23:32:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqRmMxUEVUUEdzY0hyUncxTW15REpDcnJGb2QxRXIxNUxoR0lvWDZZRTVDenE4UDVrbjlxdG5VMUR6T0JraFkyYzB5MHV6bXFpSlJ3Yk9FSnhxaXFXTlHSAWNBVV95cUxON01OY0RuY1RvNUc3SU15WWU1MWFVQUVGRHV6VDRsWmpFY3VxZG9Rb2d6ZzVWQ0NCY01jVDlnMGcxcEY1aXd4MWFaRkJIR0tzUU1yMkNMZXVVUFFoM0pOeThIMVU?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYVBNaGRkR3QtcE1GOHNtM2FwUmMwSk9uYzlJa183MER6SmZsaUs4eU5vbVc3X0wwN3BMLWFENUVHT1BwWnJCN01GSGJJRXNneGQ0R2xoZWlSeXpuZHVBWDQ3ZlptTXZRNVJlWmNORUctT2lDWGI4Y2ItT3M0NHZnSnJUMC05ZnhvaG84?oc=5",
+          "sources": [
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYVBNaGRkR3QtcE1GOHNtM2FwUmMwSk9uYzlJa183MER6SmZsaUs4eU5vbVc3X0wwN3BMLWFENUVHT1BwWnJCN01GSGJJRXNneGQ0R2xoZWlSeXpuZHVBWDQ3ZlptTXZRNVJlWmNORUctT2lDWGI4Y2ItT3M0NHZnSnJUMC05ZnhvaG84?oc=5",
+              "published_at": "2026-12-16T23:32:00Z",
+              "headline": "이강인, 이적 후 첫 ‘멀티 도움’… 4부 아로사에 5대0 완승"
+            },
+            {
+              "name": "이데일리",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVEJPY3NleGc0Um5XX09iVWQxckc1bWMwMWJIdXNrVDlxRjN4ai1qWm5BRFhxSDhlc2lOemRVM1lnUG81U2Zab0ZoM3ktQzZfbTVUeDFjWGE1SFpjN1NOZUtaYVVvNF9mWlpmVzZOZjFucEtEOVhPZTVTVmFSbV93aQ?oc=5",
+              "published_at": "2026-12-16T23:23:12Z",
+              "headline": "전반 11분 크로스, 후반 11분 침투 패스…이강인, 이적 후 첫 2도움"
+            },
+            {
+              "name": "SBS 뉴스",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMEtMVlMxTWZoM2RkemF1cHdSQ3FxSnpCTnNOUWVCTVdSQnFMcDhubGlGMW1rbjhvUy0wcjNRNnlpTmhwQ3M4cXdtTUVzZF9QZEd2UktQZzdsX1hJb09uVnJzR1NLZThleHc?oc=5",
+              "published_at": "2026-12-16T22:47:54Z",
+              "headline": "이강인, 이적 후 첫 멀티 도움…아틀레티코 마드리드 국왕컵 16강행"
+            },
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqRmMxUEVUUEdzY0hyUncxTW15REpDcnJGb2QxRXIxNUxoR0lvWDZZRTVDenE4UDVrbjlxdG5VMUR6T0JraFkyYzB5MHV6bXFpSlJ3Yk9FSnhxaXFXTlHSAWNBVV95cUxON01OY0RuY1RvNUc3SU15WWU1MWFVQUVGRHV6VDRsWmpFY3VxZG9Rb2d6ZzVWQ0NCY01jVDlnMGcxcEY1aXd4MWFaRkJIR0tzUU1yMkNMZXVVUFFoM0pOeThIMVU?oc=5",
+              "published_at": "2026-12-16T21:48:00Z",
+              "headline": "[국왕컵·리뷰] ‘2도움 작렬!’ 이강인 크로스→헤더 쾅! ‘10분 만에 어시스트’···AT·마드리드, 아로사에..."
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        0,
+        0,
+        4
+      ],
+      "tracking_hours": 6.8,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 18
+    },
+    {
+      "topic": {
+        "id": "1a2a39460f0ec9b11d0f",
+        "category": "스포츠",
+        "title": "'충격 폭로 등장' 이강인 어떻게 되는 건가? 레알 마드리드, 스페인판 슈퍼리그 창설 추진 '아틀레티코는 레알-바르사와 함께 최상위 리그'",
+        "summary": "'충격 폭로 등장' 이강인 어떻게 되는 건가? 레알 마드리드, 스페인판 슈퍼리그 창설 추진 '아틀레티코는 레알-바르사와 함께 최상위 리그'",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 66시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘'충격 폭로 등장' 이강인 어떻게 되는 건가? 레알 마드리드, 스페인판 슈퍼리그 창설 추진 '아틀레티코는 레알-바르사와 함께 최상위 리그'’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "스포츠조선",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1naHQ0X3R5bXppNWJUdXNOR0dLZGRiMm16Sl9KNG1SUGxEOWxUNXQwV3lkejFuYmhIUlVWb0tSNG1qM1VQbWFhLVZHTkcydkJNRnZ5UmMzYkdhbFE5Yk9yZWJMY3Fld1VqRVI4TzNKbFVXeGphb2ROajJNSGJuUQ?oc=5",
+        "published_at": "2026-12-14T03:47:07Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 3,
           "report_count": 3,
-          "span_hours": 66.3,
-          "first_report_at": "2026-12-13T20:05:00Z",
-          "last_report_at": "2026-12-16T14:22:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wb0phZTF5R2JBamhfWHlnbXlicDNZeTdIUlRrZ3FNdTZRODJ5Qjk1NEFnNDIzN29LQ3ZqY2pHZl9nOEhGVTc2dzBjaklNdzlDWUFtcVdQRUtCTnBjX1ZINmFCME9rWm1HSWfSAW9BVV95cUxNYjZOUm5QY1d5Si1pWFRRMXdHVkZDRGY1Q1luTmNUaERxdzE0VzJWcEQzWDRtQjFOZ0xicVB4T0sxZnZFY2xsXy0zZVU5MlIxaWRMZ1VxVHlCS1gwc053ZGQxTmpGT3U4NllpY0ZWemc?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83QUd2SkdlTVFzRWFVNDA1ZzVtRm1ZWE41MVJOd0lPT3ZBMUVpbk9FanJXWVhVWnI1eGZCS25wc0I1LWdlVjYzMXk3MUpyLTBvUnFLUlFjdXVpQlNWV1hHV1VBYjFSdw?oc=5",
+          "span_hours": 66.5,
+          "first_report_at": "2026-12-14T03:47:07Z",
+          "last_report_at": "2026-12-16T22:17:50Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1naHQ0X3R5bXppNWJUdXNOR0dLZGRiMm16Sl9KNG1SUGxEOWxUNXQwV3lkejFuYmhIUlVWb0tSNG1qM1VQbWFhLVZHTkcydkJNRnZ5UmMzYkdhbFE5Yk9yZWJMY3Fld1VqRVI4TzNKbFVXeGphb2ROajJNSGJuUQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NdzNKTHpkZ2cwVV8xRHhsOGl3WUxyV0Vib1BuUlJmVWU5S01qQTV0UFU4V0VjU2FKb0FaNDdNQUktV0pFV25VX1ZLd0Z5dzNCRlBITDhIMHVEUHlrUUJleWNEMFFOejBjTWfSAW9BVV95cUxNNXZRWmU2eW9YdHJJNDJTRVBaWFdjcUo4TTZjcGEzNDJ4MWpQVnNOM21SNktPbEh3Y0tKNDBWblhsamtHZUlnMXZMT2hHOFdEbjRXRll4RFVFTkJKdTR0SFBaX2EzNHRBR2VLb1p6ck0?oc=5",
           "sources": [
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83QUd2SkdlTVFzRWFVNDA1ZzVtRm1ZWE41MVJOd0lPT3ZBMUVpbk9FanJXWVhVWnI1eGZCS25wc0I1LWdlVjYzMXk3MUpyLTBvUnFLUlFjdXVpQlNWV1hHV1VBYjFSdw?oc=5",
-              "published_at": "2026-12-16T14:22:00Z",
-              "headline": "`4부리그 클럽과 대결` 아틀레티코, 로테이션 불가피…이강인 선발 출격 엇갈린 전망"
-            },
-            {
-              "name": "스포츠동아",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DSW92bWJiVU9lTDdwR3Q5MzdIVnM0M0tCUVNnWGo4TGlONk1Ia3Jtb1dBbFgxTl92MlhwczY3NUdPY0ZKY2JWWkhFeUNjZGFIVHlhcm5tcklBbnNrT2puaXVoNGhoVGF3eTFBNmp5RDBXQQ?oc=5",
-              "published_at": "2026-12-13T22:02:47Z",
-              "headline": "아틀레티코, ‘이강인 자책골 유도 X 수적 우위’ 불구 ‘또 못 이겼다’"
-            },
             {
               "name": "머니투데이",
               "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wb0phZTF5R2JBamhfWHlnbXlicDNZeTdIUlRrZ3FNdTZRODJ5Qjk1NEFnNDIzN29LQ3ZqY2pHZl9nOEhGVTc2dzBjaklNdzlDWUFtcVdQRUtCTnBjX1ZINmFCME9rWm1HSWfSAW9BVV95cUxNYjZOUm5QY1d5Si1pWFRRMXdHVkZDRGY1Q1luTmNUaERxdzE0VzJWcEQzWDRtQjFOZ0xicVB4T0sxZnZFY2xsXy0zZVU5MlIxaWRMZ1VxVHlCS1gwc053ZGQxTmpGT3U4NllpY0ZWemc?oc=5",
-              "published_at": "2026-12-13T20:05:00Z",
-              "headline": "'역대급 혹평 세례' 아틀레티코 심각한 현실, 이강인 진짜 어떡하나... \"선수단 모두 형편없다\" 낙제점 '우수수'"
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NdzNKTHpkZ2cwVV8xRHhsOGl3WUxyV0Vib1BuUlJmVWU5S01qQTV0UFU4V0VjU2FKb0FaNDdNQUktV0pFV25VX1ZLd0Z5dzNCRlBITDhIMHVEUHlrUUJleWNEMFFOejBjTWfSAW9BVV95cUxNNXZRWmU2eW9YdHJJNDJTRVBaWFdjcUo4TTZjcGEzNDJ4MWpQVnNOM21SNktPbEh3Y0tKNDBWblhsamtHZUlnMXZMT2hHOFdEbjRXRll4RFVFTkJKdTR0SFBaX2EzNHRBR2VLb1p6ck0?oc=5",
+              "published_at": "2026-12-16T22:17:50Z",
+              "headline": "이강인 패스 얼마나 좋았으면, 스페인 현지도 \"수준 높은 패스\" 극찬... 아틀레티코 유망주 4골 발판 마련"
+            },
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WQ1l1R1JvdmRfSDd4T1hhN05vOTdFX0JmOHRXTlZKV0tqOWNTSm52b2lPMDRlR2xQc2N6bWxjeGJ4VWFSNzVtczdlVmwwOVd0Vjh6TGJyMWg4UnpUVkHSAWNBVV95cUxPNnlxbXRUd1JXT19oX1dWMk95RTZYOTBZRnRMWFgySnFYSnRuQzd1d1V4a1UwRU1HY1l4ZThCOVdOaGYxM0xkV0tlRzhFRVhTVWR1Ym1yeHhKVHpjU1ZrZm9zN3c?oc=5",
+              "published_at": "2026-12-16T19:40:00Z",
+              "headline": "[국왕컵·라인업] 이강인 ‘선발 출전’ 확정! AT·마드리드, 아로사전 선발 ‘베스트 11’ 공개"
+            },
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1naHQ0X3R5bXppNWJUdXNOR0dLZGRiMm16Sl9KNG1SUGxEOWxUNXQwV3lkejFuYmhIUlVWb0tSNG1qM1VQbWFhLVZHTkcydkJNRnZ5UmMzYkdhbFE5Yk9yZWJMY3Fld1VqRVI4TzNKbFVXeGphb2ROajJNSGJuUQ?oc=5",
+              "published_at": "2026-12-14T03:47:07Z",
+              "headline": "'충격 폭로 등장' 이강인 어떻게 되는 건가? 레알 마드리드, 스페인판 슈퍼리그 창설 추진 '아틀레티코는 레알-바르사와 함께 최상위 리그'"
             }
           ]
         }
       },
       "source_groups": 3,
       "daily_sources": [
-        2,
+        1,
         0,
-        1
+        2
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 18
+      "rank": 19
     },
     {
       "topic": {
@@ -1356,15 +1407,15 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
-        2,
+        1,
+        1,
         1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 19
+      "rank": 20
     },
     {
       "topic": {
@@ -1418,11 +1469,11 @@
         2,
         1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 20
+      "rank": 21
     },
     {
       "topic": {
@@ -1476,11 +1527,69 @@
         1,
         2
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 21
+      "rank": 22
+    },
+    {
+      "topic": {
+        "id": "99541068724a0f847988",
+        "category": "경제·주식",
+        "title": "오라클·마이크론 실적 발표 촉각…AI 논란 해소 관건 [마켓 브리핑]",
+        "summary": "오라클·마이크론 실적 발표 촉각…AI 논란 해소 관건 [마켓 브리핑]",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 21시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘오라클·마이크론 실적 발표 촉각…AI 논란 해소 관건 [마켓 브리핑]’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
+        "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
+        "source": "SBS Biz",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50Q1Q2U3ZiQUNuUnJGOU5qNDdJMVlQU0owVGV0cDI2bmpTb2JvVXpjdTBOQkluRTFiVUVEUW5yV3dnNGFKQmtuaEhyUnZIRE1Venk40gFYQVVfeXFMT3R0TlZLekNENFVjTHEwMG05QkJiX1dqVTNWS0t4bjlBeEh6di05R014U1dxSFNYanNEZE9fbzAyaFJjeUY4ZXhoWmd1WURmSnJfOGtfWW5wWg?oc=5",
+        "published_at": "2026-12-14T21:59:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 5,
+          "span_hours": 21.5,
+          "first_report_at": "2026-12-14T00:30:43Z",
+          "last_report_at": "2026-12-14T21:59:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UQjNlSWlUUnVCM0JQUlktNVBlMmRuWHQ2SF94WlItLVZUdkFEZnYtOFdnSVMwb1ZEbk9MdTRtTElXQmNpS19sdnJfWWRydjFSaDFKdE40eHZ6MHVTY2h3RdIBeEFVX3lxTE5hU0ZkQ0hQRHhVZUgzMlpJbmw1RXZyYi1McmExX2FnOW1wVzBwSEdFdVRXWjFZdkdVMFFBSXhSNHpodGhleHRmb0F5TXQ4WjZvUjFZTjBzRC10ZXVLODhXdXlpaWRFN2x4U2xTYW5SUDl3Y0lMQXRqVA?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50Q1Q2U3ZiQUNuUnJGOU5qNDdJMVlQU0owVGV0cDI2bmpTb2JvVXpjdTBOQkluRTFiVUVEUW5yV3dnNGFKQmtuaEhyUnZIRE1Venk40gFYQVVfeXFMT3R0TlZLekNENFVjTHEwMG05QkJiX1dqVTNWS0t4bjlBeEh6di05R014U1dxSFNYanNEZE9fbzAyaFJjeUY4ZXhoWmd1WURmSnJfOGtfWW5wWg?oc=5",
+          "sources": [
+            {
+              "name": "SBS Biz",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50Q1Q2U3ZiQUNuUnJGOU5qNDdJMVlQU0owVGV0cDI2bmpTb2JvVXpjdTBOQkluRTFiVUVEUW5yV3dnNGFKQmtuaEhyUnZIRE1Venk40gFYQVVfeXFMT3R0TlZLekNENFVjTHEwMG05QkJiX1dqVTNWS0t4bjlBeEh6di05R014U1dxSFNYanNEZE9fbzAyaFJjeUY4ZXhoWmd1WURmSnJfOGtfWW5wWg?oc=5",
+              "published_at": "2026-12-14T21:59:00Z",
+              "headline": "오라클·마이크론 실적 발표 촉각…AI 논란 해소 관건 [마켓 브리핑]"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SbHU1Y3dWSXhEUkpRcmdab0xuRUZ5YUxkOEVIRlRLNjlvX01vb1c2ekNxVkJfTnhrZzhIVEJienBob1ZYLVVESS0yN3B0Vml0YjRDMDN1QXh4QTB6TUZZT9IBeEFVX3lxTE52QXAxeE1rRXhvclpmQ0pGTjhKZW82aFM1TW9oT09yZk1uQkY2QjJzd3IzOC1MS19hYklZRnYybDloWml4QzlfSlVaUVdUVWpHMHV0N2oxX0tZM0JIQWJDMTRVSlo4VzV0cF85c0MtN3BGOEQ3MUMxYQ?oc=5",
+              "published_at": "2026-12-14T21:00:00Z",
+              "headline": "산타랠리 올까? 오라클·마이크론에 달렸다…실적 관전 포인트는"
+            },
+            {
+              "name": "JTBC",
+              "group": "jtbc.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BeGNSWXhVWl9KbFdRMmVwdldORUdUVk05V0l6Q0loUG1lUkJ4QkVvN05lOVhUcHk3aVlVaWx0VGpfZVhWTGNDdnhZSnBtanZIY1Ywbg?oc=5",
+              "published_at": "2026-12-14T07:25:00Z",
+              "headline": "국제유가 급락, 미국 반도체주 급등에 5100선 회복한 코스피...이번 주 오라클, 마이크론 실적 발표가 분수령"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        3,
+        0,
+        0
+      ],
+      "tracking_hours": 6.8,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 23
     },
     {
       "topic": {
@@ -1534,11 +1643,11 @@
         1,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 22
+      "rank": 24
     },
     {
       "topic": {
@@ -1592,11 +1701,11 @@
         1,
         2
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 23
+      "rank": 25
     },
     {
       "topic": {
@@ -1647,14 +1756,14 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        2,
-        2
+        3,
+        0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 24
+      "rank": 26
     },
     {
       "topic": {
@@ -1705,14 +1814,14 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        2,
-        1
+        3,
+        0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 25
+      "rank": 27
     },
     {
       "topic": {
@@ -1763,14 +1872,14 @@
       "source_groups": 3,
       "daily_sources": [
         3,
-        1,
+        0,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 26
+      "rank": 28
     },
     {
       "topic": {
@@ -1824,11 +1933,11 @@
         0,
         3
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 27
+      "rank": 29
     },
     {
       "topic": {
@@ -1836,7 +1945,7 @@
         "category": "문화·예술",
         "title": "'최태원의 질문' 신간 출간...\"넥스트 성장모델 필요\"",
         "summary": "'최태원의 질문' 신간 출간...\"넥스트 성장모델 필요\"",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘'최태원의 질문' 신간 출간...\"넥스트 성장모델 필요\"’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
         "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
         "source": "YTN",
@@ -1845,7 +1954,7 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 3,
-          "report_count": 3,
+          "report_count": 4,
           "span_hours": 5.6,
           "first_report_at": "2026-12-16T01:33:55Z",
           "last_report_at": "2026-12-16T07:08:00Z",
@@ -1882,123 +1991,7 @@
         0,
         3
       ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 28
-    },
-    {
-      "topic": {
-        "id": "361d13f92a4664fb91a3",
-        "category": "연예",
-        "title": "K팝 플랫폼 앨범 시장 성장세…6개 제작사 협의체 설립 추진",
-        "summary": "K팝 플랫폼 앨범 시장 성장세…6개 제작사 협의체 설립 추진",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘K팝 플랫폼 앨범 시장 성장세…6개 제작사 협의체 설립 추진’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "이데일리",
-        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejhZVFhJRXIzdUg3SUtZZHlSUldWNkNya1NzWDVKbm5yQkFudFU3UmVtdmctOTZFNlMtT2VLQjBTbFIxaWR5T1U4SEdZTmlNc2RGRmZiWkxyV3BqdE5ZZmRqeG1vNEhiRFNKLXZaZWd5WkprLXhNaGhzWXQ5U194VA?oc=5",
-        "published_at": "2026-12-14T06:01:13Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 5.6,
-          "first_report_at": "2026-12-14T01:59:43Z",
-          "last_report_at": "2026-12-14T07:33:22Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbDB2Q0dwWVJMSzJocEpDZ3NubmhfSHNOV1RpMWFhOFhtWXZKa0NYLTh6NDFZX1dfNE9lb1E0X2dHM19NOG5nRS1wLTR3UUR6Uk9Kamh2WERpV2fSAWBBVV95cUxNMVBDRXczNUFUUUJBbkY1SXoxdzN0Q1ppRFc5YzEzb0FUS0lMN05KRDhrTVEzTDdseHE0TU9MQkVpU05sQlZKTEUtMlNpLVF4dGk0QW5GX0lidkNTdjhkMTI?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JSWRNb2VnaHljOWxnQWMzcHZMUGIwaGVtYUd4Zlo2YVdjLTFFSTlsckMxVlRycm14ZC1aeUdfLVFKbHhhd3V0SGZxR3FVU0YzdVJkZlZiOEcwaFc2YlhzYtIBeEFVX3lxTE1yNUN0dWtER1o4MEVLQ1FTVHVzYjNEdDd6dHRKa1N4blBpMkRLQWRtb1hCODBXanQ4NGZfLWsxWmhVSkk2YjBjM3ZMc2lQY0ZpMVVnZ1AwQ2JJZmVrVTJkb0JncTROaFY1TDkxQmI0aWl1b1AySVRDUQ?oc=5",
-          "sources": [
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JSWRNb2VnaHljOWxnQWMzcHZMUGIwaGVtYUd4Zlo2YVdjLTFFSTlsckMxVlRycm14ZC1aeUdfLVFKbHhhd3V0SGZxR3FVU0YzdVJkZlZiOEcwaFc2YlhzYtIBeEFVX3lxTE1yNUN0dWtER1o4MEVLQ1FTVHVzYjNEdDd6dHRKa1N4blBpMkRLQWRtb1hCODBXanQ4NGZfLWsxWmhVSkk2YjBjM3ZMc2lQY0ZpMVVnZ1AwQ2JJZmVrVTJkb0JncTROaFY1TDkxQmI0aWl1b1AySVRDUQ?oc=5",
-              "published_at": "2026-12-14T07:33:22Z",
-              "headline": "국내 플랫폼앨범 6개사, 산업협의체 발족 추진"
-            },
-            {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejhZVFhJRXIzdUg3SUtZZHlSUldWNkNya1NzWDVKbm5yQkFudFU3UmVtdmctOTZFNlMtT2VLQjBTbFIxaWR5T1U4SEdZTmlNc2RGRmZiWkxyV3BqdE5ZZmRqeG1vNEhiRFNKLXZaZWd5WkprLXhNaGhzWXQ5U194VA?oc=5",
-              "published_at": "2026-12-14T06:01:13Z",
-              "headline": "K팝 플랫폼 앨범 시장 성장세…6개 제작사 협의체 설립 추진"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbDB2Q0dwWVJMSzJocEpDZ3NubmhfSHNOV1RpMWFhOFhtWXZKa0NYLTh6NDFZX1dfNE9lb1E0X2dHM19NOG5nRS1wLTR3UUR6Uk9Kamh2WERpV2fSAWBBVV95cUxNMVBDRXczNUFUUUJBbkY1SXoxdzN0Q1ppRFc5YzEzb0FUS0lMN05KRDhrTVEzTDdseHE0TU9MQkVpU05sQlZKTEUtMlNpLVF4dGk0QW5GX0lidkNTdjhkMTI?oc=5",
-              "published_at": "2026-12-14T01:59:43Z",
-              "headline": "몸집 키운 CD 없는 '플랫폼앨범'…6개 제작사 협의체 추진"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        3,
-        0,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 29
-    },
-    {
-      "topic": {
-        "id": "eb3e848b2e09ed08b793",
-        "category": "연예",
-        "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연",
-        "summary": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "뉴시스",
-        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTdIBeEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTQ?oc=5",
-        "published_at": "2026-12-14T05:06:25Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 4.8,
-          "first_report_at": "2026-12-14T00:20:00Z",
-          "last_report_at": "2026-12-14T05:06:25Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16SjVFSnB5RlM3amZIbG9FN0N6dVdQTmlqcldaUFluZ1RxeEZpbVAzY2txekx6endwUnAxbUx1QWdwLWcteHJQNUJqaW5pb1NnZ1ViUEJQUllIT0JxYnfSAWNBVV95cUxNaXBPYXZkdmItVHRNZEZ6cHNQWFk3N21QcjhLVFhza2FuMF9CbTVrVVA2LW01SEtybm5RMzRKMG5MbGVxM01td1BUM1NGSHBxNzdGNkIwUTNiVWRsRDdHZTRZbjg?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTdIBeEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTQ?oc=5",
-          "sources": [
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTdIBeEFVX3lxTFBDeXhselYxcDc0TDNkNTNBVzdoMlhXQkgtcllTR29KcEN5UHg3Q1JxMmN4MmZmSVg2WllSMElONmJ2dnBpdFkwa3N3Zk1lRnh3b01XeEE1Y2VZN1FMaHVLb19xM1lMTnhkb0RueUJRT2lmd3lGRmUxTQ?oc=5",
-              "published_at": "2026-12-14T05:06:25Z",
-              "headline": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZVg3MGhHT19QbUdMdFVTd3BJRFJvM1FVQUdXSm13OTE0NWEtVU9XbV85Vi1YMFgtc1NoTFRzNDMxd2wybkwySXQ3ODJtTkdCNVUycmxQTHVZdmPSAWBBVV95cUxPVGJtd016ZUM2ZGhpSWFXek9weGFtN1psajlpMFl6Y29oRXRmYUVEaHhCaGJqNmdUQzhCUTJValV2VHJyRXZLd1Q3WHVTSzBqbHI1d3d3MWVmejBTSjREMGU?oc=5",
-              "published_at": "2026-12-14T01:32:34Z",
-              "headline": "[테크스냅] 쿠팡플레이, 리센느 콘서트 매진에 대전 등 추가 공연"
-            },
-            {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16SjVFSnB5RlM3amZIbG9FN0N6dVdQTmlqcldaUFluZ1RxeEZpbVAzY2txekx6endwUnAxbUx1QWdwLWcteHJQNUJqaW5pb1NnZ1ViUEJQUllIT0JxYnfSAWNBVV95cUxNaXBPYXZkdmItVHRNZEZ6cHNQWFk3N21QcjhLVFhza2FuMF9CbTVrVVA2LW01SEtybm5RMzRKMG5MbGVxM01td1BUM1NGSHBxNzdGNkIwUTNiVWRsRDdHZTRZbjg?oc=5",
-              "published_at": "2026-12-14T00:20:00Z",
-              "headline": "[공식] “5분 만에 동났다”…리센느, 첫 단독 콘서트 전석 매진, 추가 공연 확정"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        3,
-        0,
-        0
-      ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 6.8,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
