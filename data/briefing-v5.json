@@ -2,14 +2,14 @@
   "schema_version": 5,
   "region": "KR",
   "edition": "daily",
-  "updated_at": "2026-12-18T12:38:55.212372Z",
+  "updated_at": "2026-12-18T21:56:03.058707Z",
   "cards": [
     {
       "id": "2773c089b3ab01e236d2",
       "category": "문화·예술",
       "title": "국립현대미술관 올해 방문객 첫 400만 명 돌파‥역대 최다",
       "summary": "국립현대미술관 올해 방문객 첫 400만 명 돌파‥역대 최다",
-      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
       "opener": "‘국립현대미술관 올해 방문객 첫 400만 명 돌파‥역대 최다’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
       "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
       "source": "MBC 뉴스",
@@ -17,14 +17,28 @@
       "published_at": "2026-12-17T04:31:45Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 4,
-        "report_count": 4,
-        "span_hours": 0.8,
+        "source_groups": 6,
+        "report_count": 6,
+        "span_hours": 3.4,
         "first_report_at": "2026-12-17T04:07:00Z",
-        "last_report_at": "2026-12-17T04:55:02Z",
+        "last_report_at": "2026-12-17T07:30:00Z",
         "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01Zi1hYzI3VzFkc01ZU01JTzByT28yeTlUZWdqWWFNcnNBSlNyaW1zSzhVQzFpbWtsdlFKMDZKSnktVnZFNHE2NnczTlVRTnRYeWVQbUdJUlNYZ9IBX0FVX3lxTFB1cExxbGNpcVNscHhZUnBNbTVpRUlhaTlUV3U5T2pBS2tBVzloVk5PR0plblJkM1lzbFZfYmhSdEpHZjRDWGl6eHk0djZ1bGlIanZkYlc1Y3FqU0dSbV9N?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbnpjZ0l3eDVkLTlZYlU1c01ERVI5VEg5ZExlVHR6bGQxb1hDNEhUOVZacGZaWmJHd3l2VFFEM3llZ0ZyU25sc2tzc2IzS0JfXzdkOFJPNWlFUWfSAWBBVV95cUxNZGhvQktNaW5FT3M1M2ZXazI0cFN0Wndsc3pOR2R6ajRrRHllbUhOcy1xVC0wSy1RMWV1aE5CWC1UcTFsdzY4NDAySUNIRjZFUmFKTVpPcGNtdXlaZ0publc?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuMXdWM2tGWVZPYzRlalN1WVpBZzhPd1ozNTY4VmVlUzRxVFhIazN5MHdoX0JGQVpPVFZtQWtyS1JMNWpUWEdMZHoycHBzYjJTZTExR1Z6YkNpMVEtN3VBSHJfYlFMaVBOeWlPLVRn0gFzQVVfeXFMUHRHUkJ6dE1HRkRiMXRnWS1ybEI1a0pUekFtaDhsZjJNSEtpRWFRU2M4T3J2bkZQb3M3d1NXb284TlV3Z2UtQmJZeGIxTmVtNGNrbkcxOGg1YjBFYmliOTlWSWY0RTRZaDFCQ2pKejJXMEtCNA?oc=5",
         "sources": [
+          {
+            "name": "한국일보",
+            "group": "hankookilbo.com",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuMXdWM2tGWVZPYzRlalN1WVpBZzhPd1ozNTY4VmVlUzRxVFhIazN5MHdoX0JGQVpPVFZtQWtyS1JMNWpUWEdMZHoycHBzYjJTZTExR1Z6YkNpMVEtN3VBSHJfYlFMaVBOeWlPLVRn0gFzQVVfeXFMUHRHUkJ6dE1HRkRiMXRnWS1ybEI1a0pUekFtaDhsZjJNSEtpRWFRU2M4T3J2bkZQb3M3d1NXb284TlV3Z2UtQmJZeGIxTmVtNGNrbkcxOGg1YjBFYmliOTlWSWY0RTRZaDFCQ2pKejJXMEtCNA?oc=5",
+            "published_at": "2026-12-17T07:30:00Z",
+            "headline": "허스트·서도호 통했다… 국립현대미술관 연간 방문객 첫 400만명 돌파"
+          },
+          {
+            "name": "서울신문",
+            "group": "seoul.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVUzRMX2tadWo5eXNsMnJUMXZYZFZjQTlXMHRsTHcxdDZLM0VZOWRQamFRenJ1U0hsQ0t5OTVXeW5NMXJURE5Eel83OFNxTHpvOEwzbjMtbVg2TDQzb0FPdGJHbDVJNEk1ZEgwUDNxbXlxd0F2czZCN3pR?oc=5",
+            "published_at": "2026-12-17T06:21:30Z",
+            "headline": "데이미언 허스트부터 서도호까지…국립현대미술관 연간 방문객 400만명 돌파"
+          },
           {
             "name": "연합뉴스",
             "group": "wire:연합뉴스",
@@ -58,136 +72,231 @@
       "selection_rank": 1
     },
     {
-      "id": "a5bbd21d8f234f78390b",
+      "id": "d8a7965d721526ef30ed",
       "category": "문화·예술",
-      "title": "브레이킹댄스·마술·오케스트라까지…'행복울주 배달콘서트'",
-      "summary": "브레이킹댄스·마술·오케스트라까지…'행복울주 배달콘서트'",
-      "why_now": "단일 출처 기사입니다. 연합뉴스의 보도 1곳을 확인해 문화·스포츠의 추가 읽을거리로 제공합니다. 여러 매체의 관심이나 인기가 확인된 소식은 아닙니다.",
-      "opener": "‘브레이킹댄스·마술·오케스트라까지…'행복울주 배달콘서트'’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+      "title": "오마이걸 효정, '식스 더 뮤지컬' 첫 공연 성공적 마무리 \"노력 빛나는 순간\"",
+      "summary": "오마이걸 효정, '식스 더 뮤지컬' 첫 공연 성공적 마무리 \"노력 빛나는 순간\"",
+      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘오마이걸 효정, '식스 더 뮤지컬' 첫 공연 성공적 마무리 \"노력 빛나는 순간\"’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
       "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-      "source": "연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xX1I1aTlCV21mYVAwbTVUbHlKTFJYblRwVm1DcjBJTi1LN3kxdXJMeVdhTDlWSFZjcW1zbVJxUVRiS3JKRkxlRGdrS0tFRldVTlpwNUVFaVJva0NiaFpmTtIBYEFVX3lxTE0xX1I1aTlCV21mYVAwbTVUbHlKTFJYblRwVm1DcjBJTi1LN3kxdXJMeVdhTDlWSFZjcW1zbVJxUVRiS3JKRkxlRGdrS0tFRldVTlpwNUVFaVJva0NiaFpmTg?oc=5",
-      "published_at": "2026-12-18T06:28:30Z",
+      "source": "SPOTV NEWS",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMY1VrMTJaY1d5dURuSjFMQXh3OHg1d0Rza0w5RW9lM0VqRDM4Wl9uaVdiQk5taGNzQVFidGNFSEdLbDZCM1daWjU0T0Y3Z2hXenNqX3A2UGNpNEJFNTRqbWNoSHAwUnE4NW56YlBZeVY?oc=5",
+      "published_at": "2026-12-18T08:23:01Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 1,
-        "report_count": 1,
-        "span_hours": 0.0,
-        "first_report_at": "2026-12-18T06:28:30Z",
-        "last_report_at": "2026-12-18T06:28:30Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xX1I1aTlCV21mYVAwbTVUbHlKTFJYblRwVm1DcjBJTi1LN3kxdXJMeVdhTDlWSFZjcW1zbVJxUVRiS3JKRkxlRGdrS0tFRldVTlpwNUVFaVJva0NiaFpmTtIBYEFVX3lxTE0xX1I1aTlCV21mYVAwbTVUbHlKTFJYblRwVm1DcjBJTi1LN3kxdXJMeVdhTDlWSFZjcW1zbVJxUVRiS3JKRkxlRGdrS0tFRldVTlpwNUVFaVJva0NiaFpmTg?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xX1I1aTlCV21mYVAwbTVUbHlKTFJYblRwVm1DcjBJTi1LN3kxdXJMeVdhTDlWSFZjcW1zbVJxUVRiS3JKRkxlRGdrS0tFRldVTlpwNUVFaVJva0NiaFpmTtIBYEFVX3lxTE0xX1I1aTlCV21mYVAwbTVUbHlKTFJYblRwVm1DcjBJTi1LN3kxdXJMeVdhTDlWSFZjcW1zbVJxUVRiS3JKRkxlRGdrS0tFRldVTlpwNUVFaVJva0NiaFpmTg?oc=5",
+        "source_groups": 3,
+        "report_count": 4,
+        "span_hours": 4.3,
+        "first_report_at": "2026-12-18T05:15:16Z",
+        "last_report_at": "2026-12-18T09:36:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HRHlMMkc3cnF3XzBRMTJycnBsZlphdGd6YTBFNjNOUzhLUFFuVy1rNkYyY2xkR3RGdU15Q0F3dkcxMlpWTUxjZWVjbjZKUQ?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkNObXdZT09SaVVvMWhHVWlSenBBc0Q5N3h3Z2Rhamkxd0NESGItWWRtalVvMGt4OGJWbDBXNzF5Y04xd1hwalJuTXlfaWxWX3RnbGpMTTZ5cDl4TkdYbjdIcXdoNmRfQmdhZldVbVI4QkxMdThCNzJzMENkQXBOajI0QTJSVTlCY2c?oc=5",
         "sources": [
           {
-            "name": "연합뉴스",
-            "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xX1I1aTlCV21mYVAwbTVUbHlKTFJYblRwVm1DcjBJTi1LN3kxdXJMeVdhTDlWSFZjcW1zbVJxUVRiS3JKRkxlRGdrS0tFRldVTlpwNUVFaVJva0NiaFpmTtIBYEFVX3lxTE0xX1I1aTlCV21mYVAwbTVUbHlKTFJYblRwVm1DcjBJTi1LN3kxdXJMeVdhTDlWSFZjcW1zbVJxUVRiS3JKRkxlRGdrS0tFRldVTlpwNUVFaVJva0NiaFpmTg?oc=5",
-            "published_at": "2026-12-18T06:28:30Z",
-            "headline": "브레이킹댄스·마술·오케스트라까지…'행복울주 배달콘서트'"
+            "name": "조선일보",
+            "group": "chosun.com",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkNObXdZT09SaVVvMWhHVWlSenBBc0Q5N3h3Z2Rhamkxd0NESGItWWRtalVvMGt4OGJWbDBXNzF5Y04xd1hwalJuTXlfaWxWX3RnbGpMTTZ5cDl4TkdYbjdIcXdoNmRfQmdhZldVbVI4QkxMdThCNzJzMENkQXBOajI0QTJSVTlCY2c?oc=5",
+            "published_at": "2026-12-18T09:36:00Z",
+            "headline": "왕비로 변신한 '캔디리더'…오마이걸 효정, '식스 더 뮤지컬' 첫 공연 성료"
+          },
+          {
+            "name": "SPOTV NEWS",
+            "group": "spotvnews.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMY1VrMTJaY1d5dURuSjFMQXh3OHg1d0Rza0w5RW9lM0VqRDM4Wl9uaVdiQk5taGNzQVFidGNFSEdLbDZCM1daWjU0T0Y3Z2hXenNqX3A2UGNpNEJFNTRqbWNoSHAwUnE4NW56YlBZeVY?oc=5",
+            "published_at": "2026-12-18T08:23:01Z",
+            "headline": "오마이걸 효정, '식스 더 뮤지컬' 첫 공연 성공적 마무리 \"노력 빛나는 순간\""
+          },
+          {
+            "name": "전자신문",
+            "group": "etnews.com",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HRHlMMkc3cnF3XzBRMTJycnBsZlphdGd6YTBFNjNOUzhLUFFuVy1rNkYyY2xkR3RGdU15Q0F3dkcxMlpWTUxjZWVjbjZKUQ?oc=5",
+            "published_at": "2026-12-18T05:15:16Z",
+            "headline": "오마이걸 효정, '식스 더 뮤지컬' 다섯 번째 왕비로 첫 무대"
           }
         ]
       },
       "selection_rank": 2
     },
     {
-      "id": "25b8ce998a2b3ee0ab37",
+      "id": "8e012daa0ee5c9ba6fb4",
       "category": "연예",
-      "title": "KBS 35기 15인, '개그콘서트' 신고식 치른다",
-      "summary": "KBS 35기 15인, '개그콘서트' 신고식 치른다",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘KBS 35기 15인, '개그콘서트' 신고식 치른다’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
+      "title": "이채연, 첫 단독 콘서트 ‘LEVITATE’ 일반 예매 오픈",
+      "summary": "이채연, 첫 단독 콘서트 ‘LEVITATE’ 일반 예매 오픈",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 6시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘이채연, 첫 단독 콘서트 ‘LEVITATE’ 일반 예매 오픈’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
       "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-      "source": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hQUlNcUhHZDd6RzBsWGZUR21Uc0VTR3VCZXZ0S0VoNmJtbWF6TjhGdVlFR21mbDhheVJ4V3hQSzkxeU9ydm45aTRaUGkzQQ?oc=5",
-      "published_at": "2026-12-18T00:58:44Z",
+      "source": "스포츠경향",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VWxULXJ3MjdKUktFa0NRdlEzVDcwd1JzRW1HMTdKbUNnbjNJWl9MWEZ5TXFxN0JTZXNaZWxKMUVSZ2xSSTdWS2RXRWhSZU5WZ1FUOFNZWlFVVThFVVHSAWNBVV95cUxNamh1MDY3QndIdnVhWXpLRnVLaXVJNnI5VVBxWXZhOHZrNXBmXzdNby1RY253UHBVWUlxSFEtV0UwRVZfTWJIRklBY09BYXRycExBdUZnUGQ0U1oxZjR4VHlqUHM?oc=5",
+      "published_at": "2026-12-18T08:10:00Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 2,
         "report_count": 2,
-        "span_hours": 1.7,
-        "first_report_at": "2026-12-17T23:19:00Z",
-        "last_report_at": "2026-12-18T00:58:44Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83aDg3Y2V6LTAtZFEyU3VJbGZnQmt0dmR2aGVfNEg4bTMzdUZnUTVhby1OeVVmV29vcmROaVowakdET2hVU0ZQandMSThQb092Q3BBSQ?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hQUlNcUhHZDd6RzBsWGZUR21Uc0VTR3VCZXZ0S0VoNmJtbWF6TjhGdVlFR21mbDhheVJ4V3hQSzkxeU9ydm45aTRaUGkzQQ?oc=5",
+        "span_hours": 6.3,
+        "first_report_at": "2026-12-18T01:54:46Z",
+        "last_report_at": "2026-12-18T08:10:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02OG9HZHd0M0h2Z2h5TFFSZ0UyUHBXSnc1U2JNaG8zQ1owSVZZa09YazJsM2Q5eE13NEVIV1gtc2hkelhLU3RBcW52aGQ5Zw?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VWxULXJ3MjdKUktFa0NRdlEzVDcwd1JzRW1HMTdKbUNnbjNJWl9MWEZ5TXFxN0JTZXNaZWxKMUVSZ2xSSTdWS2RXRWhSZU5WZ1FUOFNZWlFVVThFVVHSAWNBVV95cUxNamh1MDY3QndIdnVhWXpLRnVLaXVJNnI5VVBxWXZhOHZrNXBmXzdNby1RY253UHBVWUlxSFEtV0UwRVZfTWJIRklBY09BYXRycExBdUZnUGQ0U1oxZjR4VHlqUHM?oc=5",
         "sources": [
+          {
+            "name": "스포츠경향",
+            "group": "khan.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VWxULXJ3MjdKUktFa0NRdlEzVDcwd1JzRW1HMTdKbUNnbjNJWl9MWEZ5TXFxN0JTZXNaZWxKMUVSZ2xSSTdWS2RXRWhSZU5WZ1FUOFNZWlFVVThFVVHSAWNBVV95cUxNamh1MDY3QndIdnVhWXpLRnVLaXVJNnI5VVBxWXZhOHZrNXBmXzdNby1RY253UHBVWUlxSFEtV0UwRVZfTWJIRklBY09BYXRycExBdUZnUGQ0U1oxZjR4VHlqUHM?oc=5",
+            "published_at": "2026-12-18T08:10:00Z",
+            "headline": "이채연, 첫 단독 콘서트 ‘LEVITATE’ 일반 예매 오픈"
+          },
           {
             "name": "전자신문",
             "group": "etnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hQUlNcUhHZDd6RzBsWGZUR21Uc0VTR3VCZXZ0S0VoNmJtbWF6TjhGdVlFR21mbDhheVJ4V3hQSzkxeU9ydm45aTRaUGkzQQ?oc=5",
-            "published_at": "2026-12-18T00:58:44Z",
-            "headline": "KBS 35기 15인, '개그콘서트' 신고식 치른다"
-          },
-          {
-            "name": "JTBC",
-            "group": "jtbc.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83aDg3Y2V6LTAtZFEyU3VJbGZnQmt0dmR2aGVfNEg4bTMzdUZnUTVhby1OeVVmV29vcmROaVowakdET2hVU0ZQandMSThQb092Q3BBSQ?oc=5",
-            "published_at": "2026-12-17T23:19:00Z",
-            "headline": "KBS 35기 공채 코미디언, 20일 ‘개그콘서트’서 첫 무대"
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02OG9HZHd0M0h2Z2h5TFFSZ0UyUHBXSnc1U2JNaG8zQ1owSVZZa09YazJsM2Q5eE13NEVIV1gtc2hkelhLU3RBcW52aGQ5Zw?oc=5",
+            "published_at": "2026-12-18T01:54:46Z",
+            "headline": "이채연, 솔로 첫 단독 콘서트 'LEVITATE'로 2027년 연다"
           }
         ]
       },
       "selection_rank": 1
     },
     {
-      "id": "400f98e63b808abd3bd0",
+      "id": "ce6f76ec5c3d7f46c0a6",
       "category": "연예",
-      "title": "역시 유해진, 올해의 영화배우 첫 1위…박지훈 2위",
-      "summary": "역시 유해진, 올해의 영화배우 첫 1위…박지훈 2위",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘역시 유해진, 올해의 영화배우 첫 1위…박지훈 2위’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
+      "title": "다시 1억 고지 찍은 K팝 음반 시장…LP·플랫폼 앨범이 성장 견인",
+      "summary": "다시 1억 고지 찍은 K팝 음반 시장…LP·플랫폼 앨범이 성장 견인",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘다시 1억 고지 찍은 K팝 음반 시장…LP·플랫폼 앨범이 성장 견인’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
       "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-      "source": "JTBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RaHhfSExNQ0x3dnA4WVF5dWZXSXRPYmpmY0dRWjVMNlB0VU1RaVFwaHlubjVqdGxPSUVndEtEa1h0NUpLNl9LaEEzZS1yR0RIYTdXVg?oc=5",
-      "published_at": "2026-12-18T00:46:00Z",
+      "source": "뉴시스",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lcHZpSkR4T2docG0yUEtCZHRBZ3NuZUo1LU01YjRPTmZTdGlUb09IZUNfQ0V1Skh4dVR0UUxZS1ZBUWI0ZTAtNFZ5VFJtWTh1Vzh1QzdZQkkzVC1KOFdteTk4Z2VWU0xmbVcxU003WnlmNmRCX1dad9IBeEFVX3lxTE1lcHZpSkR4T2docG0yUEtCZHRBZ3NuZUo1LU01YjRPTmZTdGlUb09IZUNfQ0V1Skh4dVR0UUxZS1ZBUWI0ZTAtNFZ5VFJtWTh1Vzh1QzdZQkkzVC1KOFdteTk4Z2VWU0xmbVcxU003WnlmNmRCX1dadw?oc=5",
+      "published_at": "2026-12-18T08:52:57Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 2,
         "report_count": 2,
-        "span_hours": 1.5,
-        "first_report_at": "2026-12-17T23:18:59Z",
-        "last_report_at": "2026-12-18T00:46:00Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyaXFSa1luZ3JYUjV2bXFDVWpPSl9vRkM0YXB0WUJwSmNrSHpsZzZoaXJMMEpHZ0dsV1VIaXR6Smg5SVUtSEo0ZmxRT1RzRGQyZFE5X1I5Q3gydw?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RaHhfSExNQ0x3dnA4WVF5dWZXSXRPYmpmY0dRWjVMNlB0VU1RaVFwaHlubjVqdGxPSUVndEtEa1h0NUpLNl9LaEEzZS1yR0RIYTdXVg?oc=5",
+        "span_hours": 3.0,
+        "first_report_at": "2026-12-18T05:50:36Z",
+        "last_report_at": "2026-12-18T08:52:57Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJeXMzN0hhMmRMLXQtWEt4aVJUZjE4VUZpWWlNeHhTc2ZnazUzXzFqb3RBZ2REaHlhbG52RXRQUG0wWC1RNnhSeWxPX1dzOVBtZEh3engzR256aGPSAWBBVV95cUxQTk5oa09rclNwTWViYUk0eXc2MW0tbzdQdXFtdHhuTFA2OFg3LUxaem16a2tBWGhZV2VIRkFwTFJOaWpSQmtCOTQ1WWdTeTVVZGNMd3ZaOHN5N1djdS1GdWU?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lcHZpSkR4T2docG0yUEtCZHRBZ3NuZUo1LU01YjRPTmZTdGlUb09IZUNfQ0V1Skh4dVR0UUxZS1ZBUWI0ZTAtNFZ5VFJtWTh1Vzh1QzdZQkkzVC1KOFdteTk4Z2VWU0xmbVcxU003WnlmNmRCX1dad9IBeEFVX3lxTE1lcHZpSkR4T2docG0yUEtCZHRBZ3NuZUo1LU01YjRPTmZTdGlUb09IZUNfQ0V1Skh4dVR0UUxZS1ZBUWI0ZTAtNFZ5VFJtWTh1Vzh1QzdZQkkzVC1KOFdteTk4Z2VWU0xmbVcxU003WnlmNmRCX1dadw?oc=5",
         "sources": [
           {
-            "name": "JTBC",
-            "group": "jtbc.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RaHhfSExNQ0x3dnA4WVF5dWZXSXRPYmpmY0dRWjVMNlB0VU1RaVFwaHlubjVqdGxPSUVndEtEa1h0NUpLNl9LaEEzZS1yR0RIYTdXVg?oc=5",
-            "published_at": "2026-12-18T00:46:00Z",
-            "headline": "역시 유해진, 올해의 영화배우 첫 1위…박지훈 2위"
+            "name": "뉴시스",
+            "group": "wire:뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lcHZpSkR4T2docG0yUEtCZHRBZ3NuZUo1LU01YjRPTmZTdGlUb09IZUNfQ0V1Skh4dVR0UUxZS1ZBUWI0ZTAtNFZ5VFJtWTh1Vzh1QzdZQkkzVC1KOFdteTk4Z2VWU0xmbVcxU003WnlmNmRCX1dad9IBeEFVX3lxTE1lcHZpSkR4T2docG0yUEtCZHRBZ3NuZUo1LU01YjRPTmZTdGlUb09IZUNfQ0V1Skh4dVR0UUxZS1ZBUWI0ZTAtNFZ5VFJtWTh1Vzh1QzdZQkkzVC1KOFdteTk4Z2VWU0xmbVcxU003WnlmNmRCX1dadw?oc=5",
+            "published_at": "2026-12-18T08:52:57Z",
+            "headline": "다시 1억 고지 찍은 K팝 음반 시장…LP·플랫폼 앨범이 성장 견인"
           },
           {
-            "name": "한국경제",
-            "group": "hankyung.com",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyaXFSa1luZ3JYUjV2bXFDVWpPSl9vRkM0YXB0WUJwSmNrSHpsZzZoaXJMMEpHZ0dsV1VIaXR6Smg5SVUtSEo0ZmxRT1RzRGQyZFE5X1I5Q3gydw?oc=5",
-            "published_at": "2026-12-17T23:18:59Z",
-            "headline": "유해진, 데뷔 30년 만에 '올해의 영화배우' 첫 1위"
+            "name": "연합뉴스",
+            "group": "wire:연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJeXMzN0hhMmRMLXQtWEt4aVJUZjE4VUZpWWlNeHhTc2ZnazUzXzFqb3RBZ2REaHlhbG52RXRQUG0wWC1RNnhSeWxPX1dzOVBtZEh3engzR256aGPSAWBBVV95cUxQTk5oa09rclNwTWViYUk0eXc2MW0tbzdQdXFtdHhuTFA2OFg3LUxaem16a2tBWGhZV2VIRkFwTFJOaWpSQmtCOTQ1WWdTeTVVZGNMd3ZaOHN5N1djdS1GdWU?oc=5",
+            "published_at": "2026-12-18T05:50:36Z",
+            "headline": "K팝 음반 판매량, 3년 만에 1억장 재돌파…LP·플랫폼 앨범 견인"
           }
         ]
       },
       "selection_rank": 2
     },
     {
-      "id": "6d0639b7406e4f52d964",
+      "id": "07faaab285cf8b5a8b29",
       "category": "스포츠",
-      "title": "프로야구 NC, 새 외국인 투수 알렉산더 영입…MLB 통산 7승",
-      "summary": "프로야구 NC, 새 외국인 투수 알렉산더 영입…MLB 통산 7승",
-      "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘프로야구 NC, 새 외국인 투수 알렉산더 영입…MLB 통산 7승’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+      "title": "'이제 정식 사령탑' 모레노 감독 \"韓 주장은 손흥민... 국민 자부심 느낄 대표팀 만들 것\" [천안 현장]",
+      "summary": "'이제 정식 사령탑' 모레노 감독 \"韓 주장은 손흥민... 국민 자부심 느낄 대표팀 만들 것\" [천안 현장]",
+      "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 11시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘'이제 정식 사령탑' 모레노 감독 \"韓 주장은 손흥민... 국민 자부심 느낄 대표팀 만들 것\" [천안 현장]’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
       "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-      "source": "KBS 뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03TlFlNXpPeDIzWG9fd2VnTWJNcXhta1VKUXlCajFPOUNrNENsOHZRSmtIRDVJZWJNdmlkNnVQOTdwUTFlT0x5LUQ2SkdKUkF3SFU0RE5EdkZZSFFQeGNTUm1WRC1UQQ?oc=5",
-      "published_at": "2026-12-18T05:12:00Z",
+      "source": "머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15eXJSVTJYXzZKS2Zramt2c3ZvTERjWlBfOXNJNzJTSHk4WjIzM0JBUTlZLTRPTjFIbWp6UnJYSlptYWdnamk3NEdJVDUteGxhdTRzWmlFLWswc0JMek5hbGN1aWVyLVMtd2fSAW9BVV95cUxQZ0RkOE1qR3psdm5udHBmaVlVbUpSV0s4ejBLYnQyUGptWHV6SGtxajROU2FyUE1rRXN5RzEyU3ZFaEU0UFJ5ZlM2cmpfb3hES2ppaVNZMDZHZVJfeGhMemFDSTF1UXpqM3RzcVFIeW8?oc=5",
+      "published_at": "2026-12-18T03:18:03Z",
+      "evidence": "headline",
+      "coverage": {
+        "source_groups": 7,
+        "report_count": 8,
+        "span_hours": 11.0,
+        "first_report_at": "2026-12-18T03:18:03Z",
+        "last_report_at": "2026-12-18T14:19:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15eXJSVTJYXzZKS2Zramt2c3ZvTERjWlBfOXNJNzJTSHk4WjIzM0JBUTlZLTRPTjFIbWp6UnJYSlptYWdnamk3NEdJVDUteGxhdTRzWmlFLWswc0JMek5hbGN1aWVyLVMtd2fSAW9BVV95cUxQZ0RkOE1qR3psdm5udHBmaVlVbUpSV0s4ejBLYnQyUGptWHV6SGtxajROU2FyUE1rRXN5RzEyU3ZFaEU0UFJ5ZlM2cmpfb3hES2ppaVNZMDZHZVJfeGhMemFDSTF1UXpqM3RzcVFIeW8?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IY1JLd0FKaWRBcmw2UlJKNjlLLVpIMmh2QWZLLWpFMmhVWDFGbGtqQzJ1SmZUWVdOSDVCMHlBVVB6ZFR5UzlOTkt1Y3hmRFBLYmMxVjdNMXJSTlVTbFE?oc=5",
+        "sources": [
+          {
+            "name": "YTN",
+            "group": "ytn.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IY1JLd0FKaWRBcmw2UlJKNjlLLVpIMmh2QWZLLWpFMmhVWDFGbGtqQzJ1SmZUWVdOSDVCMHlBVVB6ZFR5UzlOTkt1Y3hmRFBLYmMxVjdNMXJSTlVTbFE?oc=5",
+            "published_at": "2026-12-18T14:19:00Z",
+            "headline": "정식 취임한 모레노 \"급진적 세대교체 반대...주장은 손흥민\""
+          },
+          {
+            "name": "KBS 뉴스",
+            "group": "kbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rcnNuYUlqWEFERjJOVktRM3lnamtfS2RoSkYwMnFsV1pCZTF4YmhHcnBSdHFoUFRyMWs0WFFCejB3Vm0xbVY0UDZMNWt5RXh5S1JFOFNRQlZITlk?oc=5",
+            "published_at": "2026-12-18T12:49:00Z",
+            "headline": "‘정식’ 감독된 모레노 “닭살 돋는 축구…손흥민 주장 유지”"
+          },
+          {
+            "name": "MBC 뉴스",
+            "group": "imbc.com",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91S0x2c0gtNk1aVEJnanRJRUZySmtkNHdULUU5NlY1UVplR1N2cFJvaGJpb2NHeEJlWVZYcFJkMDYyZVROM1pldWkyMEtfZm5scDBBVWdfU1l5V20xZUgweVBSQmFxcmRSaWlyRnYyYldJckV5M0IxOHVn0gF6QVVfeXFMTmZraW9RV3JzVVF6X21LalVqUFRBQXNjbEhGbXUwcTNhQ2hoaEF5MEhzS051aEJGQ2tLbHhhWlpJbExUdWxCLTJ3d0FKZVhkbnF2YVByM2d4VDNhNDVsekp6NzloaXMtVk05VmpRMmdJOERGU3BtcGFyV2c?oc=5",
+            "published_at": "2026-12-18T11:33:29Z",
+            "headline": "정식 감독으로 인사 건넨 모레노‥\"주장은 손흥민\""
+          },
+          {
+            "name": "문화일보",
+            "group": "munhwa.com",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XWkJuVXhCUUM3OXUyVUdFSTJkY21qcXhqR0NocF94ZUp6ck1jSlRtVnRiQWZkZDNoMjRUalIwVGF3SUZGQ1M2WDRSbDd2OGlv?oc=5",
+            "published_at": "2026-12-18T10:52:49Z",
+            "headline": "“내 대표팀 주장은 손흥민” 모레노 감독의 단언"
+          },
+          {
+            "name": "조선일보",
+            "group": "chosun.com",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbFNaX2phYUNmUVhKUlZTUmdmb0p3WWR4Wkg4ZXM2X0VWUU9FU0FzenhHVlhqQ0RDUDViTVctRjdyR1daeFUtWDRMZzNyT0NPbnJfSFUwMFpRS2xOa3lwZ29WWVh6T3NYbmdveVRVVEZkcV9fd3RwdW1NQzdWMERkWGxuRQ?oc=5",
+            "published_at": "2026-12-18T04:31:00Z",
+            "headline": "모레노 정식 감독의 마이웨이 \"손흥민은 여전히 내 대표팀의 주장!...아시안컵 목표? 모든 경기에서 승리할 수 있도록 하겠다\"[일문일답]"
+          },
+          {
+            "name": "동아일보",
+            "group": "donga.com",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yWTZPUEZxZWFIMUZaZmZrMEZReHd2NVdZNTBpSjVVYXNvWlJ5cUp4ZjZpRzAwdmo3d09pV0V6SEhNMXI4alZvZlZWYjFWblZoSDhiOTNRSkpvQXhMXzBUQmw0eTFnWWxPbEt2RjM1ckdkckk40gFmQVVfeXFMT0NERzBpN0lzWERHUDRmdkdHMG4yY3JjcktwVjBqcW1TcDJnOXR2S0ZGam81YzNFQWViU0NHRktZblh5SnNBRThTQVhGMDBPN2VfRXU5NUpZUElLZDBXLVpVVXJLRVlB?oc=5",
+            "published_at": "2026-12-18T04:23:00Z",
+            "headline": "모레노 감독 “주장은 계속 손흥민…아시안컵 전승 목표”[일문일답]"
+          },
+          {
+            "name": "머니투데이",
+            "group": "mt.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15eXJSVTJYXzZKS2Zramt2c3ZvTERjWlBfOXNJNzJTSHk4WjIzM0JBUTlZLTRPTjFIbWp6UnJYSlptYWdnamk3NEdJVDUteGxhdTRzWmlFLWswc0JMek5hbGN1aWVyLVMtd2fSAW9BVV95cUxQZ0RkOE1qR3psdm5udHBmaVlVbUpSV0s4ejBLYnQyUGptWHV6SGtxajROU2FyUE1rRXN5RzEyU3ZFaEU0UFJ5ZlM2cmpfb3hES2ppaVNZMDZHZVJfeGhMemFDSTF1UXpqM3RzcVFIeW8?oc=5",
+            "published_at": "2026-12-18T03:18:03Z",
+            "headline": "'이제 정식 사령탑' 모레노 감독 \"韓 주장은 손흥민... 국민 자부심 느낄 대표팀 만들 것\" [천안 현장]"
+          }
+        ]
+      },
+      "selection_rank": 1
+    },
+    {
+      "id": "ed6fd734863633bf8b56",
+      "category": "스포츠",
+      "title": "프로야구 NC, MLB 7승 알렉산더·30홈런 줄리엔 영입(종합)",
+      "summary": "프로야구 NC, MLB 7승 알렉산더·30홈런 줄리엔 영입(종합)",
+      "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘프로야구 NC, MLB 7승 알렉산더·30홈런 줄리엔 영입(종합)’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+      "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+      "source": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGRGpZaDJDTkZLc01zc3VBNm5HNTY0Mk03Mk5SRUdIYXZBaUlqSHp2UDNuSlU4dUUyMkl5S1NjeUExNlB5MldYblh3OEN1NjBkdnBiS0Z1M1B2QTTSAWBBVV95cUxNSXdnbjdDMmlVQnJsRnQ5cnN3ODNNdjVIUTkxYy1QRG95dVpGSWxnWU9SVW5pWTZYNFBLRlZZRjZqRlQwaGNhd041NGF1QzZKWWZROGI0TmpxZEhFMklMZW0?oc=5",
+      "published_at": "2026-12-18T05:52:38Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 6,
         "report_count": 6,
-        "span_hours": 3.9,
-        "first_report_at": "2026-12-18T01:57:37Z",
-        "last_report_at": "2026-12-18T05:52:38Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjlKRDVHN1Y5RU5UQnFKWWFUQ3Jpb3pCaUFPZW1Rc0RMX0xmaTItSzRLdk4yRm5XaXkyZTdoWkNBN1FCTEpKOE5jalBTdUtsUndKSF9pUGxmMXdyeEpiMllLcExBcnp3WE9RQ0VxaTM3eWc4VVJXdFV6eXlXX0pwNEp5WTlNd0oxYXZ1aFp5NA?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGRGpZaDJDTkZLc01zc3VBNm5HNTY0Mk03Mk5SRUdIYXZBaUlqSHp2UDNuSlU4dUUyMkl5S1NjeUExNlB5MldYblh3OEN1NjBkdnBiS0Z1M1B2QTTSAWBBVV95cUxNSXdnbjdDMmlVQnJsRnQ5cnN3ODNNdjVIUTkxYy1QRG95dVpGSWxnWU9SVW5pWTZYNFBLRlZZRjZqRlQwaGNhd041NGF1QzZKWWZROGI0TmpxZEhFMklMZW0?oc=5",
+        "span_hours": 4.6,
+        "first_report_at": "2026-12-18T02:03:45Z",
+        "last_report_at": "2026-12-18T06:40:20Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWjg5WTlicWdyemZiOEJYcFNMeUE2Vkt5VWhoM09TR2UxMlZ4RlUyNTExTk9wSFRWQXBnekNVLTlvWUI2cFBiZUdMdjkyQ28xbmN4QVlITEp0TWFjcDdMcHBMZWsxNlQ4WnR4VzNWVkhxNmdE0gFmQVVfeXFMUEQ3TUlQZVYtWjFrWWYtYjBQMWtzVVRfLVFyZXQ5MHBwQWdHenhvd3E4YmZ6YWNRdmVrdzU5RnJYUlVtcFB0aC1YUjJtZF9QQnd6ZGlOTEJpSnBTaGxyZkFmZE91cUxB?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YZHFBVWFhSmE1TXRxLUVCTWt6NDZzQ1ktZkQ2MGRBLXhCbGhQM0pieHRkSDkzd3hPQmFrdTBpSVduWDRybHdsZFpUN1VHckVfSU1HLVhYV3QtRERmT3dvdXdqeGducFBnVWNDTWg1YWlKOTdTWE9RVg?oc=5",
         "sources": [
+          {
+            "name": "서울신문",
+            "group": "seoul.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YZHFBVWFhSmE1TXRxLUVCTWt6NDZzQ1ktZkQ2MGRBLXhCbGhQM0pieHRkSDkzd3hPQmFrdTBpSVduWDRybHdsZFpUN1VHckVfSU1HLVhYV3QtRERmT3dvdXdqeGducFBnVWNDTWg1YWlKOTdTWE9RVg?oc=5",
+            "published_at": "2026-12-18T06:40:20Z",
+            "headline": "프로야구 NC, 메이저리그 7승 투수 알렉산더·30홈런 줄리엔 영입"
+          },
           {
             "name": "연합뉴스",
             "group": "wire:연합뉴스",
@@ -222,80 +331,6 @@
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWjg5WTlicWdyemZiOEJYcFNMeUE2Vkt5VWhoM09TR2UxMlZ4RlUyNTExTk9wSFRWQXBnekNVLTlvWUI2cFBiZUdMdjkyQ28xbmN4QVlITEp0TWFjcDdMcHBMZWsxNlQ4WnR4VzNWVkhxNmdE0gFmQVVfeXFMUEQ3TUlQZVYtWjFrWWYtYjBQMWtzVVRfLVFyZXQ5MHBwQWdHenhvd3E4YmZ6YWNRdmVrdzU5RnJYUlVtcFB0aC1YUjJtZF9QQnd6ZGlOTEJpSnBTaGxyZkFmZE91cUxB?oc=5",
             "published_at": "2026-12-18T02:03:45Z",
             "headline": "프로야구 NC, 새 외인 투수로 ‘MLB 통산 7승’ 알렉산더 영입"
-          },
-          {
-            "name": "news.sbs.co.kr",
-            "group": "sbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjlKRDVHN1Y5RU5UQnFKWWFUQ3Jpb3pCaUFPZW1Rc0RMX0xmaTItSzRLdk4yRm5XaXkyZTdoWkNBN1FCTEpKOE5jalBTdUtsUndKSF9pUGxmMXdyeEpiMllLcExBcnp3WE9RQ0VxaTM3eWc4VVJXdFV6eXlXX0pwNEp5WTlNd0oxYXZ1aFp5NA?oc=5",
-            "published_at": "2026-12-18T01:57:37Z",
-            "headline": "프로야구 NC, 우완 투수 알렉산더 영입…MLB 통산 7승 경력"
-          }
-        ]
-      },
-      "selection_rank": 1
-    },
-    {
-      "id": "7a7fbc3fabb6ab12edc0",
-      "category": "스포츠",
-      "title": "프로야구, 내년 3월 20일 개막…'구자욱 영입' SSG, 롯데와 대결",
-      "summary": "프로야구, 내년 3월 20일 개막…'구자욱 영입' SSG, 롯데와 대결",
-      "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘프로야구, 내년 3월 20일 개막…'구자욱 영입' SSG, 롯데와 대결’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-      "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-      "source": "뉴스1",
-      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zaklaRzNOLXFxeEoteDNaYlFIN2s0M1V6MXNPa0xyblRCZ2kyZUdDelJhZ0xKMzdvY3FIWXk1cW5KQktfVDdacmpxODlIMEExalFvMnRsZw?oc=5",
-      "published_at": "2026-12-18T04:55:56Z",
-      "evidence": "headline",
-      "coverage": {
-        "source_groups": 6,
-        "report_count": 7,
-        "span_hours": 1.8,
-        "first_report_at": "2026-12-18T04:05:00Z",
-        "last_report_at": "2026-12-18T05:55:32Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qUWJKWmU3WnMwb2V6R3BLdXEtNm56REtJdlJ6eHhTY2VSWUtHRVpIUWkxVTI2TUhudmZQUEJfdG5nZmtvamY3RVE1eHF5dkxfUTlRUUo4QnNSTTQ2OWVnTF9CYjQ5Zjc4M1HSAW9BVV95cUxOUEhvaVZ2eUM3bHIzWktSV25NeXBWM0NuRVVsWkNGUUQ4LUhRZ3JkTzdERW5palBCWVFqR1NUY3pBcXc1ZXpadVozVXNwaU9FZk5Ibm5Zc3ktV1JiTXYtRWg0LUZvWWJ3MWxsM25GNDg?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiWEdkV3Vzc1NNZmJ5cmJDY3RlR1VQRW5vd1dIWTRsN3RZUjJycDZZWncyZmxXTDZ1U0tmTXdndXNiaEpad1FLeWxCWmhwdzltbTFB?oc=5",
-        "sources": [
-          {
-            "name": "매일경제",
-            "group": "mk.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiWEdkV3Vzc1NNZmJ5cmJDY3RlR1VQRW5vd1dIWTRsN3RZUjJycDZZWncyZmxXTDZ1U0tmTXdndXNiaEpad1FLeWxCWmhwdzltbTFB?oc=5",
-            "published_at": "2026-12-18T05:55:32Z",
-            "headline": "2027 KBO 정규시즌, 3월 20일 잠실 등 5개 구장에서 ‘플레이 볼’"
-          },
-          {
-            "name": "서울신문",
-            "group": "seoul.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Oa0MzVDZNc254Z291WmQ0RmRWSFJUS0dwZDUzemJsM1prUEV6YjV2OHllX0h1XzRMdy1fRnF5NWQxUmhjWmMwb2tiTTBEcTRlSVI0U3I4NExWM1BUaHNaVTY1aFVLR2RwWGdJWWo5R01HamJ6YXRteA?oc=5",
-            "published_at": "2026-12-18T05:44:26Z",
-            "headline": "프로야구 내년 3월 20일 개막한다"
-          },
-          {
-            "name": "연합뉴스",
-            "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQnF4aWNGMWZ4NDkxZXA5eGw4eWo5c2VLWEZTcV9HZ2RneXlGRm1QcEJ1WUdoVXFzV0gtZ3p2ZnJjRVVwX043dnRRWW9sV0NKYnRCMVJIWTlsVTTSAWBBVV95cUxNVUpnT3c2Qm5rdmlIMjBsSWowZGM4R1pwYWdvZDRzSkp2YTRNUEw1UkZtU3pyaHJCVjVIZExHTHZjRWRfVkF5aXJEMFJnX1JzSFR2S3ZqMjBFQnV1LUpNVEg?oc=5",
-            "published_at": "2026-12-18T05:07:30Z",
-            "headline": "46돌 맞는 2027 프로야구, 역대 가장 이른 3월 20일 개막"
-          },
-          {
-            "name": "뉴스1",
-            "group": "wire:뉴스1",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zaklaRzNOLXFxeEoteDNaYlFIN2s0M1V6MXNPa0xyblRCZ2kyZUdDelJhZ0xKMzdvY3FIWXk1cW5KQktfVDdacmpxODlIMEExalFvMnRsZw?oc=5",
-            "published_at": "2026-12-18T04:55:56Z",
-            "headline": "프로야구, 내년 3월 20일 개막…'구자욱 영입' SSG, 롯데와 대결"
-          },
-          {
-            "name": "이데일리",
-            "group": "edaily.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmVYMzgxQnZPeklWWEstdzBhNXFsUkVEeGtYSTNIcXZCc0F2UlNENUlmWmhmNXpJYk1xUFpZRHBqVnZHd3d1bW1kRE5FYU4yaHBPdDV2RjNrRHBDRGNKUlUzc1BBMXJHQW9oUF91NGlvVHNDTnpienBzcWRJOV95Uw?oc=5",
-            "published_at": "2026-12-18T04:21:12Z",
-            "headline": "내년 프로야구 3월 20일 개막…여름 주말엔 모두 오후 6시 ‘플레이볼’"
-          },
-          {
-            "name": "조선일보",
-            "group": "chosun.com",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnN0VEhaNHpfeUozRWtaRFNGWTVFbGJnZDVDZUNFRDVhcDFyRndLTldmRTZoVVlQakNsbnNWUzFCYllyWmhFSFlJMUlFbWJ2MDN0OGNxUVYtYUoxQ2dyOENINFFOQk1WWFFHRDFUczUyNEhUVmJIdnhGY3pRYXc1c0NYWQ?oc=5",
-            "published_at": "2026-12-18T04:06:00Z",
-            "headline": "2027 프로야구 일정 떴다! 3월 20일 개막→어린이날 잠실 라이벌전·삼성-롯데 사직 맞대결 [오피셜]"
           }
         ]
       },
@@ -348,111 +383,72 @@
       "selection_rank": 1
     },
     {
-      "id": "03f29e20285daf4ec2e5",
+      "id": "4b68fc56ef9875e00240",
       "category": "기술·과학",
-      "title": "KTL·AI로봇산업협회, 로봇 제품 인증체계 구축 협약",
-      "summary": "KTL·AI로봇산업협회, 로봇 제품 인증체계 구축 협약",
-      "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘KTL·AI로봇산업협회, 로봇 제품 인증체계 구축 협약’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+      "title": "모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드",
+      "summary": "모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 2시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
       "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-      "source": "연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OdGtudVRjcktlb1dPVjBnaG5VQU0zUEhwaUV3VkwzeC0zY1FZUHRHcE1qc25pUHBTVmlDZWpadUdwU3ZzY1cwVHlZOEMwYWg0OFJVbGJSU1AxZVnSAWBBVV95cUxOX1piUFdrVUpXSGlJbG5VLUJwMVdFX01nT0x1VWpEVXVaV3I2LVdsVlhfOEVIb09TSWZiWXV6WWZDMFZ6a3FTall4Tlk5RVVxMjJ2ckRieDVqbHBqYnEySVg?oc=5",
-      "published_at": "2026-12-18T04:17:44Z",
+      "source": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SUjFvbWQyc0ZlZzVSTGtXNHFlTUVCVnR1MWdFSlFjWnJCZ28wejNWRG9kMmVZb210bkRiNjY5MnI0N01EdU1MMk90aUdwZw?oc=5",
+      "published_at": "2026-12-18T09:35:41Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 2,
-        "report_count": 3,
-        "span_hours": 1.9,
-        "first_report_at": "2026-12-18T02:25:07Z",
-        "last_report_at": "2026-12-18T04:17:44Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11YXVTY1JodnNFY1lLczZXSGhFWnJrLWlTeGxwYmt5VlRWRXJaRmhpa3pWWG1ZTEtMYWJKU0NubXRocE5Pazd5LXdIa3JOdw?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OdGtudVRjcktlb1dPVjBnaG5VQU0zUEhwaUV3VkwzeC0zY1FZUHRHcE1qc25pUHBTVmlDZWpadUdwU3ZzY1cwVHlZOEMwYWg0OFJVbGJSU1AxZVnSAWBBVV95cUxOX1piUFdrVUpXSGlJbG5VLUJwMVdFX01nT0x1VWpEVXVaV3I2LVdsVlhfOEVIb09TSWZiWXV6WWZDMFZ6a3FTall4Tlk5RVVxMjJ2ckRieDVqbHBqYnEySVg?oc=5",
+        "report_count": 2,
+        "span_hours": 2.7,
+        "first_report_at": "2026-12-18T06:55:55Z",
+        "last_report_at": "2026-12-18T09:35:41Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTkhxUGlLQm1sVEVUZ2JrVHdScVVEQUdWaTg3RURVa2Q4Xy1YbHVSZDBDZ185c3JLUURpcm1sQVBKOXBBTE9MM2d0cTl1ZmlyM3R6cU4tc09uX03SAWBBVV95cUxQLW9nNjNINHNmdldJTG9wWmNHR05WY1gwWTBkOHBxcE1BMDZQYmV4WHRFcjZENlRxaFBST21aU0FNWENJVUpEdnF3aXNPSXNZZnpGQ0NwTHpYb0RXV1g5eGQ?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SUjFvbWQyc0ZlZzVSTGtXNHFlTUVCVnR1MWdFSlFjWnJCZ28wejNWRG9kMmVZb210bkRiNjY5MnI0N01EdU1MMk90aUdwZw?oc=5",
         "sources": [
-          {
-            "name": "연합뉴스",
-            "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OdGtudVRjcktlb1dPVjBnaG5VQU0zUEhwaUV3VkwzeC0zY1FZUHRHcE1qc25pUHBTVmlDZWpadUdwU3ZzY1cwVHlZOEMwYWg0OFJVbGJSU1AxZVnSAWBBVV95cUxOX1piUFdrVUpXSGlJbG5VLUJwMVdFX01nT0x1VWpEVXVaV3I2LVdsVlhfOEVIb09TSWZiWXV6WWZDMFZ6a3FTall4Tlk5RVVxMjJ2ckRieDVqbHBqYnEySVg?oc=5",
-            "published_at": "2026-12-18T04:17:44Z",
-            "headline": "KTL·AI로봇산업협회, 로봇 제품 인증체계 구축 협약"
-          },
           {
             "name": "전자신문",
             "group": "etnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Qc1JrY0JrQkFKdEZBOFRyQTN3cGhxZjc0SF9LY1o1ckpXb2ZQMFQ1aHpyQllpR3ZjS1VIaHJFUm0xNEg5cVlyYi1QRDFFUQ?oc=5",
-            "published_at": "2026-12-18T04:08:04Z",
-            "headline": "한국AI·로봇산업협회, KTL과 로봇 제품 인증체계 고도화 협력"
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SUjFvbWQyc0ZlZzVSTGtXNHFlTUVCVnR1MWdFSlFjWnJCZ28wejNWRG9kMmVZb210bkRiNjY5MnI0N01EdU1MMk90aUdwZw?oc=5",
+            "published_at": "2026-12-18T09:35:41Z",
+            "headline": "모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드"
+          },
+          {
+            "name": "연합뉴스",
+            "group": "wire:연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTkhxUGlLQm1sVEVUZ2JrVHdScVVEQUdWaTg3RURVa2Q4Xy1YbHVSZDBDZ185c3JLUURpcm1sQVBKOXBBTE9MM2d0cTl1ZmlyM3R6cU4tc09uX03SAWBBVV95cUxQLW9nNjNINHNmdldJTG9wWmNHR05WY1gwWTBkOHBxcE1BMDZQYmV4WHRFcjZENlRxaFBST21aU0FNWENJVUpEdnF3aXNPSXNZZnpGQ0NwTHpYb0RXV1g5eGQ?oc=5",
+            "published_at": "2026-12-18T06:55:55Z",
+            "headline": "'모두의 AI' 하루 203만명씩 찾았다…활성 이용자는 63만명"
           }
         ]
       },
       "selection_rank": 2
     },
     {
-      "id": "bda69c10118797ab5cde",
-      "category": "경제·주식",
-      "title": "코스피 반등 '쌍바닥' 확인했나…마이크론 실적·美 추가 긴축 '변수'",
-      "summary": "코스피 반등 '쌍바닥' 확인했나…마이크론 실적·美 추가 긴축 '변수'",
-      "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 45시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘코스피 반등 '쌍바닥' 확인했나…마이크론 실적·美 추가 긴축 '변수'’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
-      "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
-      "source": "뉴스1",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SM3Rnam9NRlAtV3h6T3Nwb05qcHlLTUNYLVJTR3dMTG5SVk9NaU91SDk2WlY2OUNYSk1TY3BrMmZoQ2lKMmlfMVptbFUtM3hZNGlER2RRTUdQNlE?oc=5",
-      "published_at": "2026-12-16T08:07:12Z",
-      "evidence": "headline",
-      "coverage": {
-        "source_groups": 3,
-        "report_count": 3,
-        "span_hours": 45.4,
-        "first_report_at": "2026-12-16T08:07:12Z",
-        "last_report_at": "2026-12-18T05:30:45Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SM3Rnam9NRlAtV3h6T3Nwb05qcHlLTUNYLVJTR3dMTG5SVk9NaU91SDk2WlY2OUNYSk1TY3BrMmZoQ2lKMmlfMVptbFUtM3hZNGlER2RRTUdQNlE?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GeFdZdFZNTEg3NTBNQkxOY28tOTYtOHNaSU41aW1OaWw3eWlBV1BXRDNZNTA0OW1vb29QdG52MFR2X25sSFdpb2duRlN3bUVwZ3plTEdzLUlyYUE4YVJHbzQxdlIxTUda?oc=5",
-        "sources": [
-          {
-            "name": "머니투데이",
-            "group": "mt.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GeFdZdFZNTEg3NTBNQkxOY28tOTYtOHNaSU41aW1OaWw3eWlBV1BXRDNZNTA0OW1vb29QdG52MFR2X25sSFdpb2duRlN3bUVwZ3plTEdzLUlyYUE4YVJHbzQxdlIxTUda?oc=5",
-            "published_at": "2026-12-18T05:30:45Z",
-            "headline": "코스피 5150선 회복…이제 눈은 마이크론 실적으로"
-          },
-          {
-            "name": "Chosunbiz",
-            "group": "chosun.com",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHRfLTRpX2JBTTh2cUQwVzhkSVp5UjNwY0pKZ2NfeUYxbzRkckx3ZjhnRndaVml0SHRtU1hxYkFMa1VEZ29aZmlLS01seWZNQUx1bjBGYnFfckpGU3h5azRaY3FzMG1uS3dUVnpPdnJ3R0VKR2RIQlFja1EzYVhGRkZ4N20yQ2hp0gGcAUFVX3lxTE84dTNpQVhxUXhTamlna0RHT21pX3FRalhwWC1PVjJLakFPcjVKV2ZEYUZEQ2NodVlEeXVRRl9TN2I3eWFjN0xLRTZqX0lPVHZZNlE2QjczdHNwb3BGdFJYODRzRVd6M0NBaFBibjE3UU5kX1VFaV9leEZ3aDdxQVU3TnowOWlCbmN4X3ZjRXVjbm9SZWRIVExPVzJYbw?oc=5",
-            "published_at": "2026-12-18T04:46:00Z",
-            "headline": "코스피, 마이크론 실적 전망 부진에 혼조세...0.16% 내린 5145.57 출발"
-          },
-          {
-            "name": "뉴스1",
-            "group": "wire:뉴스1",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SM3Rnam9NRlAtV3h6T3Nwb05qcHlLTUNYLVJTR3dMTG5SVk9NaU91SDk2WlY2OUNYSk1TY3BrMmZoQ2lKMmlfMVptbFUtM3hZNGlER2RRTUdQNlE?oc=5",
-            "published_at": "2026-12-16T08:07:12Z",
-            "headline": "코스피 반등 '쌍바닥' 확인했나…마이크론 실적·美 추가 긴축 '변수'"
-          }
-        ]
-      },
-      "selection_rank": 1
-    },
-    {
       "id": "56687396e10a0cd06105",
       "category": "경제·주식",
-      "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
-      "summary": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
-      "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 2시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
+      "title": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]",
+      "summary": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]",
+      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 17시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
       "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
-      "source": "MBC 뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
-      "published_at": "2026-12-17T23:39:57Z",
+      "source": "한국경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5",
+      "published_at": "2026-12-17T21:30:16Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 3,
-        "report_count": 3,
-        "span_hours": 2.5,
+        "source_groups": 4,
+        "report_count": 4,
+        "span_hours": 17.6,
         "first_report_at": "2026-12-17T21:30:16Z",
-        "last_report_at": "2026-12-18T00:01:00Z",
+        "last_report_at": "2026-12-18T15:06:40Z",
         "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QeHMzOHUzbFhwN1c1LS1senpSOW5iemdrdmJWX1hDam5ZVXpmMHhya2dlaEdiSUxvVXhwQTlUZXZyTDdKTzZMWkRCYWZsS1dEX0JOcXpvVjhPMG5tUGc?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tejcxeFlpRXl3a1FiRjZNUl85Y3dZMGtGRVJseWJkbHV1c1g0eVpFSmhBRkRkT2RFOW9IdG13QkxlcDU4cFhPYlNNbDFhWkw4ak82SjhzeW1ZWHNGeEdBbdIBeEFVX3lxTE5IdWlIY0tXS0pJYjBRamZvcUhaM1dMMFh5ajVWTXBHQ3dIdDdONVBuWV9RVFRQSTNLRmZoUlBVcGR3akVTWmxGd2htamhnbjZYckw5ZGY3aHd6ZWpzXzNCUDQyTW5ReFRqdVR1QTdjVG1sMjkzWVhsVw?oc=5",
         "sources": [
+          {
+            "name": "뉴시스",
+            "group": "wire:뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tejcxeFlpRXl3a1FiRjZNUl85Y3dZMGtGRVJseWJkbHV1c1g0eVpFSmhBRkRkT2RFOW9IdG13QkxlcDU4cFhPYlNNbDFhWkw4ak82SjhzeW1ZWHNGeEdBbdIBeEFVX3lxTE5IdWlIY0tXS0pJYjBRamZvcUhaM1dMMFh5ajVWTXBHQ3dIdDdONVBuWV9RVFRQSTNLRmZoUlBVcGR3akVTWmxGd2htamhnbjZYckw5ZGY3aHd6ZWpzXzNCUDQyTW5ReFRqdVR1QTdjVG1sMjkzWVhsVw?oc=5",
+            "published_at": "2026-12-18T15:06:40Z",
+            "headline": "뉴욕증시, AI·반도체주 약세 속 혼조 출발…마이크론 실적 전망에 실망"
+          },
           {
             "name": "YTN",
             "group": "ytn.co.kr",
@@ -476,7 +472,92 @@
           }
         ]
       },
+      "selection_rank": 1
+    },
+    {
+      "id": "bd89d96fb46eba91246c",
+      "category": "경제·주식",
+      "title": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
+      "summary": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
+      "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
+      "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
+      "source": "MBC 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
+      "published_at": "2026-12-17T21:12:29Z",
+      "evidence": "headline",
+      "coverage": {
+        "source_groups": 2,
+        "report_count": 3,
+        "span_hours": 5.7,
+        "first_report_at": "2026-12-17T15:28:53Z",
+        "last_report_at": "2026-12-17T21:12:29Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kTnpud2FZTXhDNFF6YjdZeENqX3ZOTGdSY1VKN1VhTmNpMHV5anM3cFFTekZiaEVxNmJPUno5WnpWdG1jWjQ0T3lITFE5UXlnVlpxVWVOMkY0Zw?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
+        "sources": [
+          {
+            "name": "MBC 뉴스",
+            "group": "imbc.com",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
+            "published_at": "2026-12-17T21:12:29Z",
+            "headline": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등"
+          },
+          {
+            "name": "한국경제",
+            "group": "hankyung.com",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zb2V1Ny11c3NWT0EydjI3eVpyTlFiSHk1MVNvYVJ4VEVwcGxZbm1qTm40YjVPekdDMUpLVmRoWG1rdkE1aVJQY0U2eURadDdHYjNHc1E5NEVoQQ?oc=5",
+            "published_at": "2026-12-17T20:15:23Z",
+            "headline": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]"
+          }
+        ]
+      },
       "selection_rank": 2
+    },
+    {
+      "id": "58085b9199275d8a4bfe",
+      "category": "세계뉴스",
+      "title": "EU, '폭발 참사' 세르비아 피해 복구에 883억원 지원",
+      "summary": "EU, '폭발 참사' 세르비아 피해 복구에 883억원 지원",
+      "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 55시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘EU, '폭발 참사' 세르비아 피해 복구에 883억원 지원’라는 소식을 봤어요. 최근 글로벌 소식 중 관심이 갔던 변화가 있어요?",
+      "context": "국가·사람 전체를 단정하지 말고 사실과 해석을 구분해 이야기해 보세요.",
+      "source": "뉴시스",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRTXEzVjVaeG5YbmdBZWItMzJYM0lZeWhlcEl4U0pWQ0JIc3E0Z3dKUUpBQzk4OUVQUnZDQlczdDRnR1lISTVSb0h0d3QyeXJCbUhya1VGWHJJTjNJckItM9IBeEFVX3lxTFBZdkx1a3FZNF91ZmdoX3BER3R0Yl9sVXlYRkp4bC1oTUpVbzAtbUZhVldPMndad2pWc2t1V2hHSGtlUUp1UFNNRVJKYnJxbHRIUFRzZk9KbkxnRFB4LVJxc2pFQ29NR1dGY2NraTNPcC1PaVU1bzZjeA?oc=5",
+      "published_at": "2026-12-18T14:56:48Z",
+      "evidence": "headline",
+      "coverage": {
+        "source_groups": 3,
+        "report_count": 5,
+        "span_hours": 55.4,
+        "first_report_at": "2026-12-16T07:33:18Z",
+        "last_report_at": "2026-12-18T14:56:48Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NQ2ZBaHBlS040MVpnVE5yenc4Yjhfc1daLVpvMUMtMzE3V3c2SHYwTFpJVTFVNHVaaFFodjVXbEFpUnA4UEJkaGJZeUV0dUdOcU5yT2RFZmtWZw?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRTXEzVjVaeG5YbmdBZWItMzJYM0lZeWhlcEl4U0pWQ0JIc3E0Z3dKUUpBQzk4OUVQUnZDQlczdDRnR1lISTVSb0h0d3QyeXJCbUhya1VGWHJJTjNJckItM9IBeEFVX3lxTFBZdkx1a3FZNF91ZmdoX3BER3R0Yl9sVXlYRkp4bC1oTUpVbzAtbUZhVldPMndad2pWc2t1V2hHSGtlUUp1UFNNRVJKYnJxbHRIUFRzZk9KbkxnRFB4LVJxc2pFQ29NR1dGY2NraTNPcC1PaVU1bzZjeA?oc=5",
+        "sources": [
+          {
+            "name": "뉴시스",
+            "group": "kbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRTXEzVjVaeG5YbmdBZWItMzJYM0lZeWhlcEl4U0pWQ0JIc3E0Z3dKUUpBQzk4OUVQUnZDQlczdDRnR1lISTVSb0h0d3QyeXJCbUhya1VGWHJJTjNJckItM9IBeEFVX3lxTFBZdkx1a3FZNF91ZmdoX3BER3R0Yl9sVXlYRkp4bC1oTUpVbzAtbUZhVldPMndad2pWc2t1V2hHSGtlUUp1UFNNRVJKYnJxbHRIUFRzZk9KbkxnRFB4LVJxc2pFQ29NR1dGY2NraTNPcC1PaVU1bzZjeA?oc=5",
+            "published_at": "2026-12-18T14:56:48Z",
+            "headline": "EU, '폭발 참사' 세르비아 피해 복구에 883억원 지원"
+          },
+          {
+            "name": "YTN",
+            "group": "ytn.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByU29YQXBIRWpycmNpUG5ITzloMVpxbDhLaFNHVFJtVjRUUmJrU2wtdFZwYi1BVGZWZE1MX1hHdEotWnJqMVA0REg3ZlZKbGN1djdRR1JJdFVCUWVVU1E?oc=5",
+            "published_at": "2026-12-18T11:07:00Z",
+            "headline": "EU, '폭발 참사' 세르비아에 870억 원 지원...EU 가입 논의"
+          },
+          {
+            "name": "파이낸셜뉴스",
+            "group": "fnnews.com",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NQ2ZBaHBlS040MVpnVE5yenc4Yjhfc1daLVpvMUMtMzE3V3c2SHYwTFpJVTFVNHVaaFFodjVXbEFpUnA4UEJkaGJZeUV0dUdOcU5yT2RFZmtWZw?oc=5",
+            "published_at": "2026-12-16T07:33:18Z",
+            "headline": "EU 수장 17일 '폭발 참사' 세르비아 방문…\"연대 표명\""
+          }
+        ]
+      },
+      "selection_rank": 1
     },
     {
       "id": "b241f456e2fe54529176",
@@ -512,46 +593,6 @@
             "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvUHhfVnVsY3hfVmphRUwtaGdDSDlyR29PVTlvSTV6ZklUZXcxejIxSkc0QkNON0JET3BGc3hhVjJTMi1kdTUwMFRYWVZXbjUxRFNGYkNxdE1wM0ZZbkE?oc=5",
             "published_at": "2026-12-16T22:33:00Z",
             "headline": "이스라엘군 UN 시설 '오폭'에 4명 사망·12명 부상...아이젠코트 내각 첫 시험대"
-          }
-        ]
-      },
-      "selection_rank": 1,
-      "last_collected_at": "2026-12-17T12:57:31.400193Z"
-    },
-    {
-      "id": "fa8b069cf405397ceff5",
-      "category": "세계뉴스",
-      "title": "미, G20 ‘도럴 선언’ 공개···사상 처음 사라진 기후변화, 브라질은 서명 거부",
-      "summary": "미, G20 ‘도럴 선언’ 공개···사상 처음 사라진 기후변화, 브라질은 서명 거부",
-      "why_now": "이전 수집(12.17 21:57 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
-      "opener": "‘미, G20 ‘도럴 선언’ 공개···사상 처음 사라진 기후변화, 브라질은 서명 거부’라는 소식을 봤어요. 최근 글로벌 소식 중 관심이 갔던 변화가 있어요?",
-      "context": "국가·사람 전체를 단정하지 말고 사실과 해석을 구분해 이야기해 보세요.",
-      "source": "경향신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Y1VYVEJUNUwwbkZreUlrMDhQYmwxdzBRaEtTQzFlSVFRVmttVkw5c2tlcEo4T3h6MlVBX2NSS0RoQWxDemZJMjRFMTlwWkVza0FpRWd2WXowZ9IBX0FVX3lxTFBIU2dxTHdzdzJOMDNtOE5Cd1B1Yk53dGxNT1h0X213aDhneWJmNmdHQ2pmTnFjc3BXdmtBdlhoU1dTTG96VW5XdXNrN1JwTVBVZUpTbFVTWXBfVUxURkxJ?oc=5",
-      "published_at": "2026-12-15T21:21:00Z",
-      "evidence": "headline",
-      "coverage": {
-        "source_groups": 2,
-        "report_count": 2,
-        "span_hours": 3.4,
-        "first_report_at": "2026-12-15T17:54:33Z",
-        "last_report_at": "2026-12-15T21:21:00Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSjhRMWd4NFhERjd5VWFCS0o3d040RGkxT2dWWnUtck1INUwzMFlPaS1EajhYZHFXSW91Y05xcTd2Ynp0a0JLR1lvUko0VURERWlVS1kycExhM3fSAWBBVV95cUxORVFIM1VIS2ZVclRwdkhPMGk3UmFtN0lqR3EybDdCT2pkQUZMSWpBUXM1ZFB3LWV0UDFOMDN4Y1BsSUp6Qm41SFpvQ2dyZUstalNtSndYSkR1Z3dQLU5FRmU?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Y1VYVEJUNUwwbkZreUlrMDhQYmwxdzBRaEtTQzFlSVFRVmttVkw5c2tlcEo4T3h6MlVBX2NSS0RoQWxDemZJMjRFMTlwWkVza0FpRWd2WXowZ9IBX0FVX3lxTFBIU2dxTHdzdzJOMDNtOE5Cd1B1Yk53dGxNT1h0X213aDhneWJmNmdHQ2pmTnFjc3BXdmtBdlhoU1dTTG96VW5XdXNrN1JwTVBVZUpTbFVTWXBfVUxURkxJ?oc=5",
-        "sources": [
-          {
-            "name": "경향신문",
-            "group": "khan.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Y1VYVEJUNUwwbkZreUlrMDhQYmwxdzBRaEtTQzFlSVFRVmttVkw5c2tlcEo4T3h6MlVBX2NSS0RoQWxDemZJMjRFMTlwWkVza0FpRWd2WXowZ9IBX0FVX3lxTFBIU2dxTHdzdzJOMDNtOE5Cd1B1Yk53dGxNT1h0X213aDhneWJmNmdHQ2pmTnFjc3BXdmtBdlhoU1dTTG96VW5XdXNrN1JwTVBVZUpTbFVTWXBfVUxURkxJ?oc=5",
-            "published_at": "2026-12-15T21:21:00Z",
-            "headline": "미, G20 ‘도럴 선언’ 공개···사상 처음 사라진 기후변화, 브라질은 서명 거부"
-          },
-          {
-            "name": "연합뉴스",
-            "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSjhRMWd4NFhERjd5VWFCS0o3d040RGkxT2dWWnUtck1INUwzMFlPaS1EajhYZHFXSW91Y05xcTd2Ynp0a0JLR1lvUko0VURERWlVS1kycExhM3fSAWBBVV95cUxORVFIM1VIS2ZVclRwdkhPMGk3UmFtN0lqR3EybDdCT2pkQUZMSWpBUXM1ZFB3LWV0UDFOMDN4Y1BsSUp6Qm41SFpvQ2dyZUstalNtSndYSkR1Z3dQLU5FRmU?oc=5",
-            "published_at": "2026-12-15T17:54:33Z",
-            "headline": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범"
           }
         ]
       },
