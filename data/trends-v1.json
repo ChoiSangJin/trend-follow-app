@@ -1,103 +1,10 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-19T11:58:44.977362Z",
+  "updated_at": "2026-12-19T16:59:28.449593Z",
   "tracking_started_at": "2026-12-16T17:10:19.259329Z",
-  "snapshot_count": 10,
+  "snapshot_count": 11,
   "cards": [
-    {
-      "topic": {
-        "id": "feb3ae81af0c0d48ed59",
-        "category": "스포츠",
-        "title": "이강인, 시즌 첫 멀티 도움…국왕컵 16강행 이끌었다",
-        "summary": "이강인, 시즌 첫 멀티 도움…국왕컵 16강행 이끌었다",
-        "why_now": "수집 범위에서 관련 보도 16개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 59시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘이강인, 시즌 첫 멀티 도움…국왕컵 16강행 이끌었다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "서울신문",
-        "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWZCem9LYTFGaXNWMGxuT0NpYVUzYWtFRFdhT2VPWTZTanFaUkt1NE42U1JwU2ctZHpXYzBMbWk2dngzcThoTVF2cXBVMHhpcFRnaTdoMm9WZTF6ZEFzWUFxQzJ1V0hQNjFZTkVTd3ZyeHBFTVRHRTU3Y3ItTFRfSXRBU0hlUVYt?oc=5",
-        "published_at": "2026-12-17T00:09:51Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 8,
-          "report_count": 16,
-          "span_hours": 59.8,
-          "first_report_at": "2026-12-16T22:25:41Z",
-          "last_report_at": "2026-12-19T10:14:49Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9teTZiX3hHQzNkbWdnSnhoWHFwdWNFRkQ3N0lGWXU1N2o3cXdVT1NBMF9xOHhlSGJTWkVzZTQyaTZHTmViVjhSTWEtcHhndkYwaV9BWlVhVC1ib29peEc3M3RoYmxOSERXZWxLalYtTlVWV2k3WWU0R9IBeEFVX3lxTE9teTZiX3hHQzNkbWdnSnhoWHFwdWNFRkQ3N0lGWXU1N2o3cXdVT1NBMF9xOHhlSGJTWkVzZTQyaTZHTmViVjhSTWEtcHhndkYwaV9BWlVhVC1ib29peEc3M3RoYmxOSERXZWxLalYtTlVWV2k3WWU0Rw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMlFGMk03c0puclBUR0xpdG1vTGxFQ1ZmZjlVLWtEakMxajBhdW55a0hlOHVpMWFFMHNhWTJJWmpYU2NhdXRkaDFwWGF5Y1lPTzFDMg?oc=5",
-          "sources": [
-            {
-              "name": "www.xportsnews.com",
-              "group": "xportsnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMlFGMk03c0puclBUR0xpdG1vTGxFQ1ZmZjlVLWtEakMxajBhdW55a0hlOHVpMWFFMHNhWTJJWmpYU2NhdXRkaDFwWGF5Y1lPTzFDMg?oc=5",
-              "published_at": "2026-12-19T10:14:49Z",
-              "headline": "[오피셜] 행운의 공식발표! '이강인 3골' 몰아치기 찬스 잡았다…아틀레티코, 국왕컵 16강서 3부리그 팀과 격돌"
-            },
-            {
-              "name": "KBS 뉴스",
-              "group": "kbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxZ3ZlRWpWM2F6OGhVLWVYaVVJN2RXRHJkbzF5TWpFaXFCYVRibVJudlhvSXh5TWhHbjVjZWt0Z3NqQ0xoNVBZbjFJdWpRb3hyMXJLcE5pNU9jMzN4ZGZaT1BfR0RtUQ?oc=5",
-              "published_at": "2026-12-17T12:51:00Z",
-              "headline": "이강인, 이적 후 첫 멀티 도움, 그리고 홈런볼(?)"
-            },
-            {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zM1ROb3paRHlwR1lHMG8wS0pReWlXNmhFM1c1THgxeFlXRTBlbThTaDRsZWpYSjlUZWtTc3RCMi03RUY0TV9VeUNKXzJPR1VUZnlBSFRNTnlnX2xuT1ZOazJZZ3F6ZERlM0lwZEo0VU9MTFp5VzJxdWNn0gF6QVVfeXFMTUtqSjZONi03MzZ5amp5TlBNRTVINzJvclg4OWVpVWZ0YjdUeWcwNjc0S2x1M09vbjFZWGxfSF9KanhNaDZiZjZpNlhQRzN1MUliNng5djV5MWduVlJ4N1RrMFJZZWY2WWFBaU56a3lwMW1ncDB6Y3pUcWc?oc=5",
-              "published_at": "2026-12-17T11:53:25Z",
-              "headline": "국왕컵 16강 진출 이강인‥'이적 후 첫 멀티 도움'"
-            },
-            {
-              "name": "스포츠동아",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pam5iUlU1MThBcjNxRlU0eEFfSUExLXBpYUhxX1gwUVFVeXAycmNJSnZyQ3loVWdhLVZsSmJ3TzFPWmtseFFjZTFMQi1nYTA3YW4waWxDdTJzM1FWV1FZZWE3RXVsWFM1TG9Gb0g3WFpvUQ?oc=5",
-              "published_at": "2026-12-17T03:45:19Z",
-              "headline": "‘클래스 다른’ 이강인, 환상적인 킬패스에 코너킥까지…시즌 첫 ‘멀티 도움’으로 AT 마드리드 국왕컵 16강 견인"
-            },
-            {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtTlBFNUI4NFpOWnZGamoyRTFhdVVjU0hWUVRYeWZncENlcnVQaFcxSjUzS2VUbWNuNUNFci1TeVEyZkR3SlBsMFB5ZkphcGcxalRBYzZqdEc4WlFtWV8tOU9xLVNubjRHbzFmQjR1OVo0S0NfeGtkWk5yTU5TUQ?oc=5",
-              "published_at": "2026-12-17T02:03:29Z",
-              "headline": "[오피셜]'이강인 이적' 충격 후회막심! 친정팀 PSG 또또또또또 우승 '5관왕 대업'…우승 어려운 AT마드리드 왜 왔나"
-            },
-            {
-              "name": "한겨레",
-              "group": "hani.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80SzNiaGw4SEJzRFVYRkJlYlFSSERnY0Y1b2Z5QjlYVUZPaUpWSTFWMF9iaHlfQ0xDMnJRdE5CZldiYUlHNjlUYWpkczlfekd3V0liZmdYb0plMzZEWHBWMWVmYms?oc=5",
-              "published_at": "2026-12-17T00:16:00Z",
-              "headline": "아틀레티코, 이강인 2개 도움으로 국왕컵 16강행"
-            },
-            {
-              "name": "서울신문",
-              "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWZCem9LYTFGaXNWMGxuT0NpYVUzYWtFRFdhT2VPWTZTanFaUkt1NE42U1JwU2ctZHpXYzBMbWk2dngzcThoTVF2cXBVMHhpcFRnaTdoMm9WZTF6ZEFzWUFxQzJ1V0hQNjFZTkVTd3ZyeHBFTVRHRTU3Y3ItTFRfSXRBU0hlUVYt?oc=5",
-              "published_at": "2026-12-17T00:09:51Z",
-              "headline": "이강인, 시즌 첫 멀티 도움…국왕컵 16강행 이끌었다"
-            },
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nLTVxbUpTSEREckE5R3NhR180RzctUllJaU5KSEN2dnFnU3dRWTBpNndIMUhOaEpvZjhLeUtGajBDVEpzZkRkbHNtZExMSkVkRTlaNzhGRVhYWlR5cFJ1cHdpVWJjSW93U2dud3p30gFzQVVfeXFMT3JsUjNMM2NHYUdKMUJYaHV1UGhaTlFuTXNBLU9xUFlTSVNlZE9fRng2bnJnYzdBTmpsSXppU3hfWWZCcXJBRzRXMXVMWHhvdC1VN002aHNVMTRKSDljOU1lenlMRGhoTm9od3ZHVzBUUTVnOA?oc=5",
-              "published_at": "2026-12-17T00:00:00Z",
-              "headline": "이강인, AT마드리드 이적 후 첫 '멀티 도움'... 스페인 국왕컵 16강 견인"
-            }
-          ]
-        }
-      },
-      "source_groups": 10,
-      "daily_sources": [
-        9,
-        1,
-        1
-      ],
-      "tracking_hours": 14.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 1
-    },
     {
       "topic": {
         "id": "1bcfd2a662b8da4f2506",
@@ -181,11 +88,104 @@
       },
       "source_groups": 10,
       "daily_sources": [
-        9,
-        1,
+        10,
+        0,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 1
+    },
+    {
+      "topic": {
+        "id": "feb3ae81af0c0d48ed59",
+        "category": "스포츠",
+        "title": "이강인, 이적 후 첫 멀티 도움…아틀레티코 마드리드 국왕컵 16강행",
+        "summary": "이강인, 이적 후 첫 멀티 도움…아틀레티코 마드리드 국왕컵 16강행",
+        "why_now": "수집 범위에서 관련 보도 15개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 59시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘이강인, 이적 후 첫 멀티 도움…아틀레티코 마드리드 국왕컵 16강행’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "SBS 뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMEtMVlMxTWZoM2RkemF1cHdSQ3FxSnpCTnNOUWVCTVdSQnFMcDhubGlGMW1rbjhvUy0wcjNRNnlpTmhwQ3M4cXdtTUVzZF9QZEd2UktQZzdsX1hJb09uVnJzR1NLZThleHc?oc=5",
+        "published_at": "2026-12-16T22:47:54Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 8,
+          "report_count": 15,
+          "span_hours": 59.8,
+          "first_report_at": "2026-12-16T22:25:41Z",
+          "last_report_at": "2026-12-19T10:14:49Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9teTZiX3hHQzNkbWdnSnhoWHFwdWNFRkQ3N0lGWXU1N2o3cXdVT1NBMF9xOHhlSGJTWkVzZTQyaTZHTmViVjhSTWEtcHhndkYwaV9BWlVhVC1ib29peEc3M3RoYmxOSERXZWxLalYtTlVWV2k3WWU0R9IBeEFVX3lxTE9teTZiX3hHQzNkbWdnSnhoWHFwdWNFRkQ3N0lGWXU1N2o3cXdVT1NBMF9xOHhlSGJTWkVzZTQyaTZHTmViVjhSTWEtcHhndkYwaV9BWlVhVC1ib29peEc3M3RoYmxOSERXZWxLalYtTlVWV2k3WWU0Rw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMlFGMk03c0puclBUR0xpdG1vTGxFQ1ZmZjlVLWtEakMxajBhdW55a0hlOHVpMWFFMHNhWTJJWmpYU2NhdXRkaDFwWGF5Y1lPTzFDMg?oc=5",
+          "sources": [
+            {
+              "name": "www.xportsnews.com",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMlFGMk03c0puclBUR0xpdG1vTGxFQ1ZmZjlVLWtEakMxajBhdW55a0hlOHVpMWFFMHNhWTJJWmpYU2NhdXRkaDFwWGF5Y1lPTzFDMg?oc=5",
+              "published_at": "2026-12-19T10:14:49Z",
+              "headline": "[오피셜] 행운의 공식발표! '이강인 3골' 몰아치기 찬스 잡았다…아틀레티코, 국왕컵 16강서 3부리그 팀과 격돌"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxZ3ZlRWpWM2F6OGhVLWVYaVVJN2RXRHJkbzF5TWpFaXFCYVRibVJudlhvSXh5TWhHbjVjZWt0Z3NqQ0xoNVBZbjFJdWpRb3hyMXJLcE5pNU9jMzN4ZGZaT1BfR0RtUQ?oc=5",
+              "published_at": "2026-12-17T12:51:00Z",
+              "headline": "이강인, 이적 후 첫 멀티 도움, 그리고 홈런볼(?)"
+            },
+            {
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zM1ROb3paRHlwR1lHMG8wS0pReWlXNmhFM1c1THgxeFlXRTBlbThTaDRsZWpYSjlUZWtTc3RCMi03RUY0TV9VeUNKXzJPR1VUZnlBSFRNTnlnX2xuT1ZOazJZZ3F6ZERlM0lwZEo0VU9MTFp5VzJxdWNn0gF6QVVfeXFMTUtqSjZONi03MzZ5amp5TlBNRTVINzJvclg4OWVpVWZ0YjdUeWcwNjc0S2x1M09vbjFZWGxfSF9KanhNaDZiZjZpNlhQRzN1MUliNng5djV5MWduVlJ4N1RrMFJZZWY2WWFBaU56a3lwMW1ncDB6Y3pUcWc?oc=5",
+              "published_at": "2026-12-17T11:53:25Z",
+              "headline": "국왕컵 16강 진출 이강인‥'이적 후 첫 멀티 도움'"
+            },
+            {
+              "name": "스포츠동아",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pam5iUlU1MThBcjNxRlU0eEFfSUExLXBpYUhxX1gwUVFVeXAycmNJSnZyQ3loVWdhLVZsSmJ3TzFPWmtseFFjZTFMQi1nYTA3YW4waWxDdTJzM1FWV1FZZWE3RXVsWFM1TG9Gb0g3WFpvUQ?oc=5",
+              "published_at": "2026-12-17T03:45:19Z",
+              "headline": "‘클래스 다른’ 이강인, 환상적인 킬패스에 코너킥까지…시즌 첫 ‘멀티 도움’으로 AT 마드리드 국왕컵 16강 견인"
+            },
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtTlBFNUI4NFpOWnZGamoyRTFhdVVjU0hWUVRYeWZncENlcnVQaFcxSjUzS2VUbWNuNUNFci1TeVEyZkR3SlBsMFB5ZkphcGcxalRBYzZqdEc4WlFtWV8tOU9xLVNubjRHbzFmQjR1OVo0S0NfeGtkWk5yTU5TUQ?oc=5",
+              "published_at": "2026-12-17T02:03:29Z",
+              "headline": "[오피셜]'이강인 이적' 충격 후회막심! 친정팀 PSG 또또또또또 우승 '5관왕 대업'…우승 어려운 AT마드리드 왜 왔나"
+            },
+            {
+              "name": "서울신문",
+              "group": "seoul.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWZCem9LYTFGaXNWMGxuT0NpYVUzYWtFRFdhT2VPWTZTanFaUkt1NE42U1JwU2ctZHpXYzBMbWk2dngzcThoTVF2cXBVMHhpcFRnaTdoMm9WZTF6ZEFzWUFxQzJ1V0hQNjFZTkVTd3ZyeHBFTVRHRTU3Y3ItTFRfSXRBU0hlUVYt?oc=5",
+              "published_at": "2026-12-17T00:09:51Z",
+              "headline": "이강인, 시즌 첫 멀티 도움…국왕컵 16강행 이끌었다"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nLTVxbUpTSEREckE5R3NhR180RzctUllJaU5KSEN2dnFnU3dRWTBpNndIMUhOaEpvZjhLeUtGajBDVEpzZkRkbHNtZExMSkVkRTlaNzhGRVhYWlR5cFJ1cHdpVWJjSW93U2dud3p30gFzQVVfeXFMT3JsUjNMM2NHYUdKMUJYaHV1UGhaTlFuTXNBLU9xUFlTSVNlZE9fRng2bnJnYzdBTmpsSXppU3hfWWZCcXJBRzRXMXVMWHhvdC1VN002aHNVMTRKSDljOU1lenlMRGhoTm9od3ZHVzBUUTVnOA?oc=5",
+              "published_at": "2026-12-17T00:00:00Z",
+              "headline": "이강인, AT마드리드 이적 후 첫 '멀티 도움'... 스페인 국왕컵 16강 견인"
+            },
+            {
+              "name": "SBS 뉴스",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMEtMVlMxTWZoM2RkemF1cHdSQ3FxSnpCTnNOUWVCTVdSQnFMcDhubGlGMW1rbjhvUy0wcjNRNnlpTmhwQ3M4cXdtTUVzZF9QZEd2UktQZzdsX1hJb09uVnJzR1NLZThleHc?oc=5",
+              "published_at": "2026-12-16T22:47:54Z",
+              "headline": "이강인, 이적 후 첫 멀티 도움…아틀레티코 마드리드 국왕컵 16강행"
+            }
+          ]
+        }
+      },
+      "source_groups": 9,
+      "daily_sources": [
+        8,
+        0,
+        1
+      ],
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -195,44 +195,37 @@
       "topic": {
         "id": "2cea283afd3dc0574913",
         "category": "스포츠",
-        "title": "한·미정상회담 시작…트럼프 “골프보다 비즈니스 얘기할 것”",
-        "summary": "한·미정상회담 시작…트럼프 “골프보다 비즈니스 얘기할 것”",
-        "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 9시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘한·미정상회담 시작…트럼프 “골프보다 비즈니스 얘기할 것”’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "트럼프 \"이재명과 골프보다 비즈니스 이야기 할 것\"",
+        "summary": "트럼프 \"이재명과 골프보다 비즈니스 이야기 할 것\"",
+        "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 18시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘트럼프 \"이재명과 골프보다 비즈니스 이야기 할 것\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "중앙일보",
-        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HS0NxVUVtYWFGVFRCMWdKd2RBZjhjQl82WEd0VGdGb2tDcmx6Uklkd09vSDdSSXI2MTlyOVZDUFpiU0N1RTRyTGJvNGtTaXRDdHc3VVFR?oc=5",
-        "published_at": "2026-12-18T21:34:09Z",
+        "source": "한국일보",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WVUtPY2kwc0dTM05jTDFqNHZzWmVFWnl3eGxlb1pTRWdmN0dkeEdSbmFURDM5dk5YbzZ2NGJiMS1NZGdPSVJlTW1xR1VhNGpaVlRVcW9qYXo2N2plbDhiZEJlRmc5LWRnTXJXOGtB0gFzQVVfeXFMTVNlcUoxZEFFYUJLQndRa1RuVFBoQ3ZUYkkxRVktZmZLeUFHM0doMkQ4Z05tYkQ5UXZjRTNzR3pvTVVSc0FEWnlTdHZUUmdDLVQtbU1oekxTUkV1SzFXaEZER2ZfZFFBTkRkU3VrRVczLWtINA?oc=5",
+        "published_at": "2026-12-18T21:27:00Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 8,
           "report_count": 11,
-          "span_hours": 9.8,
+          "span_hours": 18.0,
           "first_report_at": "2026-12-18T21:17:45Z",
-          "last_report_at": "2026-12-19T07:02:54Z",
+          "last_report_at": "2026-12-19T15:19:00Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2lldXU0NEZrNmJDZ0FjZ1VkdzZTdEZFY2o1VS1qSlJKSEdKbzBGbkdDaEZSQlNxQndJOGY0cWl5RDByTTVSY0huQWZHcURoczZUYWJoT05lYThBdzl1bGtyeU1OaDFFUFVvTzN0bU5NS0dxTldaUUp5Tmx1OERlMg?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNHA0UFRzTkJ0UWd2RVQ4VHRtS0lhdFVrZW1KTV9pS0d3V2daa3dFTG10TElPU05QSWhhYmxlMXN5QWpoN3NCX2F2MUl5cFZhRzFzMWZzMkplUFd2UGRnQdIBeEFVX3lxTFB2UnZWaEtjVnhxaVlWbG12YW5YWk9WcTJkd1EtQzNCNk1jc3Q1WkNyaTFEQS10MjNLcDY1U19aWmt2X3hEQkd2Q1N3U2pxYWhDZ1BsWC1JNHQzdGRld1E3RmtFTnJjR21XU3Jnb3B1X0VLdVJ4RGJDNA?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2NpOVRBTkoxOFdOVk0wLUlZTk93enB3dlE0VHBnN2tjMk9Sa2NmVWQyc0lGYzJtc3JpRDJTUEVVekJjM2NoRGJLcEVLZkVuY1ZadzBfSmpiczFFMnBzMVlsLW1za283RFdQMTJWVkpZTmpqMUk2NTRESWdicElxUHFSMGs?oc=5",
           "sources": [
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2NpOVRBTkoxOFdOVk0wLUlZTk93enB3dlE0VHBnN2tjMk9Sa2NmVWQyc0lGYzJtc3JpRDJTUEVVekJjM2NoRGJLcEVLZkVuY1ZadzBfSmpiczFFMnBzMVlsLW1za283RFdQMTJWVkpZTmpqMUk2NTRESWdicElxUHFSMGs?oc=5",
+              "published_at": "2026-12-19T15:19:00Z",
+              "headline": "\"골프보다 비즈니스\"라던 트럼프… 李와 회담 다음날 골프장 찾았다"
+            },
             {
               "name": "뉴시스",
               "group": "wire:뉴시스",
               "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNHA0UFRzTkJ0UWd2RVQ4VHRtS0lhdFVrZW1KTV9pS0d3V2daa3dFTG10TElPU05QSWhhYmxlMXN5QWpoN3NCX2F2MUl5cFZhRzFzMWZzMkplUFd2UGRnQdIBeEFVX3lxTFB2UnZWaEtjVnhxaVlWbG12YW5YWk9WcTJkd1EtQzNCNk1jc3Q1WkNyaTFEQS10MjNLcDY1U19aWmt2X3hEQkd2Q1N3U2pxYWhDZ1BsWC1JNHQzdGRld1E3RmtFTnJjR21XU3Jnb3B1X0VLdVJ4RGJDNA?oc=5",
               "published_at": "2026-12-19T07:02:54Z",
               "headline": "李·트럼프, '라이브러리 바'에서 소통…트럼프, 골프 스윙 모션 뒤 \"비즈니스 얘기\"[한미 정상회담]"
-            },
-            {
-              "name": "경향신문",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvVFhuNTBpV04wSzJLeDFwWXp6c01IcTNnQllVZko5ZzNXdXhnUWo1UktWOEduRmxTclY1d1pWOGludkdMMU8xQmhiRGJNVDh0NXN6OW9NLWNOd9IBX0FVX3lxTE1sOTRncHlleWU0aWRpMlNtM0tLa0xxT2VVM3djY2cxMTRIcjdFYldpSXc5TVowQ0ljcFdFOHNNQ0FRSE1QV0NDMnJKeUFsQ0pkQ2Njc1RaRG9CRS1LNFFN?oc=5",
-              "published_at": "2026-12-19T04:43:00Z",
-              "headline": "‘마러라고 골프 외교’는 없었다···트럼프 “골프보다 비즈니스”"
-            },
-            {
-              "name": "Chosunbiz",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRGNaYlVPTDFONF9iWXdJd3IySjNRSVBsZEZpdVJtMFhWblZTWExFU3lWcDBxXzZmNjV3ZTIyTmxuNHhxaGtBc0JFSWNjSElxeDNBSWEyWUhxVkNnTkJ1cVNsNHNZZHYxOTIwUS11U1pWZnhQZnVIV0NKN1NUVS1waDFGcTdMQlotUHNGclNjUEs1Ymg1NUZ6U01jN2lKd9IBsgFBVV95cUxQSXRMMUNTWW8wSXdnS0NIWHhISjk2eWhXVEV2Ql9GNE45ekZYVlplM0VybTI4RmRqWXNRY1pmcW1URFdKbUV0UzlCTHF0RmVVSl80ZWltUnpjV3R3R29aRGE4dmFJNXd2NEF5R09iUkNGclZmRkJocjhhVTdJaXJsYjlxdmZyRWhKc0RsN3ByQW02Ykl1amhwbE90eDhFTTBpTUVGcHM1N0g3bFRsdkNoaEJn?oc=5",
-              "published_at": "2026-12-19T03:50:00Z",
-              "headline": "트럼프, 李 앞에서 골프 스윙했지만…“비즈니스 할 게 많아”"
             },
             {
               "name": "매일경제",
@@ -268,17 +261,24 @@
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IQ0FnTXRia2tHa3Q4TkJzNGlPWjNJci1sVkNfY0dyb1Q3dzhJaWpWdUVHQ1VGU1RNazE0RWtpX0VlTnp3aDNrX0pUN2pUVDB6VXN4UTRMUkc?oc=5",
               "published_at": "2026-12-18T21:26:03Z",
               "headline": "[속보] 트럼프 “골프보다 비지니스 얘기할게 많다…영부인 골프 잘 치는 걸로 알아”"
+            },
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzSE0yWDJnUGVpR2JOcDBqU3YxRjMyWFJVVFNSQzlZeGVHb0JUY3VXSHhvMlVQVGJzdWdzUElvN0g5UTZxYW5jdktreVhvdjUwaE0yNVJFLUhMSGhkYzZlYXBZcHJLQdIBZkFVX3lxTFBzSE0yWDJnUGVpR2JOcDBqU3YxRjMyWFJVVFNSQzlZeGVHb0JUY3VXSHhvMlVQVGJzdWdzUElvN0g5UTZxYW5jdktreVhvdjUwaE0yNVJFLUhMSGhkYzZlYXBZcHJLQQ?oc=5",
+              "published_at": "2026-12-18T21:23:00Z",
+              "headline": "[속보]트럼프 “李-영부인, 골프 잘 친다고 알아…오늘은 비즈니스 이야기”"
             }
           ]
         }
       },
-      "source_groups": 9,
+      "source_groups": 8,
       "daily_sources": [
         0,
         0,
-        9
+        8
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -368,10 +368,10 @@
       "source_groups": 8,
       "daily_sources": [
         0,
-        7,
-        4
+        8,
+        0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -383,7 +383,7 @@
         "category": "스포츠",
         "title": "프로야구, 내년 3월 20일 개막…'구자욱 영입' SSG, 롯데와 대결",
         "summary": "프로야구, 내년 3월 20일 개막…'구자욱 영입' SSG, 롯데와 대결",
-        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 8시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 8시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘프로야구, 내년 3월 20일 개막…'구자욱 영입' SSG, 롯데와 대결’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "뉴스1",
@@ -392,12 +392,12 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 7,
-          "report_count": 8,
+          "report_count": 9,
           "span_hours": 8.8,
           "first_report_at": "2026-12-18T04:05:00Z",
           "last_report_at": "2026-12-18T12:54:00Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qUWJKWmU3WnMwb2V6R3BLdXEtNm56REtJdlJ6eHhTY2VSWUtHRVpIUWkxVTI2TUhudmZQUEJfdG5nZmtvamY3RVE1eHF5dkxfUTlRUUo4QnNSTTQ2OWVnTF9CYjQ5Zjc4M1HSAW9BVV95cUxOUEhvaVZ2eUM3bHIzWktSV25NeXBWM0NuRVVsWkNGUUQ4LUhRZ3JkTzdERW5palBCWVFqR1NUY3pBcXc1ZXpadVozVXNwaU9FZk5Ibm5Zc3ktV1JiTXYtRWg0LUZvWWJ3MWxsM25GNDg?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NdVVFM3Q1UTlaSnQ0TmluRWxIRHJodjBfMzkxU2pRalVrclZVT2twQUFGdGU2X0R3UWRjYXBjUGk3YmQzSmRzbE9aX29EMU8wa1l6Q1RPV0FYNjAyZTJUczZjeEVhdw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRC1IRXNjWGkycE1TemtleWNtbHFkSXAyV3VNUzF1Mm5LR0lPbWJPYlpPRFhDZTg5SmZXS2ExWWxBaGJNcG9pUGMxOWtNNVZpanNmS19QY1NydDA?oc=5",
           "sources": [
             {
               "name": "KBS 뉴스",
@@ -454,14 +454,93 @@
       "source_groups": 7,
       "daily_sources": [
         0,
-        6,
-        1
+        7,
+        0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 5
+    },
+    {
+      "topic": {
+        "id": "e82348546743631c1594",
+        "category": "스포츠",
+        "title": "스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\"",
+        "summary": "스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\"",
+        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 35시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "스타뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tNnZXd2dwY2swWnhPSDFhZE03SU5yMGk3aU01aERGalc4U01ESUVTbkt5dXlWOC12QTlYUzJJd2IxcU5CU3dHdGY0ZkdwUS1YMnlVN0d0Uk9sUXFmY28yVXk5MUFmMno1dm9rZHR2N0dEZFB0MFE?oc=5",
+        "published_at": "2026-12-18T15:22:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 6,
+          "report_count": 8,
+          "span_hours": 35.2,
+          "first_report_at": "2026-12-18T05:05:00Z",
+          "last_report_at": "2026-12-19T16:15:32Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jdmhwdkRoUjhlcHVLVU5RQjJmWWNpWVlXNzRLUEpUajlPRVVpVHJ4aUsyenFiX2o1VENrODNHNkptdXhNSGdST1gxVDZLM1ZLeVU0Rg?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JekZsYThlR3JnWHhTdHVMSWRmYkdfQUZLc2EzRmJsT1lwVnBpMFdXX0UwQ1Y5VzZLUjJVQkNTb2ZWZlo2a2VPa0h6bENHd2s1WWZSUw?oc=5",
+          "sources": [
+            {
+              "name": "www.xportsnews.com",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JekZsYThlR3JnWHhTdHVMSWRmYkdfQUZLc2EzRmJsT1lwVnBpMFdXX0UwQ1Y5VzZLUjJVQkNTb2ZWZlo2a2VPa0h6bENHd2s1WWZSUw?oc=5",
+              "published_at": "2026-12-19T16:15:32Z",
+              "headline": "\"그리즈만 축구화나 닦아야\" 충격 혹평 이강인, 또 최악의 소식!…ATM 단장, '맨유 왼발 특급'+19세 아르헨 신성 영입 노린다"
+            },
+            {
+              "name": "JTBC",
+              "group": "jtbc.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Nb2YzX0xTTWs4YjVkT25uQ3NiOGo4dGFnWGlWQmpxRFJ5RzB0NC1NbTRRMUxGVkNxcWVEeUlMMkYxMFp0eTBYNm5UMDNVY3VRQmc?oc=5",
+              "published_at": "2026-12-19T03:47:25Z",
+              "headline": "\"그리즈만 축구화 닦아줄 선수가 이강인? 기대 이하야\"...멀티 도움까지 했는데 불똥 뛴 이강인, 왜?"
+            },
+            {
+              "name": "일간스포츠",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vUUI3STMyNFgxR3BKUzUyRWNHN0tSek5mYzVrSFJPYnRNWjJkaDZRc09CSEJ6Q3p3UHRoN2NWZHZuaVpubzNCMW9tNnk1dVBvSlVwTVJPVE9VaHc?oc=5",
+              "published_at": "2026-12-19T00:06:00Z",
+              "headline": "이강인 맹활약에도 현지서 '충격' 독설 \"그리즈만 축구화 닦아주는 수준…이적료 아깝다\""
+            },
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94VDdsb2JwSlA2OUJqd0p4THM1V0p0dDUzczJwYUJ0OHFJWHp3cDZ2NzIwb01PTVN3Um5UTmNuWVhBTk54TGdscFZZd1VuWjRlbVRDeVFyU2NwOWdpNWZqNA?oc=5",
+              "published_at": "2026-12-18T16:35:00Z",
+              "headline": "\"LEE? 그리즈만 축구화 닦는 수준\"...'아로사전 2도움' 이강인, 현지서 '충격 비난' 받았다! \"스타처럼 영입→정작 기록은 별로\""
+            },
+            {
+              "name": "스타뉴스",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tNnZXd2dwY2swWnhPSDFhZE03SU5yMGk3aU01aERGalc4U01ESUVTbkt5dXlWOC12QTlYUzJJd2IxcU5CU3dHdGY0ZkdwUS1YMnlVN0d0Uk9sUXFmY28yVXk5MUFmMno1dm9rZHR2N0dEZFB0MFE?oc=5",
+              "published_at": "2026-12-18T15:22:00Z",
+              "headline": "스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\""
+            },
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmVk5JTm1TUzc3WWJIVFBJTXg3UldPWjVlaUU0VHVPOExOZmpDMjBST2hVMEtfOWhReEFZQkEtUjZ4MUU2bmhTcTZQRTRGSjZJRlFPQldYQjhkTUIzc25rQ3VwTzZPN2M3YzRzTEpLUW5IUW80d2p5a0IyU1FKQQ?oc=5",
+              "published_at": "2026-12-18T12:24:33Z",
+              "headline": "\"이강인, 그리즈만 축구화 닦을 수준\" 韓 에이스 향한 충격 비난...아틀레티코 1티어는 \"공격수 영입 절실\" 지적"
+            }
+          ]
+        }
+      },
+      "source_groups": 6,
+      "daily_sources": [
+        0,
+        4,
+        3
+      ],
+      "tracking_hours": 19.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 6
     },
     {
       "topic": {
@@ -536,11 +615,11 @@
         1,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 6
+      "rank": 7
     },
     {
       "topic": {
@@ -611,15 +690,15 @@
       },
       "source_groups": 6,
       "daily_sources": [
-        2,
-        4,
+        3,
+        3,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 7
+      "rank": 8
     },
     {
       "topic": {
@@ -691,14 +770,14 @@
       "source_groups": 6,
       "daily_sources": [
         0,
-        5,
-        1
+        6,
+        0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 8
+      "rank": 9
     },
     {
       "topic": {
@@ -773,11 +852,11 @@
         0,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 9
+      "rank": 10
     },
     {
       "topic": {
@@ -785,7 +864,7 @@
         "category": "스포츠",
         "title": "프로야구 NC, 새 외인 투수로 ‘MLB 통산 7승’ 알렉산더 영입",
         "summary": "프로야구 NC, 새 외인 투수로 ‘MLB 통산 7승’ 알렉산더 영입",
-        "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘프로야구 NC, 새 외인 투수로 ‘MLB 통산 7승’ 알렉산더 영입’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "동아일보",
@@ -794,18 +873,18 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 6,
-          "report_count": 10,
+          "report_count": 11,
           "span_hours": 5.6,
           "first_report_at": "2026-12-18T01:39:18Z",
-          "last_report_at": "2026-12-18T07:15:42Z",
+          "last_report_at": "2026-12-18T07:16:54Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UVmdrcFdpVTlZYk9rSWRxQW1mc1ZFTHRtanJxRkxHOUFVQm9yTFNrU1A1dEJ0ekRXUjFnMzZXbUFtTDFaRjlMMEc5UmJsMnZYekZsRWdIbkE0YkHSAWBBVV95cUxNU1BHWnJsblBITmd3ZTJyWkprNDBVYlAwWDFJSjdqb0ZvVDBDRExacU9VaHJSYWVQd2hoRmlWcXdoNDF2azFDdER2d01rSmJ5WDJjR2tYeDZzVDBmdUVOQWY?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVVG5VaVVIOEU2Q0ptSFZEYTVsNHBONjlTV0RwN2x2NGo1RmJLZ0FIdnJLT1hJdTdWVEJlaXNkTzFBY2tPa2VGNHNJaGlVZW9rNHIyRkFvQTlUYmFWRDRfVdIBYEFVX3lxTFBVVG5VaVVIOEU2Q0ptSFZEYTVsNHBONjlTV0RwN2x2NGo1RmJLZ0FIdnJLT1hJdTdWVEJlaXNkTzFBY2tPa2VGNHNJaGlVZW9rNHIyRkFvQTlUYmFWRDRfVQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TZ19Tb2lENGFHWDMyci01cmRCMjRfVTZRWGMzZmdlQVlRZ0MzczFmVGRJcWdQTG95YXJVc25JRWRxT0NSNUtIYmJGR0hsX3VZald4RVBYUWpYNDQ?oc=5",
           "sources": [
             {
               "name": "연합뉴스",
               "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVVG5VaVVIOEU2Q0ptSFZEYTVsNHBONjlTV0RwN2x2NGo1RmJLZ0FIdnJLT1hJdTdWVEJlaXNkTzFBY2tPa2VGNHNJaGlVZW9rNHIyRkFvQTlUYmFWRDRfVdIBYEFVX3lxTFBVVG5VaVVIOEU2Q0ptSFZEYTVsNHBONjlTV0RwN2x2NGo1RmJLZ0FIdnJLT1hJdTdWVEJlaXNkTzFBY2tPa2VGNHNJaGlVZW9rNHIyRkFvQTlUYmFWRDRfVQ?oc=5",
-              "published_at": "2026-12-18T07:15:42Z",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TZ19Tb2lENGFHWDMyci01cmRCMjRfVTZRWGMzZmdlQVlRZ0MzczFmVGRJcWdQTG95YXJVc25JRWRxT0NSNUtIYmJGR0hsX3VZald4RVBYUWpYNDQ?oc=5",
+              "published_at": "2026-12-18T07:16:54Z",
               "headline": "프로야구 삼성, 오른팔 투수 마타 영입"
             },
             {
@@ -852,11 +931,11 @@
         6,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 10
+      "rank": 11
     },
     {
       "topic": {
@@ -931,11 +1010,11 @@
         0,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 11
+      "rank": 12
     },
     {
       "topic": {
@@ -1010,79 +1089,7 @@
         6,
         0
       ],
-      "tracking_hours": 14.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 12
-    },
-    {
-      "topic": {
-        "id": "bdbbc595484ee0e0a5a0",
-        "category": "스포츠",
-        "title": "프로축구 K리그1 FC서울, ACL2 16강에서 강원 만난다",
-        "summary": "프로축구 K리그1 FC서울, ACL2 16강에서 강원 만난다",
-        "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 44시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로축구 K리그1 FC서울, ACL2 16강에서 강원 만난다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "뉴시스",
-        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WRElJRmQtYU90TFN6VXRDTFNrSWd1Y0tSREZUalBwcG5hT004STZrUGdOSVNfOXhuNUhHZnpRb1NxUE9ZX1FjYjk4aWlzc28ydnB0LVI1QS1Vd3Q5dWNHa9IBeEFVX3lxTE43c1pvc1JQTnY3NEVxNVl5Rk5QNHJVaXJ1VTZ4azYta0xMOGhZOHFPZEpQMC1XWUIzOWZiN2RuRVhOMk9JU3pxdFBzdGlVUmZyeUdJQThQNGNWQzZSRlRjc1I4ZjlnVDBORG16ckhidVhFSjdSMG9fMA?oc=5",
-        "published_at": "2026-12-17T08:19:33Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 11,
-          "span_hours": 44.2,
-          "first_report_at": "2026-12-17T08:19:33Z",
-          "last_report_at": "2026-12-19T04:29:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WRElJRmQtYU90TFN6VXRDTFNrSWd1Y0tSREZUalBwcG5hT004STZrUGdOSVNfOXhuNUhHZnpRb1NxUE9ZX1FjYjk4aWlzc28ydnB0LVI1QS1Vd3Q5dWNHa9IBeEFVX3lxTE43c1pvc1JQTnY3NEVxNVl5Rk5QNHJVaXJ1VTZ4azYta0xMOGhZOHFPZEpQMC1XWUIzOWZiN2RuRVhOMk9JU3pxdFBzdGlVUmZyeUdJQThQNGNWQzZSRlRjc1I4ZjlnVDBORG16ckhidVhFSjdSMG9fMA?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15TzBFS0lkQnJOX2JSblpfblFqajhvdDAxTW9tZTJOX2FYUHNYS1ZHd1IzUWVYcWs2dXI2NGJNQVFYcDRNM0NKUE5VMjRBQ2dBbjRRUEtWa29MY1U?oc=5",
-          "sources": [
-            {
-              "name": "일간스포츠",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15TzBFS0lkQnJOX2JSblpfblFqajhvdDAxTW9tZTJOX2FYUHNYS1ZHd1IzUWVYcWs2dXI2NGJNQVFYcDRNM0NKUE5VMjRBQ2dBbjRRUEtWa29MY1U?oc=5",
-              "published_at": "2026-12-19T04:29:00Z",
-              "headline": "[오피셜] 이강인, 스페인 국왕컵 16강서 3부 리그 팀 만난다"
-            },
-            {
-              "name": "스타뉴스",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1NVhPQUIydkR0UV9GV1RHTFJLand3S04tcVJIbVJ3ZGhETzV4bzltRlVLV3BKa0F3dkc3Skgwb1NNYUJEVHl5U2xJRUdOOW1zWm5DTGs0RDVPQUV3TWVIczQxS21DbkV5dTNIckFwYmtPNHUyalE?oc=5",
-              "published_at": "2026-12-17T22:32:00Z",
-              "headline": "K리그 팀끼리 만났다, 서울·강원 ACL2 16강 격돌... 승자는 中·싱가포르 팀과 8강전"
-            },
-            {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WamwzcnFwWVNVN1p1ZWx6cEFPSERpMkx4T0syV3I5MFR3ckRjcGhlV0lWb0ViY09SSzN0NERJYnpNV1Y5aWZRYm5yTkZxSnBrMTFUZGRWZWIxUTU0MlIycE92bjZIbXREdXI5bEU4OHFMaE96cDUzb0ZERUZnZw?oc=5",
-              "published_at": "2026-12-17T12:48:21Z",
-              "headline": "[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌"
-            },
-            {
-              "name": "news.sbs.co.kr",
-              "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZHlGTk4yaGJYTC1rMEVZR2dzekx3OUZlOFRjeEhYZjhKYjRQOUpPNVhTZE1POXpUaVFPc1FtUUJZckl6SlduZlpRVlBLbjhzWU5YZEx3bnFkbXpLS0xmaHE2VDR3QllKaDJTTFRsTzlfelZBc1RxbldnVTJvdURRcmRLYjdTQ3AxUHBCU1Bxbw?oc=5",
-              "published_at": "2026-12-17T08:27:38Z",
-              "headline": "K리그1 서울-강원, ACL2 '8강행 티켓' 놓고 외나무다리 싸움"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WRElJRmQtYU90TFN6VXRDTFNrSWd1Y0tSREZUalBwcG5hT004STZrUGdOSVNfOXhuNUhHZnpRb1NxUE9ZX1FjYjk4aWlzc28ydnB0LVI1QS1Vd3Q5dWNHa9IBeEFVX3lxTE43c1pvc1JQTnY3NEVxNVl5Rk5QNHJVaXJ1VTZ4azYta0xMOGhZOHFPZEpQMC1XWUIzOWZiN2RuRVhOMk9JU3pxdFBzdGlVUmZyeUdJQThQNGNWQzZSRlRjc1I4ZjlnVDBORG16ckhidVhFSjdSMG9fMA?oc=5",
-              "published_at": "2026-12-17T08:19:33Z",
-              "headline": "프로축구 K리그1 FC서울, ACL2 16강에서 강원 만난다"
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        3,
-        2,
-        1
-      ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1154,83 +1161,11 @@
         5,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 14
-    },
-    {
-      "topic": {
-        "id": "e82348546743631c1594",
-        "category": "스포츠",
-        "title": "스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\"",
-        "summary": "스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\"",
-        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 22시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "스타뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tNnZXd2dwY2swWnhPSDFhZE03SU5yMGk3aU01aERGalc4U01ESUVTbkt5dXlWOC12QTlYUzJJd2IxcU5CU3dHdGY0ZkdwUS1YMnlVN0d0Uk9sUXFmY28yVXk5MUFmMno1dm9rZHR2N0dEZFB0MFE?oc=5",
-        "published_at": "2026-12-18T15:22:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 7,
-          "span_hours": 22.7,
-          "first_report_at": "2026-12-18T05:05:00Z",
-          "last_report_at": "2026-12-19T03:47:25Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jdmhwdkRoUjhlcHVLVU5RQjJmWWNpWVlXNzRLUEpUajlPRVVpVHJ4aUsyenFiX2o1VENrODNHNkptdXhNSGdST1gxVDZLM1ZLeVU0Rg?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Nb2YzX0xTTWs4YjVkT25uQ3NiOGo4dGFnWGlWQmpxRFJ5RzB0NC1NbTRRMUxGVkNxcWVEeUlMMkYxMFp0eTBYNm5UMDNVY3VRQmc?oc=5",
-          "sources": [
-            {
-              "name": "JTBC",
-              "group": "jtbc.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Nb2YzX0xTTWs4YjVkT25uQ3NiOGo4dGFnWGlWQmpxRFJ5RzB0NC1NbTRRMUxGVkNxcWVEeUlMMkYxMFp0eTBYNm5UMDNVY3VRQmc?oc=5",
-              "published_at": "2026-12-19T03:47:25Z",
-              "headline": "\"그리즈만 축구화 닦아줄 선수가 이강인? 기대 이하야\"...멀티 도움까지 했는데 불똥 뛴 이강인, 왜?"
-            },
-            {
-              "name": "일간스포츠",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vUUI3STMyNFgxR3BKUzUyRWNHN0tSek5mYzVrSFJPYnRNWjJkaDZRc09CSEJ6Q3p3UHRoN2NWZHZuaVpubzNCMW9tNnk1dVBvSlVwTVJPVE9VaHc?oc=5",
-              "published_at": "2026-12-19T00:06:00Z",
-              "headline": "이강인 맹활약에도 현지서 '충격' 독설 \"그리즈만 축구화 닦아주는 수준…이적료 아깝다\""
-            },
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94VDdsb2JwSlA2OUJqd0p4THM1V0p0dDUzczJwYUJ0OHFJWHp3cDZ2NzIwb01PTVN3Um5UTmNuWVhBTk54TGdscFZZd1VuWjRlbVRDeVFyU2NwOWdpNWZqNA?oc=5",
-              "published_at": "2026-12-18T16:35:00Z",
-              "headline": "\"LEE? 그리즈만 축구화 닦는 수준\"...'아로사전 2도움' 이강인, 현지서 '충격 비난' 받았다! \"스타처럼 영입→정작 기록은 별로\""
-            },
-            {
-              "name": "스타뉴스",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tNnZXd2dwY2swWnhPSDFhZE03SU5yMGk3aU01aERGalc4U01ESUVTbkt5dXlWOC12QTlYUzJJd2IxcU5CU3dHdGY0ZkdwUS1YMnlVN0d0Uk9sUXFmY28yVXk5MUFmMno1dm9rZHR2N0dEZFB0MFE?oc=5",
-              "published_at": "2026-12-18T15:22:00Z",
-              "headline": "스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\""
-            },
-            {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmVk5JTm1TUzc3WWJIVFBJTXg3UldPWjVlaUU0VHVPOExOZmpDMjBST2hVMEtfOWhReEFZQkEtUjZ4MUU2bmhTcTZQRTRGSjZJRlFPQldYQjhkTUIzc25rQ3VwTzZPN2M3YzRzTEpLUW5IUW80d2p5a0IyU1FKQQ?oc=5",
-              "published_at": "2026-12-18T12:24:33Z",
-              "headline": "\"이강인, 그리즈만 축구화 닦을 수준\" 韓 에이스 향한 충격 비난...아틀레티코 1티어는 \"공격수 영입 절실\" 지적"
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        0,
-        1,
-        5
-      ],
-      "tracking_hours": 14.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 15
     },
     {
       "topic": {
@@ -1298,11 +1233,11 @@
         0,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 16
+      "rank": 15
     },
     {
       "topic": {
@@ -1370,11 +1305,11 @@
         5,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 17
+      "rank": 16
     },
     {
       "topic": {
@@ -1442,11 +1377,11 @@
         5,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 18
+      "rank": 17
     },
     {
       "topic": {
@@ -1512,13 +1447,13 @@
       "daily_sources": [
         0,
         5,
-        1
+        0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 19
+      "rank": 18
     },
     {
       "topic": {
@@ -1582,15 +1517,15 @@
       },
       "source_groups": 5,
       "daily_sources": [
-        2,
-        3,
+        5,
+        0,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 20
+      "rank": 19
     },
     {
       "topic": {
@@ -1651,11 +1586,11 @@
         2,
         1
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 21
+      "rank": 20
     },
     {
       "topic": {
@@ -1716,11 +1651,11 @@
         1,
         3
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 22
+      "rank": 21
     },
     {
       "topic": {
@@ -1781,11 +1716,11 @@
         1,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 23
+      "rank": 22
     },
     {
       "topic": {
@@ -1846,11 +1781,11 @@
         1,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 24
+      "rank": 23
     },
     {
       "topic": {
@@ -1908,14 +1843,14 @@
       "source_groups": 4,
       "daily_sources": [
         0,
-        3,
-        1
+        4,
+        0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 25
+      "rank": 24
     },
     {
       "topic": {
@@ -1976,7 +1911,72 @@
         4,
         1
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 25
+    },
+    {
+      "topic": {
+        "id": "bdbbc595484ee0e0a5a0",
+        "category": "스포츠",
+        "title": "[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌",
+        "summary": "[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌",
+        "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 14시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "스포츠조선",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WamwzcnFwWVNVN1p1ZWx6cEFPSERpMkx4T0syV3I5MFR3ckRjcGhlV0lWb0ViY09SSzN0NERJYnpNV1Y5aWZRYm5yTkZxSnBrMTFUZGRWZWIxUTU0MlIycE92bjZIbXREdXI5bEU4OHFMaE96cDUzb0ZERUZnZw?oc=5",
+        "published_at": "2026-12-17T12:48:21Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 10,
+          "span_hours": 14.2,
+          "first_report_at": "2026-12-17T08:19:33Z",
+          "last_report_at": "2026-12-17T22:32:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WRElJRmQtYU90TFN6VXRDTFNrSWd1Y0tSREZUalBwcG5hT004STZrUGdOSVNfOXhuNUhHZnpRb1NxUE9ZX1FjYjk4aWlzc28ydnB0LVI1QS1Vd3Q5dWNHa9IBeEFVX3lxTE43c1pvc1JQTnY3NEVxNVl5Rk5QNHJVaXJ1VTZ4azYta0xMOGhZOHFPZEpQMC1XWUIzOWZiN2RuRVhOMk9JU3pxdFBzdGlVUmZyeUdJQThQNGNWQzZSRlRjc1I4ZjlnVDBORG16ckhidVhFSjdSMG9fMA?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNG11eERoVnpiT0M5MWdZQWhRRWlleXZWZk5zTkUzZjJvNGwwQjhKbGs0d0tUVWM0cjg2Y3c3TDNYZGgyMkdQWW5QMnFjbHZ6a1ZlZ3E2MF9mbmFFSWJuVlU2Y2ZvdkFXOVHSAW9BVV95cUxOd1RBdnBULTdvY0MzWS1ERzA4SkxHX1JmdjB0VjY1Mkt0RGpkZ0dYVXNiYlVWZkNjWFZ5M214eGdHQTFtNnpKSHFDM1gzLW9DR0J0dmhOT0RQdlYzUU8taHpnd1pnOEh4ejFzaVRFdWM?oc=5",
+          "sources": [
+            {
+              "name": "스타뉴스",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1NVhPQUIydkR0UV9GV1RHTFJLand3S04tcVJIbVJ3ZGhETzV4bzltRlVLV3BKa0F3dkc3Skgwb1NNYUJEVHl5U2xJRUdOOW1zWm5DTGs0RDVPQUV3TWVIczQxS21DbkV5dTNIckFwYmtPNHUyalE?oc=5",
+              "published_at": "2026-12-17T22:32:00Z",
+              "headline": "K리그 팀끼리 만났다, 서울·강원 ACL2 16강 격돌... 승자는 中·싱가포르 팀과 8강전"
+            },
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WamwzcnFwWVNVN1p1ZWx6cEFPSERpMkx4T0syV3I5MFR3ckRjcGhlV0lWb0ViY09SSzN0NERJYnpNV1Y5aWZRYm5yTkZxSnBrMTFUZGRWZWIxUTU0MlIycE92bjZIbXREdXI5bEU4OHFMaE96cDUzb0ZERUZnZw?oc=5",
+              "published_at": "2026-12-17T12:48:21Z",
+              "headline": "[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌"
+            },
+            {
+              "name": "news.sbs.co.kr",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZHlGTk4yaGJYTC1rMEVZR2dzekx3OUZlOFRjeEhYZjhKYjRQOUpPNVhTZE1POXpUaVFPc1FtUUJZckl6SlduZlpRVlBLbjhzWU5YZEx3bnFkbXpLS0xmaHE2VDR3QllKaDJTTFRsTzlfelZBc1RxbldnVTJvdURRcmRLYjdTQ3AxUHBCU1Bxbw?oc=5",
+              "published_at": "2026-12-17T08:27:38Z",
+              "headline": "K리그1 서울-강원, ACL2 '8강행 티켓' 놓고 외나무다리 싸움"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WRElJRmQtYU90TFN6VXRDTFNrSWd1Y0tSREZUalBwcG5hT004STZrUGdOSVNfOXhuNUhHZnpRb1NxUE9ZX1FjYjk4aWlzc28ydnB0LVI1QS1Vd3Q5dWNHa9IBeEFVX3lxTE43c1pvc1JQTnY3NEVxNVl5Rk5QNHJVaXJ1VTZ4azYta0xMOGhZOHFPZEpQMC1XWUIzOWZiN2RuRVhOMk9JU3pxdFBzdGlVUmZyeUdJQThQNGNWQzZSRlRjc1I4ZjlnVDBORG16ckhidVhFSjdSMG9fMA?oc=5",
+              "published_at": "2026-12-17T08:19:33Z",
+              "headline": "프로축구 K리그1 FC서울, ACL2 16강에서 강원 만난다"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        4,
+        1,
+        0
+      ],
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -2038,10 +2038,10 @@
       "source_groups": 4,
       "daily_sources": [
         0,
-        3,
-        1
+        4,
+        0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -2102,11 +2102,11 @@
       },
       "source_groups": 4,
       "daily_sources": [
-        3,
-        1,
+        4,
+        0,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -2167,11 +2167,11 @@
       },
       "source_groups": 4,
       "daily_sources": [
-        3,
-        1,
+        4,
+        0,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -2236,7 +2236,7 @@
         4,
         0
       ],
-      "tracking_hours": 14.0,
+      "tracking_hours": 19.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
