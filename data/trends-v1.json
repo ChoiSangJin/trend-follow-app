@@ -1,10 +1,103 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-20T17:17:46.957871Z",
+  "updated_at": "2026-12-20T21:33:23.905727Z",
   "tracking_started_at": "2026-12-17T22:01:21.381297Z",
-  "snapshot_count": 11,
+  "snapshot_count": 12,
   "cards": [
+    {
+      "topic": {
+        "id": "9efcefd93914482db803",
+        "category": "기술·과학",
+        "title": "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개",
+        "summary": "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개",
+        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 15시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+        "source": "지디넷코리아",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXUkR5RXRfM2dLUzdlekF6cnp4TUJ2TXJzLVRTejVHbTlUQXRzVXdRZHItdkQ0V1hWdjNlYm5tM2N5TVZnY2RoaVRQcVhTaGZvWnVSSHVn?oc=5",
+        "published_at": "2026-12-20T03:01:44Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 8,
+          "report_count": 9,
+          "span_hours": 15.6,
+          "first_report_at": "2026-12-20T01:37:10Z",
+          "last_report_at": "2026-12-20T17:16:03Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTjlmdV9FdXZtcEd6LVIwdmx3RzlZM3dJSXhHaEhGZEJKOHhtTlpETzVzZ01NdVFMT3dPVEZxREFveWdUbnFka0JmVEQzUQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMzFTWHpQT3FleUtCN0xmb1ROTWkyZmZ1dlIwc0VEenV1MkY5X1FJbV9aQ3EtaUV5R2lrZUZ6VnNSNXRuSTRKUjhfSFRFUy1ScFR0WWpLY1dDLWhCSkE5RG94NEg0R2l6MWRoVNIBckFVX3lxTFBzVlUzdWpDazBzYlA0YzdybFpVMHU0YUpzYkFSMEpreFFSRngxX0JjLXM3SG9XcFI3TDNYcDZZZXItbV9XUTQxc25UTjFnYjVoYk96TUNFUVZxZjFWZlF4enRpckZDZDdNQkpzTHdlcGFpZw?oc=5",
+          "sources": [
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMzFTWHpQT3FleUtCN0xmb1ROTWkyZmZ1dlIwc0VEenV1MkY5X1FJbV9aQ3EtaUV5R2lrZUZ6VnNSNXRuSTRKUjhfSFRFUy1ScFR0WWpLY1dDLWhCSkE5RG94NEg0R2l6MWRoVNIBckFVX3lxTFBzVlUzdWpDazBzYlA0YzdybFpVMHU0YUpzYkFSMEpreFFSRngxX0JjLXM3SG9XcFI3TDNYcDZZZXItbV9XUTQxc25UTjFnYjVoYk96TUNFUVZxZjFWZlF4enRpckZDZDdNQkpzTHdlcGFpZw?oc=5",
+              "published_at": "2026-12-20T17:16:03Z",
+              "headline": "LG이노텍, CES서 피지컬 AI 솔루션 공개..핵심 기술 선보여"
+            },
+            {
+              "name": "세계일보",
+              "group": "segye.com",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SQzNJdXdESXVyRFdwdGhQZi02NVBVYVlFMzBxeXRkRVhNQzlwTDNpR3h1VVhVZEZRWmhEV0tlVVJGYWpNcnc3QV9FMkpjWEdKc2pYTEhfaFI?oc=5",
+              "published_at": "2026-12-20T14:00:00Z",
+              "headline": "피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개"
+            },
+            {
+              "name": "이데일리",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUtZeE5ndVNmbnRlcFdXM1hVci1yWmdqTk9TMVJLdk9pNTQyMEJUcHNkMDN0cjNGVFBpT25leEMtTlVYNDhRbjdlckhqUWxVd3dDb0lwRkFqSy1aUklodENfeXBRZUNpOXBtOEFBWGdKdnIwMW5uM2J0ZzZBZ3JSdA?oc=5",
+              "published_at": "2026-12-20T05:37:32Z",
+              "headline": "자율주행·로봇 전면에…CES 2027, '피지컬 AI' 격전장 예고"
+            },
+            {
+              "name": "블로터",
+              "group": "bloter.net",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YWHFKTXJmdDBUWjVCblU4dFdxZmI4OHhBNkpmd1Q1aU1EMk9uTmtieElnZ0NQV1Z5RkZXNUh2Qm5OTExXM1JtZFBwb1hxZHl4d25tMjk0NEp5ZGdMYXhCTmpIemkyRWhM0gFsQVVfeXFMTTFQWXBuUGdBMDRUenEyRnZvdERyT2EzU1BUd0EtSnc0OFNZa0RUQV9MT3F1RXhOQTJfSEdQdHZYU2g4aWU4SlVwZkw0OHN0WGEtVzRWa2dJdGJKdVZBbGNwWk5Pc2hEYTVHNGQx?oc=5",
+              "published_at": "2026-12-20T04:00:07Z",
+              "headline": "현대모비스·HL만도, CES 2027서 '로봇 부품' 수주전"
+            },
+            {
+              "name": "중앙일보",
+              "group": "joongang.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NWmlkd3Z4a1ZzVklEcGxzeHp2NUJNWmZYOVNfcmFuV09KSGZWenpncHQ0QTczT3l5TU45eF9TRlFmQVpST1I3T1hvWU1XbzBEeEFDT0JB?oc=5",
+              "published_at": "2026-12-20T03:52:50Z",
+              "headline": "로봇 손바닥에 초소형 카메라…LG이노텍, CES서 피지컬 AI 기술 공개"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KUzVkVlRocGlUT2MwaExuZ0dGbmVPc3JDYllrODRIWFV5TGlSTEF6VmdJN2ZVX3QzbkVBNm0yWTVYN3Q4RTJHX3MybS1VVDY3UG01X0I5eDRhZ1plXzNRYVA4LXhNRDFOTHFfVXh30gFzQVVfeXFMTnZaeHpQT3l6MnBLdTIwMGMtQS1PQUdncEpVS0RFNXBLUUFHbjFMVHhwYWt1TE5vNElfY0N4cVpBSXpFZGdjaHZkY3ZORlRlSmlUaGNhLTZjSEZFUGVzTDluWU43bUlNaWRxZzl0QWgtcWF5Yw?oc=5",
+              "published_at": "2026-12-20T03:36:00Z",
+              "headline": "LG이노텍, CES에서 고난도 기술 로봇용 비전 센싱‧핸즈 솔루션 첫 공개"
+            },
+            {
+              "name": "지디넷코리아",
+              "group": "zdnet.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXUkR5RXRfM2dLUzdlekF6cnp4TUJ2TXJzLVRTejVHbTlUQXRzVXdRZHItdkQ0V1hWdjNlYm5tM2N5TVZnY2RoaVRQcVhTaGZvWnVSSHVn?oc=5",
+              "published_at": "2026-12-20T03:01:44Z",
+              "headline": "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개"
+            },
+            {
+              "name": "아시아경제",
+              "group": "asiae.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQT3k0MGFGcGJZNGN3V0YxX2h0eWlqZTNRNGVzRTVtb1hvOU1OX3BDd01FVnM3ZUgzSnVrVVlLekhGRkJmOHRYMXNWNk5kbXVubS1yZHhqb1B3bm5QbEVFUQ?oc=5",
+              "published_at": "2026-12-20T02:02:30Z",
+              "headline": "로봇 눈·손부터 자율주행 연산 보조까지…LG이노텍, CES서 피지컬AI 솔루션 40여 종 공개"
+            }
+          ]
+        }
+      },
+      "source_groups": 9,
+      "daily_sources": [
+        0,
+        0,
+        9
+      ],
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 1
+    },
     {
       "topic": {
         "id": "a4eec127e9006a56205b",
@@ -92,11 +185,11 @@
         0,
         1
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 1
+      "rank": 2
     },
     {
       "topic": {
@@ -181,104 +274,11 @@
       },
       "source_groups": 8,
       "daily_sources": [
-        0,
-        8,
-        1
+        4,
+        5,
+        0
       ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 2
-    },
-    {
-      "topic": {
-        "id": "9efcefd93914482db803",
-        "category": "기술·과학",
-        "title": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략",
-        "summary": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략",
-        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 12시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
-        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-        "source": "전자신문",
-        "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTjlmdV9FdXZtcEd6LVIwdmx3RzlZM3dJSXhHaEhGZEJKOHhtTlpETzVzZ01NdVFMT3dPVEZxREFveWdUbnFka0JmVEQzUQ?oc=5",
-        "published_at": "2026-12-20T01:37:10Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 8,
-          "report_count": 8,
-          "span_hours": 12.4,
-          "first_report_at": "2026-12-20T01:37:10Z",
-          "last_report_at": "2026-12-20T14:00:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTjlmdV9FdXZtcEd6LVIwdmx3RzlZM3dJSXhHaEhGZEJKOHhtTlpETzVzZ01NdVFMT3dPVEZxREFveWdUbnFka0JmVEQzUQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SQzNJdXdESXVyRFdwdGhQZi02NVBVYVlFMzBxeXRkRVhNQzlwTDNpR3h1VVhVZEZRWmhEV0tlVVJGYWpNcnc3QV9FMkpjWEdKc2pYTEhfaFI?oc=5",
-          "sources": [
-            {
-              "name": "세계일보",
-              "group": "segye.com",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SQzNJdXdESXVyRFdwdGhQZi02NVBVYVlFMzBxeXRkRVhNQzlwTDNpR3h1VVhVZEZRWmhEV0tlVVJGYWpNcnc3QV9FMkpjWEdKc2pYTEhfaFI?oc=5",
-              "published_at": "2026-12-20T14:00:00Z",
-              "headline": "피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개"
-            },
-            {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUtZeE5ndVNmbnRlcFdXM1hVci1yWmdqTk9TMVJLdk9pNTQyMEJUcHNkMDN0cjNGVFBpT25leEMtTlVYNDhRbjdlckhqUWxVd3dDb0lwRkFqSy1aUklodENfeXBRZUNpOXBtOEFBWGdKdnIwMW5uM2J0ZzZBZ3JSdA?oc=5",
-              "published_at": "2026-12-20T05:37:32Z",
-              "headline": "자율주행·로봇 전면에…CES 2027, '피지컬 AI' 격전장 예고"
-            },
-            {
-              "name": "블로터",
-              "group": "bloter.net",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YWHFKTXJmdDBUWjVCblU4dFdxZmI4OHhBNkpmd1Q1aU1EMk9uTmtieElnZ0NQV1Z5RkZXNUh2Qm5OTExXM1JtZFBwb1hxZHl4d25tMjk0NEp5ZGdMYXhCTmpIemkyRWhM0gFsQVVfeXFMTTFQWXBuUGdBMDRUenEyRnZvdERyT2EzU1BUd0EtSnc0OFNZa0RUQV9MT3F1RXhOQTJfSEdQdHZYU2g4aWU4SlVwZkw0OHN0WGEtVzRWa2dJdGJKdVZBbGNwWk5Pc2hEYTVHNGQx?oc=5",
-              "published_at": "2026-12-20T04:00:07Z",
-              "headline": "현대모비스·HL만도, CES 2027서 '로봇 부품' 수주전"
-            },
-            {
-              "name": "중앙일보",
-              "group": "joongang.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NWmlkd3Z4a1ZzVklEcGxzeHp2NUJNWmZYOVNfcmFuV09KSGZWenpncHQ0QTczT3l5TU45eF9TRlFmQVpST1I3T1hvWU1XbzBEeEFDT0JB?oc=5",
-              "published_at": "2026-12-20T03:52:50Z",
-              "headline": "로봇 손바닥에 초소형 카메라…LG이노텍, CES서 피지컬 AI 기술 공개"
-            },
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KUzVkVlRocGlUT2MwaExuZ0dGbmVPc3JDYllrODRIWFV5TGlSTEF6VmdJN2ZVX3QzbkVBNm0yWTVYN3Q4RTJHX3MybS1VVDY3UG01X0I5eDRhZ1plXzNRYVA4LXhNRDFOTHFfVXh30gFzQVVfeXFMTnZaeHpQT3l6MnBLdTIwMGMtQS1PQUdncEpVS0RFNXBLUUFHbjFMVHhwYWt1TE5vNElfY0N4cVpBSXpFZGdjaHZkY3ZORlRlSmlUaGNhLTZjSEZFUGVzTDluWU43bUlNaWRxZzl0QWgtcWF5Yw?oc=5",
-              "published_at": "2026-12-20T03:36:00Z",
-              "headline": "LG이노텍, CES에서 고난도 기술 로봇용 비전 센싱‧핸즈 솔루션 첫 공개"
-            },
-            {
-              "name": "지디넷코리아",
-              "group": "zdnet.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXUkR5RXRfM2dLUzdlekF6cnp4TUJ2TXJzLVRTejVHbTlUQXRzVXdRZHItdkQ0V1hWdjNlYm5tM2N5TVZnY2RoaVRQcVhTaGZvWnVSSHVn?oc=5",
-              "published_at": "2026-12-20T03:01:44Z",
-              "headline": "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개"
-            },
-            {
-              "name": "아시아경제",
-              "group": "asiae.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQT3k0MGFGcGJZNGN3V0YxX2h0eWlqZTNRNGVzRTVtb1hvOU1OX3BDd01FVnM3ZUgzSnVrVVlLekhGRkJmOHRYMXNWNk5kbXVubS1yZHhqb1B3bm5QbEVFUQ?oc=5",
-              "published_at": "2026-12-20T02:02:30Z",
-              "headline": "로봇 눈·손부터 자율주행 연산 보조까지…LG이노텍, CES서 피지컬AI 솔루션 40여 종 공개"
-            },
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTjlmdV9FdXZtcEd6LVIwdmx3RzlZM3dJSXhHaEhGZEJKOHhtTlpETzVzZ01NdVFMT3dPVEZxREFveWdUbnFka0JmVEQzUQ?oc=5",
-              "published_at": "2026-12-20T01:37:10Z",
-              "headline": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략"
-            }
-          ]
-        }
-      },
-      "source_groups": 8,
-      "daily_sources": [
-        0,
-        0,
-        8
-      ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -364,7 +364,7 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -443,11 +443,90 @@
         0,
         1
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 5
+    },
+    {
+      "topic": {
+        "id": "5c4633b8644587a958d4",
+        "category": "경제·주식",
+        "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+        "summary": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 15시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
+        "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
+        "source": "MBC 뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
+        "published_at": "2026-12-17T23:39:57Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 6,
+          "report_count": 6,
+          "span_hours": 15.4,
+          "first_report_at": "2026-12-17T23:39:57Z",
+          "last_report_at": "2026-12-18T15:06:40Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tejcxeFlpRXl3a1FiRjZNUl85Y3dZMGtGRVJseWJkbHV1c1g0eVpFSmhBRkRkT2RFOW9IdG13QkxlcDU4cFhPYlNNbDFhWkw4ak82SjhzeW1ZWHNGeEdBbdIBeEFVX3lxTE5IdWlIY0tXS0pJYjBRamZvcUhaM1dMMFh5ajVWTXBHQ3dIdDdONVBuWV9RVFRQSTNLRmZoUlBVcGR3akVTWmxGd2htamhnbjZYckw5ZGY3aHd6ZWpzXzNCUDQyTW5ReFRqdVR1QTdjVG1sMjkzWVhsVw?oc=5",
+          "sources": [
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tejcxeFlpRXl3a1FiRjZNUl85Y3dZMGtGRVJseWJkbHV1c1g0eVpFSmhBRkRkT2RFOW9IdG13QkxlcDU4cFhPYlNNbDFhWkw4ak82SjhzeW1ZWHNGeEdBbdIBeEFVX3lxTE5IdWlIY0tXS0pJYjBRamZvcUhaM1dMMFh5ajVWTXBHQ3dIdDdONVBuWV9RVFRQSTNLRmZoUlBVcGR3akVTWmxGd2htamhnbjZYckw5ZGY3aHd6ZWpzXzNCUDQyTW5ReFRqdVR1QTdjVG1sMjkzWVhsVw?oc=5",
+              "published_at": "2026-12-18T15:06:40Z",
+              "headline": "뉴욕증시, AI·반도체주 약세 속 혼조 출발…마이크론 실적 전망에 실망"
+            },
+            {
+              "name": "한겨레",
+              "group": "hani.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5",
+              "published_at": "2026-12-18T10:54:00Z",
+              "headline": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VejR4N194UEJxZzlOWmZmbWxhcFA4bFg5eU5ra2ZwRHlSU2JEbnpJNXBQZ1VkRUlvTGFfMVlfQllHU3g1VDlrOC1vTzVlUzA5OHd0YVhzUDVPRi1wQzdJcThMNGU4Zw?oc=5",
+              "published_at": "2026-12-18T00:35:00Z",
+              "headline": "뉴욕증시, 이틀째 훈풍…최대 실적 마이크론, 시간외서 하락"
+            },
+            {
+              "name": "YTN",
+              "group": "ytn.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QeHMzOHUzbFhwN1c1LS1senpSOW5iemdrdmJWX1hDam5ZVXpmMHhya2dlaEdiSUxvVXhwQTlUZXZyTDdKTzZMWkRCYWZsS1dEX0JOcXpvVjhPMG5tUGc?oc=5",
+              "published_at": "2026-12-18T00:01:00Z",
+              "headline": "밤사이 뉴욕 증시 일제히 상승...마이크론 '최대 실적'"
+            },
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FOGhTT2trUEVlc3ZuY3U3SzZ1Zm9NRVliRkdOeHdyVU1jM0IzYzlFdkR1OXNYbFpsZVJxR3N3VDQ2MXVCWU5SNHFON05ESmhJY2RCUWNGWkY1UQ?oc=5",
+              "published_at": "2026-12-17T23:58:15Z",
+              "headline": "산타 랠리 시작 vs 숏커버…마이크론 실적 좋지만 [김현석의 월스트리트나우]"
+            },
+            {
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
+              "published_at": "2026-12-17T23:39:57Z",
+              "headline": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'"
+            }
+          ]
+        }
+      },
+      "source_groups": 6,
+      "daily_sources": [
+        6,
+        0,
+        0
+      ],
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 6
     },
     {
       "topic": {
@@ -522,11 +601,11 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 6
+      "rank": 7
     },
     {
       "topic": {
@@ -601,11 +680,83 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 7
+      "rank": 8
+    },
+    {
+      "topic": {
+        "id": "dc3a6ff2f0bfb65fa2aa",
+        "category": "문화·예술",
+        "title": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'",
+        "summary": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 49시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "한국경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5",
+        "published_at": "2026-12-20T07:54:36Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 5,
+          "report_count": 6,
+          "span_hours": 49.7,
+          "first_report_at": "2026-12-18T17:50:51Z",
+          "last_report_at": "2026-12-20T19:30:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11M3Z0SGp6STl3bC1EVlI1Y183Sll6QnQ3TUFuNEdUbFNBeWRUcWJZakExdkl2UVN3UFU2cWpoQ3c2MGRsTVdVdHd1Q1Vvb1M5MVBpdGtvYnRKQnVld1RnNGdnNHZDUXFKT0xaTXUtaWdTZw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yOWJ2VnlocWc0d1pGdGx6VGxHYVZwUWc2aVhwSS0zSGo3OG1qX2F0bzJvSnM2eVo2NFV3R2RueXd0eXVSblZNT0pVOU1hQ3pNZ2tuaWF1SVV5cjkwQy11eWFlelVpWnFhTTFHaGlR0gFzQVVfeXFMUEhEX2VfZF9ZRVRWVlZzY1FtcFVtQ1M4alRUdW5rdzdsWm1ucWhHMjhybm83ZkhzZVNwUkVwVFVka190ME9oTkpKTHFNYnZoUUR6bEcyQjkwaWNZU3NjTjVScDV5NF9JM0xFN3pzY0RVX1VpRQ?oc=5",
+          "sources": [
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yOWJ2VnlocWc0d1pGdGx6VGxHYVZwUWc2aVhwSS0zSGo3OG1qX2F0bzJvSnM2eVo2NFV3R2RueXd0eXVSblZNT0pVOU1hQ3pNZ2tuaWF1SVV5cjkwQy11eWFlelVpWnFhTTFHaGlR0gFzQVVfeXFMUEhEX2VfZF9ZRVRWVlZzY1FtcFVtQ1M4alRUdW5rdzdsWm1ucWhHMjhybm83ZkhzZVNwUkVwVFVka190ME9oTkpKTHFNYnZoUUR6bEcyQjkwaWNZU3NjTjVScDV5NF9JM0xFN3pzY0RVX1VpRQ?oc=5",
+              "published_at": "2026-12-20T19:30:00Z",
+              "headline": "뉴욕 직관의 대안이지만, '맥더프'는 사라졌다… 한국 온 뮤지컬 '해밀턴'"
+            },
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5",
+              "published_at": "2026-12-20T07:54:36Z",
+              "headline": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'"
+            },
+            {
+              "name": "서울신문",
+              "group": "seoul.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UZXZXRGVCMVF0MFpISVVLM2tYVEpXR3V5N3pZalMycnJjMlJUM3dGQTJVdU1YdERqRnV2Z3NsbWxZY2huLWoxVkg2OHo2RjdfYUNXTXlrbjdOb202bzdfWl9lSFEtRDZmZi1Ram9fOGtCMDhQNVpYWkNObw?oc=5",
+              "published_at": "2026-12-20T03:11:35Z",
+              "headline": "“따라라랏따~” 극장 밖으로 이어진 음악의 힘…뮤지컬 ‘해밀턴’ 한국 초연"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XYno4b2RIUE1fNXlGR0s3ckR5V3VveldZTHEzSUxvbEdXWFNGcWtobnltYTdYNGNSVHV4ZVFCVHh6bHFXUkNpc19JeDZHbERwN1pFRkhWME9sUTBUX1phcNIBeEFVX3lxTFBzUFE2QlRXSmJLdzhsLUxmMFlaWUNzM2ROcF9VRzlxemotMGwxTkRuckgzMlNKcVoyTG4xQ1FGaUtwbjFqc2JzcHlVY2RSNDdNU19IVmFWVXYxSDFpQ0FTbERLTUJXbENxVlBPaFZ6YmtfNnRLMzlWUQ?oc=5",
+              "published_at": "2026-12-18T23:00:00Z",
+              "headline": "랩하는 '건국 아버지'에 객석 들썩…뮤지컬 '해밀턴' [객석에서]"
+            },
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11M3Z0SGp6STl3bC1EVlI1Y183Sll6QnQ3TUFuNEdUbFNBeWRUcWJZakExdkl2UVN3UFU2cWpoQ3c2MGRsTVdVdHd1Q1Vvb1M5MVBpdGtvYnRKQnVld1RnNGdnNHZDUXFKT0xaTXUtaWdTZw?oc=5",
+              "published_at": "2026-12-18T17:50:51Z",
+              "headline": "46곡에서 거를 노래가 하나도 없다…뮤지컬 '해밀턴' [리뷰]"
+            }
+          ]
+        }
+      },
+      "source_groups": 5,
+      "daily_sources": [
+        1,
+        1,
+        3
+      ],
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 9
     },
     {
       "topic": {
@@ -673,11 +824,83 @@
         2,
         1
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 8
+      "rank": 10
+    },
+    {
+      "topic": {
+        "id": "b624124dd77ae17d1440",
+        "category": "문화·예술",
+        "title": "조승우, 공연 취소 직접 밝혔다..\"저질스러운 면역력 탓\" [요정재형]",
+        "summary": "조승우, 공연 취소 직접 밝혔다..\"저질스러운 면역력 탓\" [요정재형]",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 9시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘조승우, 공연 취소 직접 밝혔다..\"저질스러운 면역력 탓\" [요정재형]’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "스타뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kSzhIQ2tKeFhCak1USkVnYXRISjlxRWIxbS1BbjFLaS1XdnhXT0s5Z1R1aTNLNzlGZmNuWnBNanpGMUFveV9URDJZNi1PYjFEVWNTSm8yTGdpN0M1cmR2blR4OHFIdzRwNGNmOVhHUWpEU1k?oc=5",
+        "published_at": "2026-12-20T14:50:12Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 5,
+          "report_count": 5,
+          "span_hours": 9.3,
+          "first_report_at": "2026-12-20T08:51:33Z",
+          "last_report_at": "2026-12-20T18:08:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON0wtZ3ktaFdmZlU5TkM5RFVjLWlSa3ZzbGJVUXpranRHTlFJV1Qtc2M1bVZEYjdaRWVaNC1PeVV1eWpMZnRNcUtoSDgzWFRkSENzaUVHUE1RQTFYWlppYUlqUkJwMnBEY1R6bmZKdEpPdWVqOVpNSWp2MG5vdFVLb0dfNkY?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRWxvWHJOQWVIRFloZXNtWmdobzdSTFBhdFFfODRsVm5SQ2JHR0NUWTFteldZRVhVdjYtMWdHSXpndENyN0QtalpNVzBweTliWDF2WE9PRmVRdEkxMG5XclBmZF9zRDRGWVhzY2d3?oc=5",
+          "sources": [
+            {
+              "name": "스포츠동아",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRWxvWHJOQWVIRFloZXNtWmdobzdSTFBhdFFfODRsVm5SQ2JHR0NUWTFteldZRVhVdjYtMWdHSXpndENyN0QtalpNVzBweTliWDF2WE9PRmVRdEkxMG5XclBmZF9zRDRGWVhzY2d3?oc=5",
+              "published_at": "2026-12-20T18:08:00Z",
+              "headline": "조승우, 목 나간 상태로 첫 공연 올랐다…“저질스러운 면역력, 제 탓”"
+            },
+            {
+              "name": "스타뉴스",
+              "group": "starnewskorea.com",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kSzhIQ2tKeFhCak1USkVnYXRISjlxRWIxbS1BbjFLaS1XdnhXT0s5Z1R1aTNLNzlGZmNuWnBNanpGMUFveV9URDJZNi1PYjFEVWNTSm8yTGdpN0M1cmR2blR4OHFIdzRwNGNmOVhHUWpEU1k?oc=5",
+              "published_at": "2026-12-20T14:50:12Z",
+              "headline": "조승우, 공연 취소 직접 밝혔다..\"저질스러운 면역력 탓\" [요정재형]"
+            },
+            {
+              "name": "JTBC",
+              "group": "jtbc.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SSXpwcFY1Q01Qc2RJRTZnU3hxUERYZEdpd25CUmZqWjhuOEVpOG5oWFZLQmdUbnFwa2JZS25sZk9NZEFUZFlKTHZsNG9RM1FiaFZXQg?oc=5",
+              "published_at": "2026-12-20T11:39:00Z",
+              "headline": "조승우, 공연 취소 이유 직접 밝혔다 “저질 면역력 때문”"
+            },
+            {
+              "name": "SPOTV NEWS",
+              "group": "spotvnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YZU9HX09xOWloZU02Z0JMb3A4SzEtOUVfOFBSZlVfajBZbTRNQ01waC1uaWxydWl2bmNOWmREUWxlbHFmbWNibFNuUXdsNzdUcWE4eE1ldzNuU25FTnVJOFh4MjVpMTZYb192dnNfX1Y?oc=5",
+              "published_at": "2026-12-20T11:01:33Z",
+              "headline": "조승우, 감기로 뮤지컬 불참 \"내 저질 면역력 때문, 너무 죄송\"('요정재형')"
+            },
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON0wtZ3ktaFdmZlU5TkM5RFVjLWlSa3ZzbGJVUXpranRHTlFJV1Qtc2M1bVZEYjdaRWVaNC1PeVV1eWpMZnRNcUtoSDgzWFRkSENzaUVHUE1RQTFYWlppYUlqUkJwMnBEY1R6bmZKdEpPdWVqOVpNSWp2MG5vdFVLb0dfNkY?oc=5",
+              "published_at": "2026-12-20T08:51:33Z",
+              "headline": "조승우, 건강 문제로 공연 취소한 안타까운 속사정 \"저질스러운 면역력 탓\""
+            }
+          ]
+        }
+      },
+      "source_groups": 5,
+      "daily_sources": [
+        0,
+        0,
+        5
+      ],
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 11
     },
     {
       "topic": {
@@ -745,11 +968,11 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 9
+      "rank": 12
     },
     {
       "topic": {
@@ -817,11 +1040,83 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 10
+      "rank": 13
+    },
+    {
+      "topic": {
+        "id": "323f4a710d56ec20fbc2",
+        "category": "스포츠",
+        "title": "‘스크린 여제’홍현지, ‘2026 골프존 차이나 오픈’ 정상 등극…상금 10억 원 획득",
+        "summary": "‘스크린 여제’홍현지, ‘2026 골프존 차이나 오픈’ 정상 등극…상금 10억 원 획득",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘‘스크린 여제’홍현지, ‘2026 골프존 차이나 오픈’ 정상 등극…상금 10억 원 획득’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "국민일보",
+        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KMWd3Ujc2SHpCNFE3aTRPaFMtMjJrZ1VQR01zX3hQQnctSEUxZXMydVhqRnpvbjlCUEJEcld0V0hSTVdyZEdRUW5yVEZPOG1hMlZPa2ZGWWo?oc=5",
+        "published_at": "2026-12-20T10:23:43Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 5,
+          "report_count": 5,
+          "span_hours": 4.6,
+          "first_report_at": "2026-12-20T10:23:43Z",
+          "last_report_at": "2026-12-20T15:01:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KMWd3Ujc2SHpCNFE3aTRPaFMtMjJrZ1VQR01zX3hQQnctSEUxZXMydVhqRnpvbjlCUEJEcld0V0hSTVdyZEdRUW5yVEZPOG1hMlZPa2ZGWWo?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yUmRIV2RFOHA4emd4alBNVlpVRlBhR3NfSUhBZzFrOVRMbnRVdWJrUmN0Q2RhVHNCU2ltR1h3LWJDWGlBZXpsblZoYm5OR2RfVXV3RHV3?oc=5",
+          "sources": [
+            {
+              "name": "중앙일보",
+              "group": "joongang.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yUmRIV2RFOHA4emd4alBNVlpVRlBhR3NfSUhBZzFrOVRMbnRVdWJrUmN0Q2RhVHNCU2ltR1h3LWJDWGlBZXpsblZoYm5OR2RfVXV3RHV3?oc=5",
+              "published_at": "2026-12-20T15:01:00Z",
+              "headline": "스크린골프서 날았다, 홍현지 10억 주인공"
+            },
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xajhnaXZLOWFpT2l1TTVhU0FsZnZSUktPa1BvUm5PVVd1dG9fUjdxQ18zanVvN2tZU2dRX2Z6T3ZXdE14Z1JoMjk1bUNmVGc5dTdCOURPM0hyS1NhMVd0U1pnNGNTYkFyR3lIVms0U2FnSVB30gFmQVVfeXFMTzlLN2dybUN6WmVqZzFGUklnSURrSENfbzEzc0ZncG1tbjNSN01NVWdaeGNQZ21PSUl0bmZzdVZXSzB0bWdCYlNUV29NemRKVHlqc2RlNnpkbVZGM05FVGVpZWhmMDVn?oc=5",
+              "published_at": "2026-12-20T12:10:00Z",
+              "headline": "임성재도, 황유민도 아니었다…홍현지, 우승 상금 10억 원 2026 골프존 차이나 오픈 정상에"
+            },
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xNEpEQ0pPUk5VbGozMXJMSU1fTWZYbmhLNkVNSjdrdGhUMFdQSHFlR0FTenAxdGJWdlFKTmphTXRja0NLRUI3aEtqaHUxeUI2TXlJQ0xtdy1NUQ?oc=5",
+              "published_at": "2026-12-20T11:35:53Z",
+              "headline": "홍현지 '스크린 챔피언'…골프존 차이나 첫 정상"
+            },
+            {
+              "name": "스타뉴스",
+              "group": "starnewskorea.com",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VMDVMdmxKT3c4Ync3bXZwQ0dDN2F4dzVPLXNWS2tEMzFIRkoyRVB3UDNaYlBKNlZLaW50a3V3OEE4VWh2b3Jwd2duNmVJUWo5Unc2VmNZb2R2ZUJvdHo5blBNcFRnOEFsY1NpZlhYancxSkdLeFE?oc=5",
+              "published_at": "2026-12-20T10:59:05Z",
+              "headline": "홍현지, 골프존 차이나 오픈 우승·대회 첫 한국인 정상...2위 이진경"
+            },
+            {
+              "name": "국민일보",
+              "group": "kmib.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KMWd3Ujc2SHpCNFE3aTRPaFMtMjJrZ1VQR01zX3hQQnctSEUxZXMydVhqRnpvbjlCUEJEcld0V0hSTVdyZEdRUW5yVEZPOG1hMlZPa2ZGWWo?oc=5",
+              "published_at": "2026-12-20T10:23:43Z",
+              "headline": "‘스크린 여제’홍현지, ‘2026 골프존 차이나 오픈’ 정상 등극…상금 10억 원 획득"
+            }
+          ]
+        }
+      },
+      "source_groups": 5,
+      "daily_sources": [
+        0,
+        0,
+        5
+      ],
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 14
     },
     {
       "topic": {
@@ -889,11 +1184,11 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 11
+      "rank": 15
     },
     {
       "topic": {
@@ -961,11 +1256,11 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 12
+      "rank": 16
     },
     {
       "topic": {
@@ -1033,271 +1328,76 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 13
-    },
-    {
-      "topic": {
-        "id": "a67dee0541b82e8a35ed",
-        "category": "스포츠",
-        "title": "‘보석 같은 패스’ 이강인, 아틀레티코 이적후 첫 멀티 도움",
-        "summary": "‘보석 같은 패스’ 이강인, 아틀레티코 이적후 첫 멀티 도움",
-        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 69시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘‘보석 같은 패스’ 이강인, 아틀레티코 이적후 첫 멀티 도움’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "동아일보",
-        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11aThrVzdTMWJ1WDFTeHUwYkRKeDBDSm9XNWUzaGJXQTRESnJoV1pJazhOcHIwX3Q1UktlTFZpcVFYQ2ZzYmQzbnFvU1h6U2drYWpxd1NBMzVScTRBNkM5V3pueF9mS0hkR0xqeWlhRlpDc0wx0gFmQVVfeXFMTzVOX3FqZUJ1V2FUeldXcXJBOXdXeHN0YTFudUNVMnJVVnNQRnhmdWFoSTRpaFJvWWZxZDU4YV9YZHhSZ0E2TjFhaldkZ0h1cEd5cWdmSHpjVFZRUURlTTVIaGtwaXFB?oc=5",
-        "published_at": "2026-12-17T19:30:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 6,
-          "span_hours": 69.6,
-          "first_report_at": "2026-12-17T19:30:00Z",
-          "last_report_at": "2026-12-20T17:07:15Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11aThrVzdTMWJ1WDFTeHUwYkRKeDBDSm9XNWUzaGJXQTRESnJoV1pJazhOcHIwX3Q1UktlTFZpcVFYQ2ZzYmQzbnFvU1h6U2drYWpxd1NBMzVScTRBNkM5V3pueF9mS0hkR0xqeWlhRlpDc0wx0gFmQVVfeXFMTzVOX3FqZUJ1V2FUeldXcXJBOXdXeHN0YTFudUNVMnJVVnNQRnhmdWFoSTRpaFJvWWZxZDU4YV9YZHhSZ0E2TjFhaldkZ0h1cEd5cWdmSHpjVFZRUURlTTVIaGtwaXFB?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sZ3BhWkxQZGZVUHNxU0YycXRhdUh2TFBKWDlEVUFyQ01pVUVrOFYxU2RSd18zV2F0NGpFWjg5TDZlRXhZM0FTOFJ1OW5qdV9YVzFLUGU3SFZNS3FIdU9wX1phYUxfRFBQREHSAW9BVV95cUxNbGs5bnZhWDhpcTJaSS14dXFZZS1icVlpMGl4RVlYMHJ3MHBSS1A1VVpzbU5Ub1BfR1ZfaDdUZGd0N0NTRjEwcUtTY1pQMGF3WlowSnhXQjR0clo5ZFlkaThHblE3QWN3VFRBcVhzcmM?oc=5",
-          "sources": [
-            {
-              "name": "스타뉴스",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmMDlvZ19jQnJzekdGbktrbWtEalVwaXpOZm9aUHB5TDRsYTN6OXhXR0xkVFc1cnRfcjlud2F6TEVVV3gtZ3RMalRNX0g2YS04RXgxQ09LSS1RY3JJLV9ZN1ctMkprQ2FVQjZtenJpRWVDUVNEamc?oc=5",
-              "published_at": "2026-12-20T17:07:15Z",
-              "headline": "'키패스 3회+유효슈팅 0개' 이강인 또 공격포인트 실패→69분 '칼교체'... 아틀레티코는 2-0 완승"
-            },
-            {
-              "name": "www.xportsnews.com",
-              "group": "xportsnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMlFGMk03c0puclBUR0xpdG1vTGxFQ1ZmZjlVLWtEakMxajBhdW55a0hlOHVpMWFFMHNhWTJJWmpYU2NhdXRkaDFwWGF5Y1lPTzFDMg?oc=5",
-              "published_at": "2026-12-19T10:14:49Z",
-              "headline": "[오피셜] 행운의 공식발표! '이강인 3골' 몰아치기 찬스 잡았다…아틀레티코, 국왕컵 16강서 3부리그 팀과 격돌"
-            },
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPTHltTHhvSzR3TlRLYU11SWJ2SGVPcnRJVTdTN1I2S0pwRnRsRWRIcjZlREVWVmo0N0dLX2ZzMHA5MXRkUGlHMVFxTHVYeUVVbW1NdXB3Wkk4VjQ1dU4yeGpRczdrZw?oc=5",
-              "published_at": "2026-12-17T20:30:00Z",
-              "headline": "`이강인 아틀레티코 입단 동기 안 풀린다`…5-0 대승에도 부상 악재 `교체 요청하며 떠났다`"
-            },
-            {
-              "name": "동아일보",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11aThrVzdTMWJ1WDFTeHUwYkRKeDBDSm9XNWUzaGJXQTRESnJoV1pJazhOcHIwX3Q1UktlTFZpcVFYQ2ZzYmQzbnFvU1h6U2drYWpxd1NBMzVScTRBNkM5V3pueF9mS0hkR0xqeWlhRlpDc0wx0gFmQVVfeXFMTzVOX3FqZUJ1V2FUeldXcXJBOXdXeHN0YTFudUNVMnJVVnNQRnhmdWFoSTRpaFJvWWZxZDU4YV9YZHhSZ0E2TjFhaldkZ0h1cEd5cWdmSHpjVFZRUURlTTVIaGtwaXFB?oc=5",
-              "published_at": "2026-12-17T19:30:00Z",
-              "headline": "‘보석 같은 패스’ 이강인, 아틀레티코 이적후 첫 멀티 도움"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        3,
-        1,
-        1
-      ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 14
-    },
-    {
-      "topic": {
-        "id": "ef9dd33929e7a71bd127",
-        "category": "스포츠",
-        "title": "마지막 홀 버디로 10억원 품었다…'2인자' 홍현지, 여왕 꺾고 골프존 차이나 오픈 우승",
-        "summary": "마지막 홀 버디로 10억원 품었다…'2인자' 홍현지, 여왕 꺾고 골프존 차이나 오픈 우승",
-        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 60시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘마지막 홀 버디로 10억원 품었다…'2인자' 홍현지, 여왕 꺾고 골프존 차이나 오픈 우승’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "이데일리",
-        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONmNOU1F6YjZla1lXaGtKSDZqZjdISmUtOUhNd09EN2JRdF9EOTc0NnhMOHVpX256Y2szMURGVVUxY0JNRlBFLTBmckVoWTVjT0tKTmItRWREUnVtZDlIbGhheFEwLVdvdGtEbDN5VlIxWG8tX0tkbUlUSGxTa21UOA?oc=5",
-        "published_at": "2026-12-20T13:09:57Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 6,
-          "span_hours": 60.7,
-          "first_report_at": "2026-12-18T01:47:15Z",
-          "last_report_at": "2026-12-20T14:28:28Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUGtlR1RHMW90V2ptY1JtY05XZE91cGFZX21vMEZFa04yM01admJ6WExwU1JySDNaQ3J2and5ZEpUWnlFS0NtTHhtajlJS2o1MVhVV1kxMkZVbmZXVDg0cXVaQ2l1ck5PMG1tczVTajk0cGhjV205WWFnUlNKOVJWVA?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FSHJQeU0wSHJxNFBnc2sxMERUY1hZd29NbGVOMndBcE9QT2FxUEFlLUF6YVpIcG90WUktcmtCc2lvRFdKbHc?oc=5",
-          "sources": [
-            {
-              "name": "매일경제",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FSHJQeU0wSHJxNFBnc2sxMERUY1hZd29NbGVOMndBcE9QT2FxUEFlLUF6YVpIcG90WUktcmtCc2lvRFdKbHc?oc=5",
-              "published_at": "2026-12-20T14:28:28Z",
-              "headline": "18번홀 버디로 10억원 거머쥐었다…홍현지, 골프존 차이나 오픈 정상"
-            },
-            {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONmNOU1F6YjZla1lXaGtKSDZqZjdISmUtOUhNd09EN2JRdF9EOTc0NnhMOHVpX256Y2szMURGVVUxY0JNRlBFLTBmckVoWTVjT0tKTmItRWREUnVtZDlIbGhheFEwLVdvdGtEbDN5VlIxWG8tX0tkbUlUSGxTa21UOA?oc=5",
-              "published_at": "2026-12-20T13:09:57Z",
-              "headline": "마지막 홀 버디로 10억원 품었다…'2인자' 홍현지, 여왕 꺾고 골프존 차이나 오픈 우승"
-            },
-            {
-              "name": "서울신문",
-              "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sc2JveHZBRUtoRVNaeW9pXzdYV1BvaDdFOTlaTHVseEJKTktGSGNkel85NlpDTDhJaDhTaERMR3dmc00wTlRlaTRqMDVnRnpzUDhOOHliby1nMjZYUWhneHZPbnZEZlg3TlRVNVJvMDVIOFU?oc=5",
-              "published_at": "2026-12-20T09:43:36Z",
-              "headline": "이번 시즌 KLPGA투어에서 2억원 번 홍현지, 스크린 골프대회 골프존 차이나 오픈 우승으로 단번에 10억원 벌었다"
-            },
-            {
-              "name": "중앙일보",
-              "group": "joongang.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHeTNzcDJkc29ITk9IcjloNWZibnR1UDl0bmdmX29wTU1BUmZkbDRkX1p3dmtGVUR4aVpnZ1JGS1EtdmNQdlB4WUt2TWFBMndXdnBRMEpn?oc=5",
-              "published_at": "2026-12-20T08:54:16Z",
-              "headline": "배용준, 물에 빠진 10억원...홍현지 골프존 차이나오픈 우승"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        1,
-        0,
-        4
-      ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 15
-    },
-    {
-      "topic": {
-        "id": "dc3a6ff2f0bfb65fa2aa",
-        "category": "문화·예술",
-        "title": "랩하는 '건국 아버지'에 객석 들썩…뮤지컬 '해밀턴' [객석에서]",
-        "summary": "랩하는 '건국 아버지'에 객석 들썩…뮤지컬 '해밀턴' [객석에서]",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 45시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘랩하는 '건국 아버지'에 객석 들썩…뮤지컬 '해밀턴' [객석에서]’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
-        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-        "source": "뉴시스",
-        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XYno4b2RIUE1fNXlGR0s3ckR5V3VveldZTHEzSUxvbEdXWFNGcWtobnltYTdYNGNSVHV4ZVFCVHh6bHFXUkNpc19JeDZHbERwN1pFRkhWME9sUTBUX1phcNIBeEFVX3lxTFBzUFE2QlRXSmJLdzhsLUxmMFlaWUNzM2ROcF9VRzlxemotMGwxTkRuckgzMlNKcVoyTG4xQ1FGaUtwbjFqc2JzcHlVY2RSNDdNU19IVmFWVXYxSDFpQ0FTbERLTUJXbENxVlBPaFZ6YmtfNnRLMzlWUQ?oc=5",
-        "published_at": "2026-12-18T23:00:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 5,
-          "span_hours": 45.7,
-          "first_report_at": "2026-12-18T17:50:51Z",
-          "last_report_at": "2026-12-20T15:32:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11M3Z0SGp6STl3bC1EVlI1Y183Sll6QnQ3TUFuNEdUbFNBeWRUcWJZakExdkl2UVN3UFU2cWpoQ3c2MGRsTVdVdHd1Q1Vvb1M5MVBpdGtvYnRKQnVld1RnNGdnNHZDUXFKT0xaTXUtaWdTZw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5",
-          "sources": [
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5",
-              "published_at": "2026-12-20T15:32:00Z",
-              "headline": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'"
-            },
-            {
-              "name": "서울신문",
-              "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UZXZXRGVCMVF0MFpISVVLM2tYVEpXR3V5N3pZalMycnJjMlJUM3dGQTJVdU1YdERqRnV2Z3NsbWxZY2huLWoxVkg2OHo2RjdfYUNXTXlrbjdOb202bzdfWl9lSFEtRDZmZi1Ram9fOGtCMDhQNVpYWkNObw?oc=5",
-              "published_at": "2026-12-20T03:11:35Z",
-              "headline": "“따라라랏따~” 극장 밖으로 이어진 음악의 힘…뮤지컬 ‘해밀턴’ 한국 초연"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XYno4b2RIUE1fNXlGR0s3ckR5V3VveldZTHEzSUxvbEdXWFNGcWtobnltYTdYNGNSVHV4ZVFCVHh6bHFXUkNpc19JeDZHbERwN1pFRkhWME9sUTBUX1phcNIBeEFVX3lxTFBzUFE2QlRXSmJLdzhsLUxmMFlaWUNzM2ROcF9VRzlxemotMGwxTkRuckgzMlNKcVoyTG4xQ1FGaUtwbjFqc2JzcHlVY2RSNDdNU19IVmFWVXYxSDFpQ0FTbERLTUJXbENxVlBPaFZ6YmtfNnRLMzlWUQ?oc=5",
-              "published_at": "2026-12-18T23:00:00Z",
-              "headline": "랩하는 '건국 아버지'에 객석 들썩…뮤지컬 '해밀턴' [객석에서]"
-            },
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11M3Z0SGp6STl3bC1EVlI1Y183Sll6QnQ3TUFuNEdUbFNBeWRUcWJZakExdkl2UVN3UFU2cWpoQ3c2MGRsTVdVdHd1Q1Vvb1M5MVBpdGtvYnRKQnVld1RnNGdnNHZDUXFKT0xaTXUtaWdTZw?oc=5",
-              "published_at": "2026-12-18T17:50:51Z",
-              "headline": "46곡에서 거를 노래가 하나도 없다…뮤지컬 '해밀턴' [리뷰]"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        0,
-        2,
-        2
-      ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 16
-    },
-    {
-      "topic": {
-        "id": "9e8ba09d1c9360d31f82",
-        "category": "연예",
-        "title": "김상환 헌재소장, 청소년들과 토크콘서트",
-        "summary": "김상환 헌재소장, 청소년들과 토크콘서트",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 32시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘김상환 헌재소장, 청소년들과 토크콘서트’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "뉴스1",
-        "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IZGMxMjgwcEFiMnJuZzd4dFg2T2tmRjBpNm9LNEVNOUxmQllUbDRqZ3FQWGxUUmtWVW1zYzRsdGw3VFN4cnNFanJoOA?oc=5",
-        "published_at": "2026-12-19T02:12:40Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 32.2,
-          "first_report_at": "2026-12-17T21:00:06Z",
-          "last_report_at": "2026-12-19T05:13:52Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSUzVVWEozYlg3NjA0czN3alJDdEtyY2kxUXZqOEUzeXhuMWJhRlU5cnRGS09ndXUtSXFpRlRLaDkxSEJsVHVnd1hObGhnYlJiZ2NnanpkRFRMOTTSAWBBVV95cUxNZmJmWWY0ZlpKUXFKdXliRWR3RW51ZWdlX0Mxdl9LcGowdkstVkVESm5uU2cyVFozeU5MQjRWZk1LczdkaGVjNWNnRWcwaUFQUmZlM2pMVlRZa0ZpMHpsNVQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oS200MGFPazZTaUJGTkxEd2dieHBjZVJPaGkwWk5UOTZkUS1xWkJYQWo0RnlWSDNRSnNlWUliYWxCOG4wT216UnBJdGtRUkJzb3N2TVJDNVNVZw?oc=5",
-          "sources": [
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oS200MGFPazZTaUJGTkxEd2dieHBjZVJPaGkwWk5UOTZkUS1xWkJYQWo0RnlWSDNRSnNlWUliYWxCOG4wT216UnBJdGtRUkJzb3N2TVJDNVNVZw?oc=5",
-              "published_at": "2026-12-19T05:13:52Z",
-              "headline": "중·고생 100명 만난 김상환 헌재소장…헌법 토크콘서트 참석"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3MmdsaG03U1JYUXFkR2txaHFibXNJWDdmSVVKek9fN2ZfWWdPSG9RQjVpVXFuUlhtRUNSMk5BOGRBNkMyY0NVSGV4R2RtemFYTDVDb0lJSEJjVUhIekt0dg?oc=5",
-              "published_at": "2026-12-19T02:32:44Z",
-              "headline": "김상환 헌재소장 토크콘서트 인사말"
-            },
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IZGMxMjgwcEFiMnJuZzd4dFg2T2tmRjBpNm9LNEVNOUxmQllUbDRqZ3FQWGxUUmtWVW1zYzRsdGw3VFN4cnNFanJoOA?oc=5",
-              "published_at": "2026-12-19T02:12:40Z",
-              "headline": "김상환 헌재소장, 청소년들과 토크콘서트"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSUzVVWEozYlg3NjA0czN3alJDdEtyY2kxUXZqOEUzeXhuMWJhRlU5cnRGS09ndXUtSXFpRlRLaDkxSEJsVHVnd1hObGhnYlJiZ2NnanpkRFRMOTTSAWBBVV95cUxNZmJmWWY0ZlpKUXFKdXliRWR3RW51ZWdlX0Mxdl9LcGowdkstVkVESm5uU2cyVFozeU5MQjRWZk1LczdkaGVjNWNnRWcwaUFQUmZlM2pMVlRZa0ZpMHpsNVQ?oc=5",
-              "published_at": "2026-12-17T21:00:06Z",
-              "headline": "정근식·김상환, 서울 학생들과 '헌법 토크콘서트'"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        1,
-        3,
-        0
-      ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 17
+    },
+    {
+      "topic": {
+        "id": "d8a7965d721526ef30ed",
+        "category": "문화·예술",
+        "title": "오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료",
+        "summary": "오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 53시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "JTBC",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40XzBTM05lTFFDLS1aTXdnWS1UU3lhOUFUcGdvT0dmRXowSGtZalk5bHFTWEF6TUNPTHZfcHB2YjFSam50ZGJYUmVPNUxlLXdHM1ZtWQ?oc=5",
+        "published_at": "2026-12-18T11:15:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 6,
+          "span_hours": 53.1,
+          "first_report_at": "2026-12-18T05:15:16Z",
+          "last_report_at": "2026-12-20T10:20:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HRHlMMkc3cnF3XzBRMTJycnBsZlphdGd6YTBFNjNOUzhLUFFuVy1rNkYyY2xkR3RGdU15Q0F3dkcxMlpWTUxjZWVjbjZKUQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUU4OF9vTWNtNm9jRjZ2VVhheXYtd2dsaXoyTERtTmNrNE9VWl9xWXpIVkVHWnhUSE9fNnRRNDNqX091M3lJLWQtUDlnMWd3MGluWDFHOXIxY2doVjhjVjNyal81ZGprWmNWRGc5dFY4WlB6VXJnT3R5NFZFSkJvTzFkejY5S2taY3hCcmxXZXVtS0nSAacBQVVfeXFMTkxnekZmT21MclktU0o4OVZ2Z1oybXZaeEI4NDc4dVo2WEdYSzFKMHpRaTNIOVJnc1M2YjNuUEdjMG5JQWpNZUhlWVNIalM2aXNrSFp0dUQ0OUJWR1FSbjNrbmR6eEFBazIzb2xxeXR2LS1YQWRNci03ZHZZMC03aDNudUZYYWFqUGxYNlhuSUc1V3h0d0xCcEwwa0tDQ2EzSkpSamJETGs?oc=5",
+          "sources": [
+            {
+              "name": "Chosunbiz",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUU4OF9vTWNtNm9jRjZ2VVhheXYtd2dsaXoyTERtTmNrNE9VWl9xWXpIVkVHWnhUSE9fNnRRNDNqX091M3lJLWQtUDlnMWd3MGluWDFHOXIxY2doVjhjVjNyal81ZGprWmNWRGc5dFY4WlB6VXJnT3R5NFZFSkJvTzFkejY5S2taY3hCcmxXZXVtS0nSAacBQVVfeXFMTkxnekZmT21MclktU0o4OVZ2Z1oybXZaeEI4NDc4dVo2WEdYSzFKMHpRaTNIOVJnc1M2YjNuUEdjMG5JQWpNZUhlWVNIalM2aXNrSFp0dUQ0OUJWR1FSbjNrbmR6eEFBazIzb2xxeXR2LS1YQWRNci03ZHZZMC03aDNudUZYYWFqUGxYNlhuSUc1V3h0d0xCcEwwa0tDQ2EzSkpSamJETGs?oc=5",
+              "published_at": "2026-12-20T10:20:00Z",
+              "headline": "오마이걸 효정 맞아? 과감한 코르셋 의상 입고 뮤지컬 배우 변신"
+            },
+            {
+              "name": "JTBC",
+              "group": "jtbc.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40XzBTM05lTFFDLS1aTXdnWS1UU3lhOUFUcGdvT0dmRXowSGtZalk5bHFTWEF6TUNPTHZfcHB2YjFSam50ZGJYUmVPNUxlLXdHM1ZtWQ?oc=5",
+              "published_at": "2026-12-18T11:15:00Z",
+              "headline": "오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료"
+            },
+            {
+              "name": "SPOTV NEWS",
+              "group": "spotvnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMY1VrMTJaY1d5dURuSjFMQXh3OHg1d0Rza0w5RW9lM0VqRDM4Wl9uaVdiQk5taGNzQVFidGNFSEdLbDZCM1daWjU0T0Y3Z2hXenNqX3A2UGNpNEJFNTRqbWNoSHAwUnE4NW56YlBZeVY?oc=5",
+              "published_at": "2026-12-18T08:23:01Z",
+              "headline": "오마이걸 효정, '식스 더 뮤지컬' 첫 공연 성공적 마무리 \"노력 빛나는 순간\""
+            },
+            {
+              "name": "전자신문",
+              "group": "etnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HRHlMMkc3cnF3XzBRMTJycnBsZlphdGd6YTBFNjNOUzhLUFFuVy1rNkYyY2xkR3RGdU15Q0F3dkcxMlpWTUxjZWVjbjZKUQ?oc=5",
+              "published_at": "2026-12-18T05:15:16Z",
+              "headline": "오마이걸 효정, '식스 더 뮤지컬' 다섯 번째 왕비로 첫 무대"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        4,
+        0,
+        1
+      ],
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 18
     },
     {
       "topic": {
@@ -1358,11 +1458,11 @@
         3,
         1
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 18
+      "rank": 19
     },
     {
       "topic": {
@@ -1423,72 +1523,7 @@
         3,
         1
       ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 19
-    },
-    {
-      "topic": {
-        "id": "56687396e10a0cd06105",
-        "category": "경제·주식",
-        "title": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]",
-        "summary": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 17시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
-        "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
-        "source": "한국경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5",
-        "published_at": "2026-12-17T21:30:16Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 17.6,
-          "first_report_at": "2026-12-17T21:30:16Z",
-          "last_report_at": "2026-12-18T15:06:40Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tejcxeFlpRXl3a1FiRjZNUl85Y3dZMGtGRVJseWJkbHV1c1g0eVpFSmhBRkRkT2RFOW9IdG13QkxlcDU4cFhPYlNNbDFhWkw4ak82SjhzeW1ZWHNGeEdBbdIBeEFVX3lxTE5IdWlIY0tXS0pJYjBRamZvcUhaM1dMMFh5ajVWTXBHQ3dIdDdONVBuWV9RVFRQSTNLRmZoUlBVcGR3akVTWmxGd2htamhnbjZYckw5ZGY3aHd6ZWpzXzNCUDQyTW5ReFRqdVR1QTdjVG1sMjkzWVhsVw?oc=5",
-          "sources": [
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tejcxeFlpRXl3a1FiRjZNUl85Y3dZMGtGRVJseWJkbHV1c1g0eVpFSmhBRkRkT2RFOW9IdG13QkxlcDU4cFhPYlNNbDFhWkw4ak82SjhzeW1ZWHNGeEdBbdIBeEFVX3lxTE5IdWlIY0tXS0pJYjBRamZvcUhaM1dMMFh5ajVWTXBHQ3dIdDdONVBuWV9RVFRQSTNLRmZoUlBVcGR3akVTWmxGd2htamhnbjZYckw5ZGY3aHd6ZWpzXzNCUDQyTW5ReFRqdVR1QTdjVG1sMjkzWVhsVw?oc=5",
-              "published_at": "2026-12-18T15:06:40Z",
-              "headline": "뉴욕증시, AI·반도체주 약세 속 혼조 출발…마이크론 실적 전망에 실망"
-            },
-            {
-              "name": "YTN",
-              "group": "ytn.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QeHMzOHUzbFhwN1c1LS1senpSOW5iemdrdmJWX1hDam5ZVXpmMHhya2dlaEdiSUxvVXhwQTlUZXZyTDdKTzZMWkRCYWZsS1dEX0JOcXpvVjhPMG5tUGc?oc=5",
-              "published_at": "2026-12-18T00:01:00Z",
-              "headline": "밤사이 뉴욕 증시 일제히 상승...마이크론 '최대 실적'"
-            },
-            {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
-              "published_at": "2026-12-17T23:39:57Z",
-              "headline": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'"
-            },
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5",
-              "published_at": "2026-12-17T21:30:16Z",
-              "headline": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        4,
-        0,
-        0
-      ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1550,10 +1585,10 @@
       "source_groups": 4,
       "daily_sources": [
         4,
-        1,
+        0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1618,141 +1653,11 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 22
-    },
-    {
-      "topic": {
-        "id": "b624124dd77ae17d1440",
-        "category": "문화·예술",
-        "title": "조승우, 공연 취소 직접 밝혔다..\"저질스러운 면역력 탓\" [요정재형]",
-        "summary": "조승우, 공연 취소 직접 밝혔다..\"저질스러운 면역력 탓\" [요정재형]",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 6시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘조승우, 공연 취소 직접 밝혔다..\"저질스러운 면역력 탓\" [요정재형]’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
-        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-        "source": "스타뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kSzhIQ2tKeFhCak1USkVnYXRISjlxRWIxbS1BbjFLaS1XdnhXT0s5Z1R1aTNLNzlGZmNuWnBNanpGMUFveV9URDJZNi1PYjFEVWNTSm8yTGdpN0M1cmR2blR4OHFIdzRwNGNmOVhHUWpEU1k?oc=5",
-        "published_at": "2026-12-20T14:50:12Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 6.0,
-          "first_report_at": "2026-12-20T08:51:33Z",
-          "last_report_at": "2026-12-20T14:50:12Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON0wtZ3ktaFdmZlU5TkM5RFVjLWlSa3ZzbGJVUXpranRHTlFJV1Qtc2M1bVZEYjdaRWVaNC1PeVV1eWpMZnRNcUtoSDgzWFRkSENzaUVHUE1RQTFYWlppYUlqUkJwMnBEY1R6bmZKdEpPdWVqOVpNSWp2MG5vdFVLb0dfNkY?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kSzhIQ2tKeFhCak1USkVnYXRISjlxRWIxbS1BbjFLaS1XdnhXT0s5Z1R1aTNLNzlGZmNuWnBNanpGMUFveV9URDJZNi1PYjFEVWNTSm8yTGdpN0M1cmR2blR4OHFIdzRwNGNmOVhHUWpEU1k?oc=5",
-          "sources": [
-            {
-              "name": "스타뉴스",
-              "group": "starnewskorea.com",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kSzhIQ2tKeFhCak1USkVnYXRISjlxRWIxbS1BbjFLaS1XdnhXT0s5Z1R1aTNLNzlGZmNuWnBNanpGMUFveV9URDJZNi1PYjFEVWNTSm8yTGdpN0M1cmR2blR4OHFIdzRwNGNmOVhHUWpEU1k?oc=5",
-              "published_at": "2026-12-20T14:50:12Z",
-              "headline": "조승우, 공연 취소 직접 밝혔다..\"저질스러운 면역력 탓\" [요정재형]"
-            },
-            {
-              "name": "JTBC",
-              "group": "jtbc.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SSXpwcFY1Q01Qc2RJRTZnU3hxUERYZEdpd25CUmZqWjhuOEVpOG5oWFZLQmdUbnFwa2JZS25sZk9NZEFUZFlKTHZsNG9RM1FiaFZXQg?oc=5",
-              "published_at": "2026-12-20T11:39:00Z",
-              "headline": "조승우, 공연 취소 이유 직접 밝혔다 “저질 면역력 때문”"
-            },
-            {
-              "name": "SPOTV NEWS",
-              "group": "spotvnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YZU9HX09xOWloZU02Z0JMb3A4SzEtOUVfOFBSZlVfajBZbTRNQ01waC1uaWxydWl2bmNOWmREUWxlbHFmbWNibFNuUXdsNzdUcWE4eE1ldzNuU25FTnVJOFh4MjVpMTZYb192dnNfX1Y?oc=5",
-              "published_at": "2026-12-20T11:01:33Z",
-              "headline": "조승우, 감기로 뮤지컬 불참 \"내 저질 면역력 때문, 너무 죄송\"('요정재형')"
-            },
-            {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON0wtZ3ktaFdmZlU5TkM5RFVjLWlSa3ZzbGJVUXpranRHTlFJV1Qtc2M1bVZEYjdaRWVaNC1PeVV1eWpMZnRNcUtoSDgzWFRkSENzaUVHUE1RQTFYWlppYUlqUkJwMnBEY1R6bmZKdEpPdWVqOVpNSWp2MG5vdFVLb0dfNkY?oc=5",
-              "published_at": "2026-12-20T08:51:33Z",
-              "headline": "조승우, 건강 문제로 공연 취소한 안타까운 속사정 \"저질스러운 면역력 탓\""
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        0,
-        0,
-        4
-      ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 23
-    },
-    {
-      "topic": {
-        "id": "d8a7965d721526ef30ed",
-        "category": "문화·예술",
-        "title": "오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료",
-        "summary": "오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 6시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
-        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-        "source": "JTBC",
-        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40XzBTM05lTFFDLS1aTXdnWS1UU3lhOUFUcGdvT0dmRXowSGtZalk5bHFTWEF6TUNPTHZfcHB2YjFSam50ZGJYUmVPNUxlLXdHM1ZtWQ?oc=5",
-        "published_at": "2026-12-18T11:15:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 5,
-          "span_hours": 6.0,
-          "first_report_at": "2026-12-18T05:15:16Z",
-          "last_report_at": "2026-12-18T11:15:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HRHlMMkc3cnF3XzBRMTJycnBsZlphdGd6YTBFNjNOUzhLUFFuVy1rNkYyY2xkR3RGdU15Q0F3dkcxMlpWTUxjZWVjbjZKUQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40XzBTM05lTFFDLS1aTXdnWS1UU3lhOUFUcGdvT0dmRXowSGtZalk5bHFTWEF6TUNPTHZfcHB2YjFSam50ZGJYUmVPNUxlLXdHM1ZtWQ?oc=5",
-          "sources": [
-            {
-              "name": "JTBC",
-              "group": "jtbc.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40XzBTM05lTFFDLS1aTXdnWS1UU3lhOUFUcGdvT0dmRXowSGtZalk5bHFTWEF6TUNPTHZfcHB2YjFSam50ZGJYUmVPNUxlLXdHM1ZtWQ?oc=5",
-              "published_at": "2026-12-18T11:15:00Z",
-              "headline": "오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkNObXdZT09SaVVvMWhHVWlSenBBc0Q5N3h3Z2Rhamkxd0NESGItWWRtalVvMGt4OGJWbDBXNzF5Y04xd1hwalJuTXlfaWxWX3RnbGpMTTZ5cDl4TkdYbjdIcXdoNmRfQmdhZldVbVI4QkxMdThCNzJzMENkQXBOajI0QTJSVTlCY2c?oc=5",
-              "published_at": "2026-12-18T09:36:00Z",
-              "headline": "왕비로 변신한 '캔디리더'…오마이걸 효정, '식스 더 뮤지컬' 첫 공연 성료"
-            },
-            {
-              "name": "SPOTV NEWS",
-              "group": "spotvnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMY1VrMTJaY1d5dURuSjFMQXh3OHg1d0Rza0w5RW9lM0VqRDM4Wl9uaVdiQk5taGNzQVFidGNFSEdLbDZCM1daWjU0T0Y3Z2hXenNqX3A2UGNpNEJFNTRqbWNoSHAwUnE4NW56YlBZeVY?oc=5",
-              "published_at": "2026-12-18T08:23:01Z",
-              "headline": "오마이걸 효정, '식스 더 뮤지컬' 첫 공연 성공적 마무리 \"노력 빛나는 순간\""
-            },
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HRHlMMkc3cnF3XzBRMTJycnBsZlphdGd6YTBFNjNOUzhLUFFuVy1rNkYyY2xkR3RGdU15Q0F3dkcxMlpWTUxjZWVjbjZKUQ?oc=5",
-              "published_at": "2026-12-18T05:15:16Z",
-              "headline": "오마이걸 효정, '식스 더 뮤지컬' 다섯 번째 왕비로 첫 무대"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        4,
-        0,
-        0
-      ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 24
     },
     {
       "topic": {
@@ -1813,76 +1718,11 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 25
-    },
-    {
-      "topic": {
-        "id": "7f897484c8b7121f31dc",
-        "category": "연예",
-        "title": "KBS 35기 공채 코미디언, 20일 ‘개그콘서트’서 첫 무대",
-        "summary": "KBS 35기 공채 코미디언, 20일 ‘개그콘서트’서 첫 무대",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘KBS 35기 공채 코미디언, 20일 ‘개그콘서트’서 첫 무대’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "JTBC",
-        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83aDg3Y2V6LTAtZFEyU3VJbGZnQmt0dmR2aGVfNEg4bTMzdUZnUTVhby1OeVVmV29vcmROaVowakdET2hVU0ZQandMSThQb092Q3BBSQ?oc=5",
-        "published_at": "2026-12-17T23:19:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 3.9,
-          "first_report_at": "2026-12-17T21:02:00Z",
-          "last_report_at": "2026-12-18T00:58:44Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FQml4M2hiUGpGYndnYVZZSUUzQVIyaTJlS1dES3c0OHVvNm5wN3JuYlYxaFlmQWRrd0NMN1JfQmhXVnFJcHFjWmtkcGV5eUNzQVVENGppT1lORHk5SEHSAWNBVV95cUxPSzZ6YWEtTVBUOE5CQWpmLU8wUGxEenE3Z3ktNHdQY01OU1NlNkQ2dkZfZ2xvNU9ybFBvNHEtcUtvQ3lHWVlENFRGNWhPQzhEQzNhN2tTRzVjQkVvWURobmVXN1k?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hQUlNcUhHZDd6RzBsWGZUR21Uc0VTR3VCZXZ0S0VoNmJtbWF6TjhGdVlFR21mbDhheVJ4V3hQSzkxeU9ydm45aTRaUGkzQQ?oc=5",
-          "sources": [
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hQUlNcUhHZDd6RzBsWGZUR21Uc0VTR3VCZXZ0S0VoNmJtbWF6TjhGdVlFR21mbDhheVJ4V3hQSzkxeU9ydm45aTRaUGkzQQ?oc=5",
-              "published_at": "2026-12-18T00:58:44Z",
-              "headline": "KBS 35기 15인, '개그콘서트' 신고식 치른다"
-            },
-            {
-              "name": "JTBC",
-              "group": "jtbc.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83aDg3Y2V6LTAtZFEyU3VJbGZnQmt0dmR2aGVfNEg4bTMzdUZnUTVhby1OeVVmV29vcmROaVowakdET2hVU0ZQandMSThQb092Q3BBSQ?oc=5",
-              "published_at": "2026-12-17T23:19:00Z",
-              "headline": "KBS 35기 공채 코미디언, 20일 ‘개그콘서트’서 첫 무대"
-            },
-            {
-              "name": "KBS 뉴스",
-              "group": "kbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41WTQyeXN5b0J0LXppVUdYeXZYMjZKTktVWW9tVGRfWWQ0d3lFdnR5THRmc2p5OFJnNnQxTWsxWVJlOWRlSFJlN19YOHlwRDJaS3RMQXZjQ09EZGs?oc=5",
-              "published_at": "2026-12-17T21:49:00Z",
-              "headline": "[잇슈 컬처] KBS 신입 코미디언들, ‘개그콘서트’서 첫인사"
-            },
-            {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FQml4M2hiUGpGYndnYVZZSUUzQVIyaTJlS1dES3c0OHVvNm5wN3JuYlYxaFlmQWRrd0NMN1JfQmhXVnFJcHFjWmtkcGV5eUNzQVVENGppT1lORHk5SEHSAWNBVV95cUxPSzZ6YWEtTVBUOE5CQWpmLU8wUGxEenE3Z3ktNHdQY01OU1NlNkQ2dkZfZ2xvNU9ybFBvNHEtcUtvQ3lHWVlENFRGNWhPQzhEQzNhN2tTRzVjQkVvWURobmVXN1k?oc=5",
-              "published_at": "2026-12-17T21:02:00Z",
-              "headline": "KBS 35기 공채 코미디언 15명 선발···‘개그콘서트’ 새 얼굴 뜬다"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        4,
-        0,
-        0
-      ],
-      "tracking_hours": 43.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 26
+      "rank": 23
     },
     {
       "topic": {
@@ -1943,11 +1783,69 @@
         0,
         0
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 27
+      "rank": 24
+    },
+    {
+      "topic": {
+        "id": "f67c30c7625e095f68cb",
+        "category": "스포츠",
+        "title": "‘임시’ 뗀 모레노호, 변화 대신 안정…“캡틴은 여전히 손흥민”",
+        "summary": "‘임시’ 뗀 모레노호, 변화 대신 안정…“캡틴은 여전히 손흥민”",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 65시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘‘임시’ 뗀 모레노호, 변화 대신 안정…“캡틴은 여전히 손흥민”’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "스포츠경향",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IUTE5akFxV1dIY09lSlAwOU80NHluQU1IYjBuZG5FZEMzVHpzSktENXZiSDF4cDBYLWZOTTVMa05zRHRYTUlEX0g5d1NSLVg1dVJBNnRwOTExMmZ0bnfSAWNBVV95cUxNaFdNR05KZ1VkRXMydzN6Q0FUTlVLRXdRakM2ZzY3TW5IVzlUT1dXUHVNS1hwdmw0N1htMWNNYUR5RTlFeVVHR2hWaUZNVVVLdDJWZjE4QWZMbFdxWUNjVnotMVU?oc=5",
+        "published_at": "2026-12-18T03:47:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 65.4,
+          "first_report_at": "2026-12-18T03:47:00Z",
+          "last_report_at": "2026-12-20T21:10:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IUTE5akFxV1dIY09lSlAwOU80NHluQU1IYjBuZG5FZEMzVHpzSktENXZiSDF4cDBYLWZOTTVMa05zRHRYTUlEX0g5d1NSLVg1dVJBNnRwOTExMmZ0bnfSAWNBVV95cUxNaFdNR05KZ1VkRXMydzN6Q0FUTlVLRXdRakM2ZzY3TW5IVzlUT1dXUHVNS1hwdmw0N1htMWNNYUR5RTlFeVVHR2hWaUZNVVVLdDJWZjE4QWZMbFdxWUNjVnotMVU?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yWUpSR2NTdmFISld3NVBHS0N5T25YbHV4TmN1T3V4X1dpZm5fdV9Va3Rqc2VlUmUzZWl1U2FZc2pqSEttRUFPa29VU2ktSGNqQmJPbw?oc=5",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yWUpSR2NTdmFISld3NVBHS0N5T25YbHV4TmN1T3V4X1dpZm5fdV9Va3Rqc2VlUmUzZWl1U2FZc2pqSEttRUFPa29VU2ktSGNqQmJPbw?oc=5",
+              "published_at": "2026-12-20T21:10:00Z",
+              "headline": "손흥민 주장 체제 계속…모레노호, 세대교체보다 '안정과 경쟁'"
+            },
+            {
+              "name": "국민일보",
+              "group": "kmib.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKUkM1S054QjdFemt5NkRVWkR3T203bEROZkg2S1RNdU1sTzJVTEo3TzZyWjNod1ZtUDVucjdzdXpsY285Mlo4enlRX18wdzVLVGRYbzE2TXc?oc=5",
+              "published_at": "2026-12-18T07:31:02Z",
+              "headline": "닻 올린 모레노호⋯\"주장 손흥민과 아시안컵 우승 조준\""
+            },
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IUTE5akFxV1dIY09lSlAwOU80NHluQU1IYjBuZG5FZEMzVHpzSktENXZiSDF4cDBYLWZOTTVMa05zRHRYTUlEX0g5d1NSLVg1dVJBNnRwOTExMmZ0bnfSAWNBVV95cUxNaFdNR05KZ1VkRXMydzN6Q0FUTlVLRXdRakM2ZzY3TW5IVzlUT1dXUHVNS1hwdmw0N1htMWNNYUR5RTlFeVVHR2hWaUZNVVVLdDJWZjE4QWZMbFdxWUNjVnotMVU?oc=5",
+              "published_at": "2026-12-18T03:47:00Z",
+              "headline": "‘임시’ 뗀 모레노호, 변화 대신 안정…“캡틴은 여전히 손흥민”"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        2,
+        0,
+        1
+      ],
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 25
     },
     {
       "topic": {
@@ -1997,15 +1895,15 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        2,
+        3,
         2,
         1
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 28
+      "rank": 26
     },
     {
       "topic": {
@@ -2059,11 +1957,11 @@
         0,
         1
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 29
+      "rank": 27
     },
     {
       "topic": {
@@ -2117,7 +2015,123 @@
         1,
         2
       ],
-      "tracking_hours": 43.3,
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 28
+    },
+    {
+      "topic": {
+        "id": "4d3ad19cd8ed738200e8",
+        "category": "문화·예술",
+        "title": "BTS 공연에 싱가포르 들썩…현지 경제효과는",
+        "summary": "BTS 공연에 싱가포르 들썩…현지 경제효과는",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 23시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘BTS 공연에 싱가포르 들썩…현지 경제효과는’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "이데일리",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFFoZkhmSzlrNVREc2UyRVBRai1NWF9GZGhHRElDcHFzWGxySm9RWU9vOGpNOXVObVk0bFZEaXA1MVRwZkV4aFJ3WUlobGhzMXZHcnhzRnduTnU3aHdZb1Q2XzVGeVFQcFF5TllNVGlQeENQQnJCWWM1ZTR4TUdKUA?oc=5",
+        "published_at": "2026-12-18T00:48:01Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 23.2,
+          "first_report_at": "2026-12-17T21:50:00Z",
+          "last_report_at": "2026-12-18T21:00:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YX1VuMWVRMDAwdG9Cakl5UzhmTnJZTkdDVDFxZUZ2QWxhNGY2T0V4a29tdlN5ZmxEeG1qS0ZDS0x3VkZKclRjYlZVYl9ZZ1NWSWFPWHkwa0Z3S2lSMHkwWkFJWTVnZw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJbDBWSDN0SjFLdXl6NE1qODNubWk3REJHVzM4cFJsdmFvVFlrZnZrU18wNUdRMnVlUFVtb3ZuRnhaS3NhU2Q5QkZ3eVg1QQ?oc=5",
+          "sources": [
+            {
+              "name": "전자신문",
+              "group": "etnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJbDBWSDN0SjFLdXl6NE1qODNubWk3REJHVzM4cFJsdmFvVFlrZnZrU18wNUdRMnVlUFVtb3ZuRnhaS3NhU2Q5QkZ3eVg1QQ?oc=5",
+              "published_at": "2026-12-18T21:00:00Z",
+              "headline": "경제효과도 '다이너마이트'…BTS 공연에 싱가포르 관광 소비 3000억원 전망"
+            },
+            {
+              "name": "이데일리",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFFoZkhmSzlrNVREc2UyRVBRai1NWF9GZGhHRElDcHFzWGxySm9RWU9vOGpNOXVObVk0bFZEaXA1MVRwZkV4aFJ3WUlobGhzMXZHcnhzRnduTnU3aHdZb1Q2XzVGeVFQcFF5TllNVGlQeENQQnJCWWM1ZTR4TUdKUA?oc=5",
+              "published_at": "2026-12-18T00:48:01Z",
+              "headline": "BTS 공연에 싱가포르 들썩…현지 경제효과는"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YX1VuMWVRMDAwdG9Cakl5UzhmTnJZTkdDVDFxZUZ2QWxhNGY2T0V4a29tdlN5ZmxEeG1qS0ZDS0x3VkZKclRjYlZVYl9ZZ1NWSWFPWHkwa0Z3S2lSMHkwWkFJWTVnZw?oc=5",
+              "published_at": "2026-12-17T21:50:00Z",
+              "headline": "[잇슈 컬처] “BTS가 온다”…월드투어 공연에 싱가포르 ‘들썩’"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        3,
+        0,
+        0
+      ],
+      "tracking_hours": 47.6,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 29
+    },
+    {
+      "topic": {
+        "id": "a23bda8c723b5858fe30",
+        "category": "스포츠",
+        "title": "'홈런 충격' 이강인, 터질 것이 터졌다!…F학점 골결정력 결국 치명타→셀타 비고전 앞두고 선발 조 제외 \"2도움에도 벤치행 위기\"",
+        "summary": "'홈런 충격' 이강인, 터질 것이 터졌다!…F학점 골결정력 결국 치명타→셀타 비고전 앞두고 선발 조 제외 \"2도움에도 벤치행 위기\"",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 20시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘'홈런 충격' 이강인, 터질 것이 터졌다!…F학점 골결정력 결국 치명타→셀타 비고전 앞두고 선발 조 제외 \"2도움에도 벤치행 위기\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "www.xportsnews.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOMW12Ny15TmdUVEdtMlFqYkUwaFlGT0VFS2xMdjU5bTYybFZoT0hRMjRaQTNsTUQ3SUZqOVdXTUZ5eUxsNGZiUWUyVFlZY3FURGRtdQ?oc=5",
+        "published_at": "2026-12-19T17:34:37Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 20.6,
+          "first_report_at": "2026-12-19T17:34:37Z",
+          "last_report_at": "2026-12-20T14:13:14Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOMW12Ny15TmdUVEdtMlFqYkUwaFlGT0VFS2xMdjU5bTYybFZoT0hRMjRaQTNsTUQ3SUZqOVdXTUZ5eUxsNGZiUWUyVFlZY3FURGRtdQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96QTlCZjVJai15cDBQcWtPUTlsSlpXNDR6X25YaGF2Y3JDaU5zTVZzWW5IU3VfU1RibC0ySXVCVEktUWM4YmhPUDVPaUY2eHZuM0RYdlREYVdJNHJfRFVwbEpZWXZkX19QcGfSAW9BVV95cUxPS3lQcHRKUDNWdnc3YXNKS2lEbUNaTVIwTTFHdHE3dktYZTllX2MtbnFPeElWRFNVcUtSZm5fUFBKNHpKOG9kZnVhM3lzVmlnTkN3Z1l5UTFQRy1HWUZVLTk2elduOFFUMUtrVlREeFU?oc=5",
+          "sources": [
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96QTlCZjVJai15cDBQcWtPUTlsSlpXNDR6X25YaGF2Y3JDaU5zTVZzWW5IU3VfU1RibC0ySXVCVEktUWM4YmhPUDVPaUY2eHZuM0RYdlREYVdJNHJfRFVwbEpZWXZkX19QcGfSAW9BVV95cUxPS3lQcHRKUDNWdnc3YXNKS2lEbUNaTVIwTTFHdHE3dktYZTllX2MtbnFPeElWRFNVcUtSZm5fUFBKNHpKOG9kZnVhM3lzVmlnTkN3Z1l5UTFQRy1HWUZVLTk2elduOFFUMUtrVlREeFU?oc=5",
+              "published_at": "2026-12-20T14:13:14Z",
+              "headline": "'스페인 현지 맹비난' 상처받은 이강인, 보란듯이 증명할 기회... 셀타 비고전 선발 출전"
+            },
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkaFpHQ0lxWmtYY1o4dkltYTRuQzZraDhsTkNjc3VHYnZQcjNHc0lfXzlGM3VRakVoLW9FRW1TajVydUtvd2R0UnFuNDBIRmdMaGc1Q2JHR2VyUVprN3fSAWNBVV95cUxNa1dDd291UWlpN0RLbTdxTWZDSTFQQTRESjY4LTdmcUIyVjBFaS13TWpvSnlfNkVfX1dCRGhpd0dYLXVXaXR6dm9aWnJ0ajhMWlVIVXVLZndTd180NG5KbnZWSkk?oc=5",
+              "published_at": "2026-12-19T21:06:00Z",
+              "headline": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치..."
+            },
+            {
+              "name": "www.xportsnews.com",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOMW12Ny15TmdUVEdtMlFqYkUwaFlGT0VFS2xMdjU5bTYybFZoT0hRMjRaQTNsTUQ3SUZqOVdXTUZ5eUxsNGZiUWUyVFlZY3FURGRtdQ?oc=5",
+              "published_at": "2026-12-19T17:34:37Z",
+              "headline": "'홈런 충격' 이강인, 터질 것이 터졌다!…F학점 골결정력 결국 치명타→셀타 비고전 앞두고 선발 조 제외 \"2도움에도 벤치행 위기\""
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        0,
+        2,
+        1
+      ],
+      "tracking_hours": 47.6,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
