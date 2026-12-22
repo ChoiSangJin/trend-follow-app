@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-21T15:07:20.471393Z",
-  "tracking_started_at": "2026-12-18T21:56:03.058707Z",
+  "updated_at": "2026-12-22T00:29:58.297537Z",
+  "tracking_started_at": "2026-12-19T05:04:57.499485Z",
   "snapshot_count": 11,
   "cards": [
     {
@@ -89,8 +89,8 @@
       "source_groups": 10,
       "daily_sources": [
         0,
-        8,
-        2
+        9,
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
@@ -182,8 +182,8 @@
       "source_groups": 10,
       "daily_sources": [
         0,
-        9,
-        2
+        10,
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
@@ -197,7 +197,7 @@
         "category": "스포츠",
         "title": "이강인 69분 활약…아틀레티코, 셀타 꺾고 리그 4경기 만에 승리",
         "summary": "이강인 69분 활약…아틀레티코, 셀타 꺾고 리그 4경기 만에 승리",
-        "why_now": "수집 범위에서 관련 보도 20개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 17시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 19개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 17시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘이강인 69분 활약…아틀레티코, 셀타 꺾고 리그 4경기 만에 승리’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "연합뉴스",
@@ -206,7 +206,7 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 8,
-          "report_count": 20,
+          "report_count": 19,
           "span_hours": 17.9,
           "first_report_at": "2026-12-20T17:07:15Z",
           "last_report_at": "2026-12-21T11:02:00Z",
@@ -275,193 +275,14 @@
       "source_groups": 9,
       "daily_sources": [
         0,
-        0,
-        9
+        9,
+        3
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 3
-    },
-    {
-      "topic": {
-        "id": "2cea283afd3dc0574913",
-        "category": "스포츠",
-        "title": "트럼프 \"이재명과 골프보다 비즈니스 이야기 할 것\"",
-        "summary": "트럼프 \"이재명과 골프보다 비즈니스 이야기 할 것\"",
-        "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 18시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘트럼프 \"이재명과 골프보다 비즈니스 이야기 할 것\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "한국일보",
-        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WVUtPY2kwc0dTM05jTDFqNHZzWmVFWnl3eGxlb1pTRWdmN0dkeEdSbmFURDM5dk5YbzZ2NGJiMS1NZGdPSVJlTW1xR1VhNGpaVlRVcW9qYXo2N2plbDhiZEJlRmc5LWRnTXJXOGtB0gFzQVVfeXFMTVNlcUoxZEFFYUJLQndRa1RuVFBoQ3ZUYkkxRVktZmZLeUFHM0doMkQ4Z05tYkQ5UXZjRTNzR3pvTVVSc0FEWnlTdHZUUmdDLVQtbU1oekxTUkV1SzFXaEZER2ZfZFFBTkRkU3VrRVczLWtINA?oc=5",
-        "published_at": "2026-12-18T21:27:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 8,
-          "report_count": 11,
-          "span_hours": 18.0,
-          "first_report_at": "2026-12-18T21:17:45Z",
-          "last_report_at": "2026-12-19T15:19:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2lldXU0NEZrNmJDZ0FjZ1VkdzZTdEZFY2o1VS1qSlJKSEdKbzBGbkdDaEZSQlNxQndJOGY0cWl5RDByTTVSY0huQWZHcURoczZUYWJoT05lYThBdzl1bGtyeU1OaDFFUFVvTzN0bU5NS0dxTldaUUp5Tmx1OERlMg?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2NpOVRBTkoxOFdOVk0wLUlZTk93enB3dlE0VHBnN2tjMk9Sa2NmVWQyc0lGYzJtc3JpRDJTUEVVekJjM2NoRGJLcEVLZkVuY1ZadzBfSmpiczFFMnBzMVlsLW1za283RFdQMTJWVkpZTmpqMUk2NTRESWdicElxUHFSMGs?oc=5",
-          "sources": [
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2NpOVRBTkoxOFdOVk0wLUlZTk93enB3dlE0VHBnN2tjMk9Sa2NmVWQyc0lGYzJtc3JpRDJTUEVVekJjM2NoRGJLcEVLZkVuY1ZadzBfSmpiczFFMnBzMVlsLW1za283RFdQMTJWVkpZTmpqMUk2NTRESWdicElxUHFSMGs?oc=5",
-              "published_at": "2026-12-19T15:19:00Z",
-              "headline": "\"골프보다 비즈니스\"라던 트럼프… 한미 회담 다음날 골프장 찾았다"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNHA0UFRzTkJ0UWd2RVQ4VHRtS0lhdFVrZW1KTV9pS0d3V2daa3dFTG10TElPU05QSWhhYmxlMXN5QWpoN3NCX2F2MUl5cFZhRzFzMWZzMkplUFd2UGRnQdIBeEFVX3lxTFB2UnZWaEtjVnhxaVlWbG12YW5YWk9WcTJkd1EtQzNCNk1jc3Q1WkNyaTFEQS10MjNLcDY1U19aWmt2X3hEQkd2Q1N3U2pxYWhDZ1BsWC1JNHQzdGRld1E3RmtFTnJjR21XU3Jnb3B1X0VLdVJ4RGJDNA?oc=5",
-              "published_at": "2026-12-19T07:02:54Z",
-              "headline": "李·트럼프, '라이브러리 바'에서 소통…트럼프, 골프 스윙 모션 뒤 \"비즈니스 얘기\"[한미 정상회담]"
-            },
-            {
-              "name": "매일경제",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYnpaUXFKbFVyaG1uSURhUkNBV2N5ZGRfZ05zMl96QTRkUldFSkR6Q1huTE5ZSmwwTlJzT0hDRGMzR0x5MXl5OFhIM0YwQnFES3dXeHR3?oc=5",
-              "published_at": "2026-12-18T23:12:28Z",
-              "headline": "트럼프, 李와 골프 가능성에 “모르겠다…비즈니스 얘기 할게 많아”"
-            },
-            {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMlVjQ3BQSnZVWjdpZkI3TzcySGFlMUFybWpjOUF4WElsTlFlcXUtempFOVM3TkhTeUZQZUUydTI1RmNGVUhvSU9ycVRuY1NJYzNzX2FtdVVVVEs2RVJEZDlzV19peUo2MVpjNmdpd1UtdkF0RkVsVjI5LXlLejhGNg?oc=5",
-              "published_at": "2026-12-18T22:39:58Z",
-              "headline": "李 앞에서 골프 스윙 선보인 트럼프…“골프보다 비즈니스”"
-            },
-            {
-              "name": "중앙일보",
-              "group": "joongang.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HS0NxVUVtYWFGVFRCMWdKd2RBZjhjQl82WEd0VGdGb2tDcmx6Uklkd09vSDdSSXI2MTlyOVZDUFpiU0N1RTRyTGJvNGtTaXRDdHc3VVFR?oc=5",
-              "published_at": "2026-12-18T21:34:09Z",
-              "headline": "한·미정상회담 시작…트럼프 “골프보다 비즈니스 얘기할 것”"
-            },
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WVUtPY2kwc0dTM05jTDFqNHZzWmVFWnl3eGxlb1pTRWdmN0dkeEdSbmFURDM5dk5YbzZ2NGJiMS1NZGdPSVJlTW1xR1VhNGpaVlRVcW9qYXo2N2plbDhiZEJlRmc5LWRnTXJXOGtB0gFzQVVfeXFMTVNlcUoxZEFFYUJLQndRa1RuVFBoQ3ZUYkkxRVktZmZLeUFHM0doMkQ4Z05tYkQ5UXZjRTNzR3pvTVVSc0FEWnlTdHZUUmdDLVQtbU1oekxTUkV1SzFXaEZER2ZfZFFBTkRkU3VrRVczLWtINA?oc=5",
-              "published_at": "2026-12-18T21:27:00Z",
-              "headline": "트럼프 \"이재명과 골프보다 비즈니스 이야기 할 것\""
-            },
-            {
-              "name": "국민일보",
-              "group": "kmib.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IQ0FnTXRia2tHa3Q4TkJzNGlPWjNJci1sVkNfY0dyb1Q3dzhJaWpWdUVHQ1VGU1RNazE0RWtpX0VlTnp3aDNrX0pUN2pUVDB6VXN4UTRMUkc?oc=5",
-              "published_at": "2026-12-18T21:26:03Z",
-              "headline": "[속보] 트럼프 “골프보다 비지니스 얘기할게 많다…영부인 골프 잘 치는 걸로 알아”"
-            },
-            {
-              "name": "동아일보",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzSE0yWDJnUGVpR2JOcDBqU3YxRjMyWFJVVFNSQzlZeGVHb0JUY3VXSHhvMlVQVGJzdWdzUElvN0g5UTZxYW5jdktreVhvdjUwaE0yNVJFLUhMSGhkYzZlYXBZcHJLQdIBZkFVX3lxTFBzSE0yWDJnUGVpR2JOcDBqU3YxRjMyWFJVVFNSQzlZeGVHb0JUY3VXSHhvMlVQVGJzdWdzUElvN0g5UTZxYW5jdktreVhvdjUwaE0yNVJFLUhMSGhkYzZlYXBZcHJLQQ?oc=5",
-              "published_at": "2026-12-18T21:23:00Z",
-              "headline": "[속보]트럼프 “李-영부인, 골프 잘 친다고 알아…오늘은 비즈니스 이야기”"
-            }
-          ]
-        }
-      },
-      "source_groups": 8,
-      "daily_sources": [
-        8,
-        1,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 4
-    },
-    {
-      "topic": {
-        "id": "dc3a6ff2f0bfb65fa2aa",
-        "category": "문화·예술",
-        "title": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'",
-        "summary": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'",
-        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 49시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
-        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-        "source": "한국경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5",
-        "published_at": "2026-12-20T07:54:36Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 7,
-          "report_count": 8,
-          "span_hours": 49.7,
-          "first_report_at": "2026-12-18T17:50:51Z",
-          "last_report_at": "2026-12-20T19:30:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11M3Z0SGp6STl3bC1EVlI1Y183Sll6QnQ3TUFuNEdUbFNBeWRUcWJZakExdkl2UVN3UFU2cWpoQ3c2MGRsTVdVdHd1Q1Vvb1M5MVBpdGtvYnRKQnVld1RnNGdnNHZDUXFKT0xaTXUtaWdTZw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yOWJ2VnlocWc0d1pGdGx6VGxHYVZwUWc2aVhwSS0zSGo3OG1qX2F0bzJvSnM2eVo2NFV3R2RueXd0eXVSblZNT0pVOU1hQ3pNZ2tuaWF1SVV5cjkwQy11eWFlelVpWnFhTTFHaGlR0gFzQVVfeXFMUEhEX2VfZF9ZRVRWVlZzY1FtcFVtQ1M4alRUdW5rdzdsWm1ucWhHMjhybm83ZkhzZVNwUkVwVFVka190ME9oTkpKTHFNYnZoUUR6bEcyQjkwaWNZU3NjTjVScDV5NF9JM0xFN3pzY0RVX1VpRQ?oc=5",
-          "sources": [
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yOWJ2VnlocWc0d1pGdGx6VGxHYVZwUWc2aVhwSS0zSGo3OG1qX2F0bzJvSnM2eVo2NFV3R2RueXd0eXVSblZNT0pVOU1hQ3pNZ2tuaWF1SVV5cjkwQy11eWFlelVpWnFhTTFHaGlR0gFzQVVfeXFMUEhEX2VfZF9ZRVRWVlZzY1FtcFVtQ1M4alRUdW5rdzdsWm1ucWhHMjhybm83ZkhzZVNwUkVwVFVka190ME9oTkpKTHFNYnZoUUR6bEcyQjkwaWNZU3NjTjVScDV5NF9JM0xFN3pzY0RVX1VpRQ?oc=5",
-              "published_at": "2026-12-20T19:30:00Z",
-              "headline": "뉴욕 직관의 대안이지만, '맥더프'는 사라졌다… 한국 온 뮤지컬 '해밀턴'"
-            },
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5",
-              "published_at": "2026-12-20T07:54:36Z",
-              "headline": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'"
-            },
-            {
-              "name": "동아일보",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oaS1WdFdXdi1YSXpxNGVzUHBDTThHa01NbndzbktiNmxubk9XZ19wQU43MFh5bVVqWVZIV3dzWDR4aHRseUdTTGdwbERVVGhPMG52d3VXNG9tbi1iWmRMNjFqSGdXczNGUURCZ1d2T3N6cWVZOVHSAWZBVV95cUxNUGZmdFIwNFRHS1RXOVByMzFBQWtYeFhPWUExcUZJTDBDQ0tON0FWX1BlNU9JeHQxdHh3bDdWQzZLcFAtOFp4WTRMcmN1T0ZMUEp4dy10Sm5ORF9Nd2NGTk5tWVRSakE?oc=5",
-              "published_at": "2026-12-20T06:29:00Z",
-              "headline": "쇼미더머니처럼 랩배틀-K팝처럼 애절…뮤지컬 공식 뒤집은 ‘해밀턴’"
-            },
-            {
-              "name": "서울신문",
-              "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UZXZXRGVCMVF0MFpISVVLM2tYVEpXR3V5N3pZalMycnJjMlJUM3dGQTJVdU1YdERqRnV2Z3NsbWxZY2huLWoxVkg2OHo2RjdfYUNXTXlrbjdOb202bzdfWl9lSFEtRDZmZi1Ram9fOGtCMDhQNVpYWkNObw?oc=5",
-              "published_at": "2026-12-20T03:11:35Z",
-              "headline": "“따라라랏따~” 극장 밖으로 이어진 음악의 힘…뮤지컬 ‘해밀턴’ 한국 초연"
-            },
-            {
-              "name": "한겨레",
-              "group": "hani.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01bVJqMHczY3BPRU5fU0JHYVVzdnRWREhGcWo4SkxFQlVDdHloOFpFb1llQkZPQ1NiemJjaS0xRXNqcmVadjZoLVdtbUNBdHFqWnBCRkhYdUR6NFhCcTVBT2xiT3VoWXIzaDZfSkxXWi0wQQ?oc=5",
-              "published_at": "2026-12-19T00:04:00Z",
-              "headline": "랩하는 미 건국의 주역들…뮤지컬 문법 깬 ‘해밀턴’의 힘"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XYno4b2RIUE1fNXlGR0s3ckR5V3VveldZTHEzSUxvbEdXWFNGcWtobnltYTdYNGNSVHV4ZVFCVHh6bHFXUkNpc19JeDZHbERwN1pFRkhWME9sUTBUX1phcNIBeEFVX3lxTFBzUFE2QlRXSmJLdzhsLUxmMFlaWUNzM2ROcF9VRzlxemotMGwxTkRuckgzMlNKcVoyTG4xQ1FGaUtwbjFqc2JzcHlVY2RSNDdNU19IVmFWVXYxSDFpQ0FTbERLTUJXbENxVlBPaFZ6YmtfNnRLMzlWUQ?oc=5",
-              "published_at": "2026-12-18T23:00:00Z",
-              "headline": "랩하는 '건국 아버지'에 객석 들썩…뮤지컬 '해밀턴' [객석에서]"
-            },
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11M3Z0SGp6STl3bC1EVlI1Y183Sll6QnQ3TUFuNEdUbFNBeWRUcWJZakExdkl2UVN3UFU2cWpoQ3c2MGRsTVdVdHd1Q1Vvb1M5MVBpdGtvYnRKQnVld1RnNGdnNHZDUXFKT0xaTXUtaWdTZw?oc=5",
-              "published_at": "2026-12-18T17:50:51Z",
-              "headline": "46곡에서 거를 노래가 하나도 없다…뮤지컬 '해밀턴' [리뷰]"
-            }
-          ]
-        }
-      },
-      "source_groups": 7,
-      "daily_sources": [
-        3,
-        3,
-        1
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 5
     },
     {
       "topic": {
@@ -547,7 +368,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 6
+      "rank": 4
     },
     {
       "topic": {
@@ -555,7 +376,7 @@
         "category": "스포츠",
         "title": "'LPGA 진출' 유현조, 골프 꿈나무 육성 위해 2000만 원 기부",
         "summary": "'LPGA 진출' 유현조, 골프 꿈나무 육성 위해 2000만 원 기부",
-        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘'LPGA 진출' 유현조, 골프 꿈나무 육성 위해 2000만 원 기부’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "뉴스1",
@@ -564,7 +385,7 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 7,
-          "report_count": 7,
+          "report_count": 8,
           "span_hours": 5.9,
           "first_report_at": "2026-12-21T02:18:52Z",
           "last_report_at": "2026-12-21T08:15:00Z",
@@ -633,7 +454,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 7
+      "rank": 5
     },
     {
       "topic": {
@@ -712,79 +533,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 8
-    },
-    {
-      "topic": {
-        "id": "eab7c84d0d0fa4b9bd22",
-        "category": "스포츠",
-        "title": "이강인 맹활약에도 현지서 '충격' 독설 \"그리즈만 축구화 닦아주는 수준…이적료 아깝다\"",
-        "summary": "이강인 맹활약에도 현지서 '충격' 독설 \"그리즈만 축구화 닦아주는 수준…이적료 아깝다\"",
-        "why_now": "수집 범위에서 관련 보도 12개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 70시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘이강인 맹활약에도 현지서 '충격' 독설 \"그리즈만 축구화 닦아주는 수준…이적료 아깝다\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "일간스포츠",
-        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vUUI3STMyNFgxR3BKUzUyRWNHN0tSek5mYzVrSFJPYnRNWjJkaDZRc09CSEJ6Q3p3UHRoN2NWZHZuaVpubzNCMW9tNnk1dVBvSlVwTVJPVE9VaHc?oc=5",
-        "published_at": "2026-12-19T00:06:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 12,
-          "span_hours": 70.6,
-          "first_report_at": "2026-12-18T15:22:00Z",
-          "last_report_at": "2026-12-21T13:58:40Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tNnZXd2dwY2swWnhPSDFhZE03SU5yMGk3aU01aERGalc4U01ESUVTbkt5dXlWOC12QTlYUzJJd2IxcU5CU3dHdGY0ZkdwUS1YMnlVN0d0Uk9sUXFmY28yVXk5MUFmMno1dm9rZHR2N0dEZFB0MFE?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CbEM5R1U2R3JKYjVLMWo2M0U5NjhvQjdLemZmeXBFMlkzdU5Rb3pWdW9iN01xMVlYVmt5d3dIUERrcVVidXlYcXhHczFZT05UNF9tQg?oc=5",
-          "sources": [
-            {
-              "name": "www.xportsnews.com",
-              "group": "xportsnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CbEM5R1U2R3JKYjVLMWo2M0U5NjhvQjdLemZmeXBFMlkzdU5Rb3pWdW9iN01xMVlYVmt5d3dIUERrcVVidXlYcXhHczFZT05UNF9tQg?oc=5",
-              "published_at": "2026-12-21T13:58:40Z",
-              "headline": "\"이강인, 그리즈만 축구화 닦는 수준\"→\"원터치 플레이 할 줄 몰라\"…스페인 해설, 템포 잡아먹는 LEE 지적 \"공 잡으면 느려져\""
-            },
-            {
-              "name": "머니투데이",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZGJLcS1yYmNYTHlSbDZMYm1OU0hPZUdibExwMG5TeG1helEtMTlrT1Rac196QnB2bUtwSlJscWpsR2lVNllMVm1meU8wdlpCb0x5YThnNzlRb3JGeTFyaDFNeTdrT05PdEHSAW9BVV95cUxObVcyNG91MFlFcFoxTHlHajJGa3gwclBrekhVUUVzcnFpQ2xqV3N2TkFsT1gwVFd3dGJSRk01WUM0djR5VENEbTRFNDFGOTZTT2hfbm5iMFJYekhsOUVLWVFpMWFzTUJFam5vNDNXNEE?oc=5",
-              "published_at": "2026-12-21T06:54:00Z",
-              "headline": "\"이강인이 공 받으면 모든 게 느려져\" 韓 축구 에이스가 어쩌다...\"그리즈만 축구화 닦는 수준\" 이어 또 西 혹평 터졌다"
-            },
-            {
-              "name": "JTBC",
-              "group": "jtbc.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Nb2YzX0xTTWs4YjVkT25uQ3NiOGo4dGFnWGlWQmpxRFJ5RzB0NC1NbTRRMUxGVkNxcWVEeUlMMkYxMFp0eTBYNm5UMDNVY3VRQmc?oc=5",
-              "published_at": "2026-12-19T03:47:25Z",
-              "headline": "\"그리즈만 축구화 닦아줄 선수가 이강인? 기대 이하야\"...멀티 도움까지 했는데 불똥 뛴 이강인, 왜?"
-            },
-            {
-              "name": "일간스포츠",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vUUI3STMyNFgxR3BKUzUyRWNHN0tSek5mYzVrSFJPYnRNWjJkaDZRc09CSEJ6Q3p3UHRoN2NWZHZuaVpubzNCMW9tNnk1dVBvSlVwTVJPVE9VaHc?oc=5",
-              "published_at": "2026-12-19T00:06:00Z",
-              "headline": "이강인 맹활약에도 현지서 '충격' 독설 \"그리즈만 축구화 닦아주는 수준…이적료 아깝다\""
-            },
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94VDdsb2JwSlA2OUJqd0p4THM1V0p0dDUzczJwYUJ0OHFJWHp3cDZ2NzIwb01PTVN3Um5UTmNuWVhBTk54TGdscFZZd1VuWjRlbVRDeVFyU2NwOWdpNWZqNA?oc=5",
-              "published_at": "2026-12-18T16:35:00Z",
-              "headline": "\"LEE? 그리즈만 축구화 닦는 수준\"...'아로사전 2도움' 이강인, 현지서 '충격 비난' 받았다! \"스타처럼 영입→정작 기록은 별로\""
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        4,
-        2,
-        2
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 9
+      "rank": 6
     },
     {
       "topic": {
@@ -849,14 +598,14 @@
       "source_groups": 5,
       "daily_sources": [
         0,
-        4,
-        1
+        5,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 10
+      "rank": 7
     },
     {
       "topic": {
@@ -928,7 +677,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 11
+      "rank": 8
     },
     {
       "topic": {
@@ -1000,72 +749,72 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 12
+      "rank": 9
     },
     {
       "topic": {
-        "id": "0a3f6d41986278e540c6",
+        "id": "c91c1353cc85d2bda798",
         "category": "스포츠",
-        "title": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블",
-        "summary": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 26시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "[오피셜] 이강인, 스페인 국왕컵 16강서 3부 리그 팀 만난다",
+        "summary": "[오피셜] 이강인, 스페인 국왕컵 16강서 3부 리그 팀 만난다",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 52시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘[오피셜] 이강인, 스페인 국왕컵 16강서 3부 리그 팀 만난다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "조선일보",
-        "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NT21HX0JWZ05EV1pORUhGaUNmNkpXUWY0dVMycW1td1hTNkpRUzV0VjdXeThEck1ROTI0Z1FuWTFNZGlTblBEcjJicElNYV9QRjYtZDNUb3JWdmZWVWJrM2pWZDdsXzdJajkyVTBFS0JXYmFhWTRF?oc=5",
-        "published_at": "2026-12-21T12:48:00Z",
+        "source": "일간스포츠",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15TzBFS0lkQnJOX2JSblpfblFqajhvdDAxTW9tZTJOX2FYUHNYS1ZHd1IzUWVYcWs2dXI2NGJNQVFYcDRNM0NKUE5VMjRBQ2dBbjRRUEtWa29MY1U?oc=5",
+        "published_at": "2026-12-19T04:29:00Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
           "report_count": 5,
-          "span_hours": 26.9,
-          "first_report_at": "2026-12-20T09:54:42Z",
-          "last_report_at": "2026-12-21T12:48:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9raUlBeVpTNk9xOFo4RnVFSFVYZXpVc2NrTHY5WFV0TEZldWdmWG9JVDItc1k5VUJISGFrVmpLOXh5RGtkc2dfQy1lclNFNFJyaWY0V2ZOMkkxNzdGcUlEddIBeEFVX3lxTFB2d2lYMGNzUE1SMVZrZFE3eWctLWdGb0dBdGszZDFFbnE2eXM5RUpVckRRQzBxMEppbFF6TkVpSkNUMTZZZHdLTXFBZTE2blJLeEY1RjNEWmxxQlRqMndvY1FtQUE5dEJWR3FrTi14NHI4UUJvMmNHNA?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NT21HX0JWZ05EV1pORUhGaUNmNkpXUWY0dVMycW1td1hTNkpRUzV0VjdXeThEck1ROTI0Z1FuWTFNZGlTblBEcjJicElNYV9QRjYtZDNUb3JWdmZWVWJrM2pWZDdsXzdJajkyVTBFS0JXYmFhWTRF?oc=5",
+          "span_hours": 52.5,
+          "first_report_at": "2026-12-19T04:29:00Z",
+          "last_report_at": "2026-12-21T09:01:31Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15TzBFS0lkQnJOX2JSblpfblFqajhvdDAxTW9tZTJOX2FYUHNYS1ZHd1IzUWVYcWs2dXI2NGJNQVFYcDRNM0NKUE5VMjRBQ2dBbjRRUEtWa29MY1U?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EdWdWU094OXBmWEtVcmE4OFR1MHZ1N2xoOHBfckVtYjRqVGpvYWNsdE42a3pDNzNUYVhEVHRZdFU5WnQ1ajNPYUZOcl9BMmdvMW94SWdVSGlsVVZBZmZ3UnJ5b2hTZzltVWfSAW9BVV95cUxNaVRuYzlLdy1rNDhQWDR2NkVPTHozNXdhaVUzTzF5V0R4UFNHSlVGWk9KaGtkUjNDV1RJSGx0emRkMmJaQlhHTW53QlN0VUM1VTQ0NDV2emxqa2ZTX3A2cE4tYm1LRGNXOWRpUFgzZkE?oc=5",
           "sources": [
             {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NT21HX0JWZ05EV1pORUhGaUNmNkpXUWY0dVMycW1td1hTNkpRUzV0VjdXeThEck1ROTI0Z1FuWTFNZGlTblBEcjJicElNYV9QRjYtZDNUb3JWdmZWVWJrM2pWZDdsXzdJajkyVTBFS0JXYmFhWTRF?oc=5",
-              "published_at": "2026-12-21T12:48:00Z",
-              "headline": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블"
+              "name": "스타뉴스",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnUEV5b1ZpMGpSbXVib3NZemdGdnFVdFdieHNIRE1SYkVQd3Q3V3NoUUxkZlRsRG1OWEF1R1ZncVR0Mk9tMHA4QUpmZjQzZ0w3VFpRZ0ZIQnRYbTExSUU5c3l3dlJtcXhhV3dKbXBueEFWMUtCWUE?oc=5",
+              "published_at": "2026-12-21T09:01:31Z",
+              "headline": "이강인 혹평만 있었던 게 아니다, 스페인 현지도 인정한 헌신... \"홀로 최전방서 수비수 3명과 싸웠다\""
             },
             {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xMHdBd1FsMnhnNmRtZHhVbFJsNGtOajlrX0pjWWlUR3QxTzZMTnZkblBXdkJjcDNVSlk5cHhycjJUT1AzRm5YLTJjbUR4NUE5bWoxVHB1VW1iQQ?oc=5",
-              "published_at": "2026-12-21T12:28:07Z",
-              "headline": "프로농구 LG, KCC 꺾고 5연승 질주…마레이 트리플더블"
+              "name": "www.xportsnews.com",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMlFGMk03c0puclBUR0xpdG1vTGxFQ1ZmZjlVLWtEakMxajBhdW55a0hlOHVpMWFFMHNhWTJJWmpYU2NhdXRkaDFwWGF5Y1lPTzFDMg?oc=5",
+              "published_at": "2026-12-19T10:14:49Z",
+              "headline": "[오피셜] 행운의 공식발표! '이강인 3골' 몰아치기 찬스 잡았다…아틀레티코, 국왕컵 16강서 3부리그 팀과 격돌"
             },
             {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mRXJjbnhQQVlLWi1iT0lqNDBXaFp3OW44SWFvbElsM01ERnUyTmFWT1dzLS0tVi03OUhuZ0NTYVpvRUs2VndMaHJ0YU5KcGxPOF8yekhYTDFhTEHSAWBBVV95cUxObjJLWEZZOHlOVjJTRXJHQ0M5WXpYVE5jRHliTUJoSjlXMzQ2dlFCNk1QVXM5OXBpMkpjemMwSnlKekJSekM1czFwMWNlUzYyVWVUZDZzZ0QyYlBUc3lVemU?oc=5",
-              "published_at": "2026-12-21T12:26:10Z",
-              "headline": "마레이 2경기 연속 트리플더블…프로농구 LG 5연승·4위 도약"
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2SE5BOGR2WGdwdjlBWnFraFlWM2dhQm9hNms4MGk3VmNBSnkxOHJucDFCMUFFREo4dGdna1BUTWJQdTdvV0xjODZtOVRncjRCVGhtSDE4TEh5bDBzLUNKZw?oc=5",
+              "published_at": "2026-12-19T07:05:00Z",
+              "headline": "이강인, 아틀레티코 훈련장에서 코파 델 레이 16강 치른다…3부리그 팀과 대결 '대진 확정에 환호'"
             },
             {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9raUlBeVpTNk9xOFo4RnVFSFVYZXpVc2NrTHY5WFV0TEZldWdmWG9JVDItc1k5VUJISGFrVmpLOXh5RGtkc2dfQy1lclNFNFJyaWY0V2ZOMkkxNzdGcUlEddIBeEFVX3lxTFB2d2lYMGNzUE1SMVZrZFE3eWctLWdGb0dBdGszZDFFbnE2eXM5RUpVckRRQzBxMEppbFF6TkVpSkNUMTZZZHdLTXFBZTE2blJLeEY1RjNEWmxxQlRqMndvY1FtQUE5dEJWR3FrTi14NHI4UUJvMmNHNA?oc=5",
-              "published_at": "2026-12-20T09:54:42Z",
-              "headline": "프로농구 가스공사, 정관장 꺾고 5연승…삼성·SK도 미소(종합)"
+              "name": "일간스포츠",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15TzBFS0lkQnJOX2JSblpfblFqajhvdDAxTW9tZTJOX2FYUHNYS1ZHd1IzUWVYcWs2dXI2NGJNQVFYcDRNM0NKUE5VMjRBQ2dBbjRRUEtWa29MY1U?oc=5",
+              "published_at": "2026-12-19T04:29:00Z",
+              "headline": "[오피셜] 이강인, 스페인 국왕컵 16강서 3부 리그 팀 만난다"
             }
           ]
         }
       },
       "source_groups": 4,
       "daily_sources": [
+        3,
         0,
-        2,
-        3
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 13
+      "rank": 10
     },
     {
       "topic": {
@@ -1130,7 +879,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 14
+      "rank": 11
     },
     {
       "topic": {
@@ -1195,57 +944,57 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 15
+      "rank": 12
     },
     {
       "topic": {
-        "id": "7edad91de8ed14ee46ed",
+        "id": "894c1348d894d5bef024",
         "category": "스포츠",
-        "title": "이강인, 2026년 마지막 경기서 시즌 4호골 노린다",
-        "summary": "이강인, 2026년 마지막 경기서 시즌 4호골 노린다",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 22시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘이강인, 2026년 마지막 경기서 시즌 4호골 노린다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
+        "summary": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 20시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "오마이스타",
-        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4dDVvWlVkQU12bU54ckVEbGpYZWRXRk05WlpMX0hJM3dDaElNN1RGUFRMWVk2b1RhY2N4ZkRIU1FSSVNqVmxYWHhfLW92cDJ1Njl3Vy03Rkt0QzNVVjgxR1V3WWdpWDJFTEZtR3lxOENIWGVKX3J2VjJaOVdUZ9IBdEFVX3lxTE5YeG5EdzV2TmJlM1o4Vk1mOUxfQnBKVzlhR2JmZ2Vqazc2RU1WT1lYTXR5czBiUzhYVW5Fek5yajhsc2h1M0c3UjVtMU1wVGxBNFZvbl9yWE94dG14VURiemtoNXR2a1FlSnVvN2xPTUZpMFpO?oc=5",
-        "published_at": "2026-12-20T01:37:00Z",
+        "source": "조선일보",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2ZLVGRkbHpXR2JudkhGcXl2TDVyNVc3dEtQczMyWmtvUjk2RVZwbHo3ZzA5bXJvMkJZWnFGWk5tbDB5czhUNTEteG03akNqcXZyaDdtMnZ6Z2ZMZVhZelF6anFaNFpNNThoenVhV0J1TXBEdmY4MDhBR2xvU1VJcW1Ucw?oc=5",
+        "published_at": "2026-12-21T03:15:12Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
           "report_count": 4,
-          "span_hours": 22.0,
-          "first_report_at": "2026-12-20T01:37:00Z",
-          "last_report_at": "2026-12-20T23:34:19Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4dDVvWlVkQU12bU54ckVEbGpYZWRXRk05WlpMX0hJM3dDaElNN1RGUFRMWVk2b1RhY2N4ZkRIU1FSSVNqVmxYWHhfLW92cDJ1Njl3Vy03Rkt0QzNVVjgxR1V3WWdpWDJFTEZtR3lxOENIWGVKX3J2VjJaOVdUZ9IBdEFVX3lxTE5YeG5EdzV2TmJlM1o4Vk1mOUxfQnBKVzlhR2JmZ2Vqazc2RU1WT1lYTXR5czBiUzhYVW5Fek5yajhsc2h1M0c3UjVtMU1wVGxBNFZvbl9yWE94dG14VURiemtoNXR2a1FlSnVvN2xPTUZpMFpO?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlBudi1wQWNIYU5aeThNaUNaV21JX0hkck90UnNhc2Ewc2tseEVfS2JNV1VhNUlrN2tRQXhPZUlZN0c3UUEwSlRtdWlud1FiVzFpRk4tUnlzR1oyVWxvM0NhNDlNNTNJWjZYSW5mNV9OT0VzU08zYWhIT0lCQWt2QzEwanlVV1ZLdTN3?oc=5",
+          "span_hours": 20.1,
+          "first_report_at": "2026-12-21T02:45:09Z",
+          "last_report_at": "2026-12-21T22:49:13Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Sbm9Ecmgzclk3cmppYjdKNFJ6TlhCOXFrc3RvVkNidWJLMl9iUUlMTTVCa2pQcDJ1QlNpNTM5NjlnSzNJM0pibExjUWVSVGxJSng3VTRaTQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xM29zQWMxQ2Z2SHBBUllXVkY2YnZOZzdlbmp2RURUdFVwZTFDMXh1RFJvNDlOZ1JnTHBrOW9tT0paVHJqT1o5RUx5aVo0REluc2ZfbXFIdGg5UDB0ME40cjRaazZMc1JyenfSAWZBVV95cUxQbjZBelV6ZnBwMVlDaXBHSllsN0J1ZDFfLXBhNHhIZ1pLeFJ5RU9LcXJ5cGtGVml3b05fNmNyQU5VOG10VVVLZ3ZOODZOWmVCd3pPd3dlbTdVRWZocUYxYjQ4bWc4d2c?oc=5",
           "sources": [
+            {
+              "name": "SBS 뉴스",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xM29zQWMxQ2Z2SHBBUllXVkY2YnZOZzdlbmp2RURUdFVwZTFDMXh1RFJvNDlOZ1JnTHBrOW9tT0paVHJqT1o5RUx5aVo0REluc2ZfbXFIdGg5UDB0ME40cjRaazZMc1JyenfSAWZBVV95cUxQbjZBelV6ZnBwMVlDaXBHSllsN0J1ZDFfLXBhNHhIZ1pLeFJ5RU9LcXJ5cGtGVml3b05fNmNyQU5VOG10VVVLZ3ZOODZOWmVCd3pPd3dlbTdVRWZocUYxYjQ4bWc4d2c?oc=5",
+              "published_at": "2026-12-21T22:49:13Z",
+              "headline": "프로야구 두산의 반격…박동원·배정대 동시 영입"
+            },
             {
               "name": "조선일보",
               "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlBudi1wQWNIYU5aeThNaUNaV21JX0hkck90UnNhc2Ewc2tseEVfS2JNV1VhNUlrN2tRQXhPZUlZN0c3UUEwSlRtdWlud1FiVzFpRk4tUnlzR1oyVWxvM0NhNDlNNTNJWjZYSW5mNV9OT0VzU08zYWhIT0lCQWt2QzEwanlVV1ZLdTN3?oc=5",
-              "published_at": "2026-12-20T23:34:19Z",
-              "headline": "‘이강인 69분 소화’ AT 마드리드, 올해 마지막 경기 승리"
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2ZLVGRkbHpXR2JudkhGcXl2TDVyNVc3dEtQczMyWmtvUjk2RVZwbHo3ZzA5bXJvMkJZWnFGWk5tbDB5czhUNTEteG03akNqcXZyaDdtMnZ6Z2ZMZVhZelF6anFaNFpNNThoenVhV0J1TXBEdmY4MDhBR2xvU1VJcW1Ucw?oc=5",
+              "published_at": "2026-12-21T03:15:12Z",
+              "headline": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입"
             },
             {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kdzUxbmdaVmU5OU9PVVpZQUkwcHNsM0RuSlVWQVdBbWF5ZThCLXROaURIcFdhUjJiWDBVNm9nelZPeHdMa0Mtems5a1EyQUJGVGZIdVdfa052eDhQOGfSAWNBVV95cUxPLWxBcGZMUkdyQjFJLVlKTGM2NVpqZ2NWX0dGLWxFeHc5VFl3elBHTFp1Mzk4VmFmWW95aWZ4VGktNVpQaDNlNmM5alpJcGtid19QZEdrbHNoYXJuN3dQTFBLd1E?oc=5",
-              "published_at": "2026-12-20T17:56:00Z",
-              "headline": "‘제로톱’ 이강인, 올해 마지막 경기서 69분…ATM, 셀타 비고에 2-0 승리"
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTTVnMnl2YzRDRDlXcEpVU2FOUzdEa0ZXdlNmakI5WkVDVEtHZlcwQXYyam5GNXZYY2ZCenBVTk1zYXBSUkZyZXR2OF9RbC1HYmZ1YkkxSF9xdzjSAWBBVV95cUxNZ0M0dUtzZzI2MkxuR19LR0hIVDRjMXBRNHBZSFVmMnJxNTBWZ2xvelhoSWhyTkN3bVB5bFR6dWdjLUVsWG5lYjkxaXlVSzdVSzE1R0Y3VHVHX1RhNC1LMkc?oc=5",
+              "published_at": "2026-12-21T02:46:44Z",
+              "headline": "프로야구 FA 배정대, kt 떠나 사인 앤드 트레이드로 두산행"
             },
             {
-              "name": "www.xportsnews.com",
-              "group": "xportsnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BWU1Dd09uWlZGc1hZTzZLM2RicGpoOGh5Sl9HUklLSXFIN2JyT1l0UTZkeUk2MmI5V0QtUHhxQTVqV2U0S2o3cm5mYTlmWFM5OHMzYg?oc=5",
-              "published_at": "2026-12-20T15:00:12Z",
-              "headline": "[오피셜] '싹 다' 틀렸다! 이강인, 셀타 비고전 선발 출격 '공식발표'…원톱 예상 데이비드가 빠졌다→시즌 4호골 정조준"
-            },
-            {
-              "name": "오마이스타",
-              "group": "ohmynews.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4dDVvWlVkQU12bU54ckVEbGpYZWRXRk05WlpMX0hJM3dDaElNN1RGUFRMWVk2b1RhY2N4ZkRIU1FSSVNqVmxYWHhfLW92cDJ1Njl3Vy03Rkt0QzNVVjgxR1V3WWdpWDJFTEZtR3lxOENIWGVKX3J2VjJaOVdUZ9IBdEFVX3lxTE5YeG5EdzV2TmJlM1o4Vk1mOUxfQnBKVzlhR2JmZ2Vqazc2RU1WT1lYTXR5czBiUzhYVW5Fek5yajhsc2h1M0c3UjVtMU1wVGxBNFZvbl9yWE94dG14VURiemtoNXR2a1FlSnVvN2xPTUZpMFpO?oc=5",
-              "published_at": "2026-12-20T01:37:00Z",
-              "headline": "이강인, 2026년 마지막 경기서 시즌 4호골 노린다"
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Sbm9Ecmgzclk3cmppYjdKNFJ6TlhCOXFrc3RvVkNidWJLMl9iUUlMTTVCa2pQcDJ1QlNpNTM5NjlnSzNJM0pibExjUWVSVGxJSng3VTRaTQ?oc=5",
+              "published_at": "2026-12-21T02:45:09Z",
+              "headline": "프로야구 두산-KT, 2대1 트레이드…배정대 두산 유니폼 입는다"
             }
           ]
         }
@@ -1253,14 +1002,79 @@
       "source_groups": 4,
       "daily_sources": [
         0,
-        2,
-        2
+        0,
+        4
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 16
+      "rank": 13
+    },
+    {
+      "topic": {
+        "id": "7cd2cbe9513d72175a55",
+        "category": "문화·예술",
+        "title": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'",
+        "summary": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 18시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "한국경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5",
+        "published_at": "2026-12-20T07:54:36Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 5,
+          "span_hours": 18.9,
+          "first_report_at": "2026-12-20T00:35:44Z",
+          "last_report_at": "2026-12-20T19:30:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByWGVlbXByOVJzZXpOaVY5cTU3dDN5LUpQOHkzZmhMOFhUV2M0Q1RGS29nS2lvMHBCb1haekhKQ29HejlNYXdTcmR3MlBNR1ZHU0t4ZElFSGl1QQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yOWJ2VnlocWc0d1pGdGx6VGxHYVZwUWc2aVhwSS0zSGo3OG1qX2F0bzJvSnM2eVo2NFV3R2RueXd0eXVSblZNT0pVOU1hQ3pNZ2tuaWF1SVV5cjkwQy11eWFlelVpWnFhTTFHaGlR0gFzQVVfeXFMUEhEX2VfZF9ZRVRWVlZzY1FtcFVtQ1M4alRUdW5rdzdsWm1ucWhHMjhybm83ZkhzZVNwUkVwVFVka190ME9oTkpKTHFNYnZoUUR6bEcyQjkwaWNZU3NjTjVScDV5NF9JM0xFN3pzY0RVX1VpRQ?oc=5",
+          "sources": [
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yOWJ2VnlocWc0d1pGdGx6VGxHYVZwUWc2aVhwSS0zSGo3OG1qX2F0bzJvSnM2eVo2NFV3R2RueXd0eXVSblZNT0pVOU1hQ3pNZ2tuaWF1SVV5cjkwQy11eWFlelVpWnFhTTFHaGlR0gFzQVVfeXFMUEhEX2VfZF9ZRVRWVlZzY1FtcFVtQ1M4alRUdW5rdzdsWm1ucWhHMjhybm83ZkhzZVNwUkVwVFVka190ME9oTkpKTHFNYnZoUUR6bEcyQjkwaWNZU3NjTjVScDV5NF9JM0xFN3pzY0RVX1VpRQ?oc=5",
+              "published_at": "2026-12-20T19:30:00Z",
+              "headline": "뉴욕 직관의 대안이지만, '맥더프'는 사라졌다… 한국 온 뮤지컬 '해밀턴'"
+            },
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5",
+              "published_at": "2026-12-20T07:54:36Z",
+              "headline": "랩하는 건국 영웅…뮤지컬 틀 깬 '해밀턴'"
+            },
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oaS1WdFdXdi1YSXpxNGVzUHBDTThHa01NbndzbktiNmxubk9XZ19wQU43MFh5bVVqWVZIV3dzWDR4aHRseUdTTGdwbERVVGhPMG52d3VXNG9tbi1iWmRMNjFqSGdXczNGUURCZ1d2T3N6cWVZOVHSAWZBVV95cUxNUGZmdFIwNFRHS1RXOVByMzFBQWtYeFhPWUExcUZJTDBDQ0tON0FWX1BlNU9JeHQxdHh3bDdWQzZLcFAtOFp4WTRMcmN1T0ZMUEp4dy10Sm5ORF9Nd2NGTk5tWVRSakE?oc=5",
+              "published_at": "2026-12-20T06:29:00Z",
+              "headline": "쇼미더머니처럼 랩배틀-K팝처럼 애절…뮤지컬 공식 뒤집은 ‘해밀턴’"
+            },
+            {
+              "name": "서울신문",
+              "group": "seoul.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UZXZXRGVCMVF0MFpISVVLM2tYVEpXR3V5N3pZalMycnJjMlJUM3dGQTJVdU1YdERqRnV2Z3NsbWxZY2huLWoxVkg2OHo2RjdfYUNXTXlrbjdOb202bzdfWl9lSFEtRDZmZi1Ram9fOGtCMDhQNVpYWkNObw?oc=5",
+              "published_at": "2026-12-20T03:11:35Z",
+              "headline": "“따라라랏따~” 극장 밖으로 이어진 음악의 힘…뮤지컬 ‘해밀턴’ 한국 초연"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        0,
+        4,
+        0
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 14
     },
     {
       "topic": {
@@ -1318,8 +1132,131 @@
       "source_groups": 4,
       "daily_sources": [
         0,
+        2,
+        2
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 15
+    },
+    {
+      "topic": {
+        "id": "200af5fc0a42e02278d8",
+        "category": "스포츠",
+        "title": "[토토 투데이] 14경기 결과 모두 맞혔다! 축구토토 승무패 76회차 1등 단 1건…12억 1349만 원 받는다",
+        "summary": "[토토 투데이] 14경기 결과 모두 맞혔다! 축구토토 승무패 76회차 1등 단 1건…12억 1349만 원 받는다",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 2시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘[토토 투데이] 14경기 결과 모두 맞혔다! 축구토토 승무패 76회차 1등 단 1건…12억 1349만 원 받는다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "OSEN",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wNE1INUNIMTJObmY2aHY2aHgzcEltWlpiUWVERlk1YUtRa3dyaWs1OWNERjEybUdWQmxaUG5oR2RjZ1J5VlZPajNFd1dvMDByV1gzeA?oc=5",
+        "published_at": "2026-12-21T02:07:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 5,
+          "span_hours": 2.8,
+          "first_report_at": "2026-12-21T02:07:00Z",
+          "last_report_at": "2026-12-21T04:57:19Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wNE1INUNIMTJObmY2aHY2aHgzcEltWlpiUWVERlk1YUtRa3dyaWs1OWNERjEybUdWQmxaUG5oR2RjZ1J5VlZPajNFd1dvMDByV1gzeA?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfdzgxaVl0NGZ0ZjZfR0tZTzlEUy10dlZEbDViSWZhbVZNbjcwak9ON2JFYWc5M1AxeXNLOXloa1hJekpWa1JvdzFfcE1yY25NSHY2U1hoM2d3Y2F2dFpycWEtV1d0Uk1hbzBlNGtRRFBxdw?oc=5",
+          "sources": [
+            {
+              "name": "스포츠동아",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfdzgxaVl0NGZ0ZjZfR0tZTzlEUy10dlZEbDViSWZhbVZNbjcwak9ON2JFYWc5M1AxeXNLOXloa1hJekpWa1JvdzFfcE1yY25NSHY2U1hoM2d3Y2F2dFpycWEtV1d0Uk1hbzBlNGtRRFBxdw?oc=5",
+              "published_at": "2026-12-21T04:57:19Z",
+              "headline": "‘약 12억 원’ 1등 적중이 단 1건만 나왔다…축구토토 승무패 76회차 결과 발표"
+            },
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnMyVUQ3LXU1MmQ1TUY2VklDajlqOWtwdHhoZnNMWHVDU2ZDOUZGRXVGSmY4UjBTMFZrZmp0NkdLc1JEZmtaZlhJbFY4QzlWN3JWeGFpZDhQXzdDdkRGUm11V0h6QUZQN250dTJMWlI0V2ZBdjRqU2tPVTlyV1RvZ0dQNA?oc=5",
+              "published_at": "2026-12-21T03:48:00Z",
+              "headline": "'1등 적중 단 1건, 적중금 12억 1천여만 원'…축구토토 승무패 76회차 결과 발표"
+            },
+            {
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oQTR1UGF0NlYtNEVXYUtsTHA4SHZFVDktajlCS2RXM3lfUGlaN2U4eHZLbkFYMmp0cE9CNFQ1SEU4WVNuakE?oc=5",
+              "published_at": "2026-12-21T02:54:43Z",
+              "headline": "축구토토 승무패 76회차 1등 1명…12억1349만원 거머쥐어"
+            },
+            {
+              "name": "OSEN",
+              "group": "osen.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wNE1INUNIMTJObmY2aHY2aHgzcEltWlpiUWVERlk1YUtRa3dyaWs1OWNERjEybUdWQmxaUG5oR2RjZ1J5VlZPajNFd1dvMDByV1gzeA?oc=5",
+              "published_at": "2026-12-21T02:07:00Z",
+              "headline": "[토토 투데이] 14경기 결과 모두 맞혔다! 축구토토 승무패 76회차 1등 단 1건…12억 1349만 원 받는다"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        0,
         0,
         4
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 16
+    },
+    {
+      "topic": {
+        "id": "c0740aec8c1943e756e5",
+        "category": "기술·과학",
+        "title": "“AI, 손동작만으로 스마트폰 비번 파악까지” [잇슈 SNS]",
+        "summary": "“AI, 손동작만으로 스마트폰 비번 파악까지” [잇슈 SNS]",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 61시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘“AI, 손동작만으로 스마트폰 비번 파악까지” [잇슈 SNS]’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+        "source": "KBS 뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5odmZ1R1d1Tzh1RzhXRUhJdE1mQXlvNW0xbnE3WlkyXzFZSTJDVWcwandIM25TWGdJYVlkMUUxcjB4dW85N3V3Y2Z4TXpZVDFpbC1nNDlFOGR3N2M?oc=5",
+        "published_at": "2026-12-20T22:29:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 4,
+          "span_hours": 61.5,
+          "first_report_at": "2026-12-19T08:05:38Z",
+          "last_report_at": "2026-12-21T21:33:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42Z3RZY09KeFhSRlQxQzM0WEJIMXhVcmhQWXdsN3JrZUQ3SU1ieDZLd0dwbjlqMy1Vb0RNam91OEZpeXRKSXRCOE11aU42MFY1X2J6LXBPMzVyc1HSAWBBVV95cUxPaGVNN2pVQ3pTUFhDaUNYUHRUWS1IaU9BNUlLeXNTbzIzNy1ndVhMSDRXT3NHRTBUczRSVldyXzY2aDF0b3h1M1dsVFRfYWNKSjd3RXlhTlJiNlZUczJ6Mk0?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYc1dDM3RjMTBHTDBJSEJlYnJwR1czUDdnS2VWS2VXdkdIR0hzT2V1TDhLVVRBUHhweW90cXRqXy04OG1ONnpRRC1GSHYtWnhMS1htV2tqZEVWTGpzY2c?oc=5",
+          "sources": [
+            {
+              "name": "YTN",
+              "group": "ytn.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYc1dDM3RjMTBHTDBJSEJlYnJwR1czUDdnS2VWS2VXdkdIR0hzT2V1TDhLVVRBUHhweW90cXRqXy04OG1ONnpRRC1GSHYtWnhMS1htV2tqZEVWTGpzY2c?oc=5",
+              "published_at": "2026-12-21T21:33:00Z",
+              "headline": "손동작만 보고도 스마트폰 비밀번호 풀어내는 AI [앵커리포트]"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5odmZ1R1d1Tzh1RzhXRUhJdE1mQXlvNW0xbnE3WlkyXzFZSTJDVWcwandIM25TWGdJYVlkMUUxcjB4dW85N3V3Y2Z4TXpZVDFpbC1nNDlFOGR3N2M?oc=5",
+              "published_at": "2026-12-20T22:29:00Z",
+              "headline": "“AI, 손동작만으로 스마트폰 비번 파악까지” [잇슈 SNS]"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42Z3RZY09KeFhSRlQxQzM0WEJIMXhVcmhQWXdsN3JrZUQ3SU1ieDZLd0dwbjlqMy1Vb0RNam91OEZpeXRKSXRCOE11aU42MFY1X2J6LXBPMzVyc1HSAWBBVV95cUxPaGVNN2pVQ3pTUFhDaUNYUHRUWS1IaU9BNUlLeXNTbzIzNy1ndVhMSDRXT3NHRTBUczRSVldyXzY2aDF0b3h1M1dsVFRfYWNKSjd3RXlhTlJiNlZUczJ6Mk0?oc=5",
+              "published_at": "2026-12-19T08:05:38Z",
+              "headline": "\"AI로 파쇄문서 복원, 손동작만으로 스마트폰 비번 파악까지\""
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        2,
+        1,
+        1
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
@@ -1434,8 +1371,8 @@
       "source_groups": 3,
       "daily_sources": [
         2,
-        0,
-        1
+        1,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
@@ -1445,55 +1382,55 @@
     },
     {
       "topic": {
-        "id": "6a3752fef1febf132053",
+        "id": "934d0683338ac6b63da7",
         "category": "스포츠",
-        "title": "모레노 “내가 이끄는 韓 대표팀 주장은 손흥민”",
-        "summary": "모레노 “내가 이끄는 韓 대표팀 주장은 손흥민”",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 40시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘모레노 “내가 이끄는 韓 대표팀 주장은 손흥민”’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블",
+        "summary": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 36시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "동아일보",
-        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hdmpPZ1BaZXJaSl95LXJqMkNxNm9OVGxxSElSc0VXQVNLUUtOa0czS3VtZ0N2UjVRQnJNQ1FBaDVPTEc4ZFNYS1gxT3lsanAycFFYWGVhX0NpMzJweDlLNWJpcVdlcTduS3NIb21OVW1obU5I0gFmQVVfeXFMTXZIdUhXSlF3TV9ZNDJERkRQSlJkWml6LV9idGJMR2F2eThwaVdGNHNFQ2hQRzdtMEpTeFZrVVd4R0RQcVRyNjNfd3NoZzZlcGpfZTJCanhyMVRvaVJ2TGdqc3NrdUdn?oc=5",
-        "published_at": "2026-12-18T16:40:00Z",
+        "source": "조선일보",
+        "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NT21HX0JWZ05EV1pORUhGaUNmNkpXUWY0dVMycW1td1hTNkpRUzV0VjdXeThEck1ROTI0Z1FuWTFNZGlTblBEcjJicElNYV9QRjYtZDNUb3JWdmZWVWJrM2pWZDdsXzdJajkyVTBFS0JXYmFhWTRF?oc=5",
+        "published_at": "2026-12-21T12:48:00Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 40.5,
-          "first_report_at": "2026-12-18T15:45:15Z",
-          "last_report_at": "2026-12-20T08:15:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc0N3RzZ0ZE5vZXhJakdzWVpsenFwSUNhdkNqd2tuOGsxQ0Z0TE9ZcDB3RFhsSnVienhpUVhlUWJuWU02Q0JVR29NMlhUbmdYSTNpdUZKTTRaMnRkX1k3T1gwRmlrNzdzRERBTzhkOG5EdnJXT29YSmV5alVDWmpQc3hyOA?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4temhDaUFHakFfazAtVm1VaDVhUTQ0amo5X3NoenZNc0xOdUZyYVEycXBYLVd0VUdQVUhZRUV0TUMtaXBEWUkwU2c1M3cxdWxQV2NWdkc0MDl5U3lkdFE?oc=5",
+          "report_count": 4,
+          "span_hours": 36.0,
+          "first_report_at": "2026-12-20T00:51:00Z",
+          "last_report_at": "2026-12-21T12:48:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uY3RnU3Nna2ZXQ2RyRUVRQkVqdlJqQWhHSmJYczF0ZEdET2hELTlMSFJVQktuWTk1OWlSQTFHWF95cUZCblhMdzZ6Y1dUNFRSZ2hoby1IeUJlUkFfNTY2X1pNaERmOU5HZlE?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NT21HX0JWZ05EV1pORUhGaUNmNkpXUWY0dVMycW1td1hTNkpRUzV0VjdXeThEck1ROTI0Z1FuWTFNZGlTblBEcjJicElNYV9QRjYtZDNUb3JWdmZWVWJrM2pWZDdsXzdJajkyVTBFS0JXYmFhWTRF?oc=5",
           "sources": [
-            {
-              "name": "YTN",
-              "group": "ytn.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4temhDaUFHakFfazAtVm1VaDVhUTQ0amo5X3NoenZNc0xOdUZyYVEycXBYLVd0VUdQVUhZRUV0TUMtaXBEWUkwU2c1M3cxdWxQV2NWdkc0MDl5U3lkdFE?oc=5",
-              "published_at": "2026-12-20T08:15:00Z",
-              "headline": "모레노, '주장 손흥민' 무한 신뢰...경기력이 관건"
-            },
-            {
-              "name": "동아일보",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hdmpPZ1BaZXJaSl95LXJqMkNxNm9OVGxxSElSc0VXQVNLUUtOa0czS3VtZ0N2UjVRQnJNQ1FBaDVPTEc4ZFNYS1gxT3lsanAycFFYWGVhX0NpMzJweDlLNWJpcVdlcTduS3NIb21OVW1obU5I0gFmQVVfeXFMTXZIdUhXSlF3TV9ZNDJERkRQSlJkWml6LV9idGJMR2F2eThwaVdGNHNFQ2hQRzdtMEpTeFZrVVd4R0RQcVRyNjNfd3NoZzZlcGpfZTJCanhyMVRvaVJ2TGdqc3NrdUdn?oc=5",
-              "published_at": "2026-12-18T16:40:00Z",
-              "headline": "모레노 “내가 이끄는 韓 대표팀 주장은 손흥민”"
-            },
             {
               "name": "조선일보",
               "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc0N3RzZ0ZE5vZXhJakdzWVpsenFwSUNhdkNqd2tuOGsxQ0Z0TE9ZcDB3RFhsSnVienhpUVhlUWJuWU02Q0JVR29NMlhUbmdYSTNpdUZKTTRaMnRkX1k3T1gwRmlrNzdzRERBTzhkOG5EdnJXT29YSmV5alVDWmpQc3hyOA?oc=5",
-              "published_at": "2026-12-18T15:45:15Z",
-              "headline": "임시 꼬리표 뗀 모레노 \"주장은 계속 손흥민\""
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NT21HX0JWZ05EV1pORUhGaUNmNkpXUWY0dVMycW1td1hTNkpRUzV0VjdXeThEck1ROTI0Z1FuWTFNZGlTblBEcjJicElNYV9QRjYtZDNUb3JWdmZWVWJrM2pWZDdsXzdJajkyVTBFS0JXYmFhWTRF?oc=5",
+              "published_at": "2026-12-21T12:48:00Z",
+              "headline": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블"
+            },
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xMHdBd1FsMnhnNmRtZHhVbFJsNGtOajlrX0pjWWlUR3QxTzZMTnZkblBXdkJjcDNVSlk5cHhycjJUT1AzRm5YLTJjbUR4NUE5bWoxVHB1VW1iQQ?oc=5",
+              "published_at": "2026-12-21T12:28:07Z",
+              "headline": "프로농구 LG, KCC 꺾고 5연승 질주…마레이 트리플더블"
+            },
+            {
+              "name": "한겨레",
+              "group": "hani.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uY3RnU3Nna2ZXQ2RyRUVRQkVqdlJqQWhHSmJYczF0ZEdET2hELTlMSFJVQktuWTk1OWlSQTFHWF95cUZCblhMdzZ6Y1dUNFRSZ2hoby1IeUJlUkFfNTY2X1pNaERmOU5HZlE?oc=5",
+              "published_at": "2026-12-20T00:51:00Z",
+              "headline": "프로농구 KCC, 연고 지역 유소년 선수에 3000만원 상당 용품 후원"
             }
           ]
         }
       },
       "source_groups": 3,
       "daily_sources": [
-        2,
+        0,
         1,
-        0
+        2
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
@@ -1503,55 +1440,55 @@
     },
     {
       "topic": {
-        "id": "268407f7709b54b1e6a7",
+        "id": "0007550fa17a10f695a3",
         "category": "스포츠",
-        "title": "프로야구 두산, FA 포수 박동원과 4년 총액 50억원 계약",
-        "summary": "프로야구 두산, FA 포수 박동원과 4년 총액 50억원 계약",
-        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 28시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로야구 두산, FA 포수 박동원과 4년 총액 50억원 계약’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "'축구화 닦이' 소리 들은 이강인, 멀티 도움도 소용없었다…스페인 패널들 충격 독설 \"그리즈만 유니폼 입히려 데려왔는데\" 실망감",
+        "summary": "'축구화 닦이' 소리 들은 이강인, 멀티 도움도 소용없었다…스페인 패널들 충격 독설 \"그리즈만 유니폼 입히려 데려왔는데\" 실망감",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 31시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘'축구화 닦이' 소리 들은 이강인, 멀티 도움도 소용없었다…스페인 패널들 충격 독설 \"그리즈만 유니폼 입히려 데려왔는데\" 실망감’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "세계일보",
-        "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hZlNmdk96Q1BGeFE0NEh0UTZrZUl3YW1SbFM0WjU5Yzg2Nl9SRmFmMWw1RjZOOEZoWi1qT1NycVZzQXdjUFp5T1FVbkQ1TzhSbEdJREY3NTI5VmttbEZJV2d5dHJudUNMVmhB?oc=5",
-        "published_at": "2026-12-21T06:03:10Z",
+        "source": "SPOTV NEWS",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWm9RQWtYMjdUVUtlbS1fRUVDXzZuN0o2LUpWVExxUnk5QWFxaHM4NGFnZWtfZWdBc0dtUHhwVFowTXU2NUJSNG95QS1WbXFKb3JsLWtsb0RTU1I0bnRDd19fZ3ZFMk5vM2Y2bVRKSjg?oc=5",
+        "published_at": "2026-12-19T01:49:15Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 3,
-          "report_count": 9,
-          "span_hours": 28.8,
-          "first_report_at": "2026-12-20T01:15:13Z",
-          "last_report_at": "2026-12-21T06:05:42Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QVFpKaDctVlBVbzEzdHFmTnVkVTF5clBIWnhxWGhQVlRKRDE5cnh0dzNzblY4aDY3OXlfREhZRWlJeXVYc2l1Q1d1SkdmdnlUVzFFVW9sZl9QRU3SAWBBVV95cUxQMWVaZ1M4eE1rbjVEWkQyT0xUYXZmdV9hZ2JHZXg4eFY5MzR1V3VYQ3AyZ21aX3dmbnB0ZWt5TGhBUVNaSTJEZ1l4Y182c1J3NTVpY09GcU4tNWgwSWJpNXM?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtOU1Tdm9oU2ZYYWQ2TkV4S0cyTUtlUFM2VnJadGJlQzF2YW9tNjg2TzdLNUowV2VsWUFIbDJJR05xMkRvS212THExaXdMZEY4YmlPMDFCczlaZFQ2ZEJJYmM2eGNvdmswb3lUUTJEbUpKUUpqWE9N0gF3QVVfeXFMT3ZOUHdiUGlSSXBLNE9rSkxhMEdRa1NvamtkMjhrNUdPTjBRNm9mSGFNUU1EbVE2RVlyUUoySzFwRHVLREZnMXlJWGJ0cWZnaWhnSVU0aTg5ZDNPNngyb3pGSW95WjJ5NFpYWTBwU29mLVdKbmNJXzQ?oc=5",
+          "report_count": 3,
+          "span_hours": 31.9,
+          "first_report_at": "2026-12-19T01:49:15Z",
+          "last_report_at": "2026-12-20T09:45:28Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWm9RQWtYMjdUVUtlbS1fRUVDXzZuN0o2LUpWVExxUnk5QWFxaHM4NGFnZWtfZWdBc0dtUHhwVFowTXU2NUJSNG95QS1WbXFKb3JsLWtsb0RTU1I0bnRDd19fZ3ZFMk5vM2Y2bVRKSjg?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zRzUyMVk1Qk1ieDFLVzBiSm9xQkQ0QTFfRUVfWlNOZlVTS1lfOUg0cDZXd2s1Yjk4em1pSGtkMXppeFBwQ3NUZUFscWRrUURTQ3BfZzR2VDQ0U2VjZS1pWDMtSFE5Q1pQcXgtbmVOTkFvTm5VRmJiRjd6bUZSUQ?oc=5",
           "sources": [
             {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtOU1Tdm9oU2ZYYWQ2TkV4S0cyTUtlUFM2VnJadGJlQzF2YW9tNjg2TzdLNUowV2VsWUFIbDJJR05xMkRvS212THExaXdMZEY4YmlPMDFCczlaZFQ2ZEJJYmM2eGNvdmswb3lUUTJEbUpKUUpqWE9N0gF3QVVfeXFMT3ZOUHdiUGlSSXBLNE9rSkxhMEdRa1NvamtkMjhrNUdPTjBRNm9mSGFNUU1EbVE2RVlyUUoySzFwRHVLREZnMXlJWGJ0cWZnaWhnSVU0aTg5ZDNPNngyb3pGSW95WjJ5NFpYWTBwU29mLVdKbmNJXzQ?oc=5",
-              "published_at": "2026-12-21T06:05:42Z",
-              "headline": "프로야구 두산, 포수 박동원과 4년 최대 50억 원에 FA 계약"
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zRzUyMVk1Qk1ieDFLVzBiSm9xQkQ0QTFfRUVfWlNOZlVTS1lfOUg0cDZXd2s1Yjk4em1pSGtkMXppeFBwQ3NUZUFscWRrUURTQ3BfZzR2VDQ0U2VjZS1pWDMtSFE5Q1pQcXgtbmVOTkFvTm5VRmJiRjd6bUZSUQ?oc=5",
+              "published_at": "2026-12-20T09:45:28Z",
+              "headline": "'韓 에이스' 이강인 대굴욕, 주전 선수들 빠졌는데 충격 '선발 제외'→유망주 출격 전망...\"그리즈만 축구화 닦을 수준\" 비판 극복 과제"
             },
             {
-              "name": "세계일보",
-              "group": "segye.com",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hZlNmdk96Q1BGeFE0NEh0UTZrZUl3YW1SbFM0WjU5Yzg2Nl9SRmFmMWw1RjZOOEZoWi1qT1NycVZzQXdjUFp5T1FVbkQ1TzhSbEdJREY3NTI5VmttbEZJV2d5dHJudUNMVmhB?oc=5",
-              "published_at": "2026-12-21T06:03:10Z",
-              "headline": "프로야구 두산, FA 포수 박동원과 4년 총액 50억원 계약"
+              "name": "JTBC",
+              "group": "jtbc.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Nb2YzX0xTTWs4YjVkT25uQ3NiOGo4dGFnWGlWQmpxRFJ5RzB0NC1NbTRRMUxGVkNxcWVEeUlMMkYxMFp0eTBYNm5UMDNVY3VRQmc?oc=5",
+              "published_at": "2026-12-19T03:47:25Z",
+              "headline": "\"그리즈만 축구화 닦아줄 선수가 이강인? 기대 이하야\"...멀티 도움까지 했는데 불똥 뛴 이강인, 왜?"
             },
             {
-              "name": "KBS 뉴스",
-              "group": "fnnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XX2YzVXI0dFJydWlHWTI3TUx2dG5BSkxHVjBIOFpadlpEMUdiWk1oUVRkQW9mNnVDdzZKazgwbUYzSzRDcm5hQmZEMkp0S2xFR2ZmeWlidEI1Ulk?oc=5",
-              "published_at": "2026-12-20T04:26:00Z",
-              "headline": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억원에 계약"
+              "name": "SPOTV NEWS",
+              "group": "spotvnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWm9RQWtYMjdUVUtlbS1fRUVDXzZuN0o2LUpWVExxUnk5QWFxaHM4NGFnZWtfZWdBc0dtUHhwVFowTXU2NUJSNG95QS1WbXFKb3JsLWtsb0RTU1I0bnRDd19fZ3ZFMk5vM2Y2bVRKSjg?oc=5",
+              "published_at": "2026-12-19T01:49:15Z",
+              "headline": "'축구화 닦이' 소리 들은 이강인, 멀티 도움도 소용없었다…스페인 패널들 충격 독설 \"그리즈만 유니폼 입히려 데려왔는데\" 실망감"
             }
           ]
         }
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
         2,
-        2
+        1,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
@@ -1723,8 +1660,8 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
-        3,
+        2,
+        1,
         0
       ],
       "tracking_hours": 0.0,
@@ -1782,14 +1719,72 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        2,
-        1
+        3,
+        0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 25
+    },
+    {
+      "topic": {
+        "id": "be9b9c1d3277093d457d",
+        "category": "스포츠",
+        "title": "\"이강인이 공 받으면 모든 게 느려져\" 韓 축구 에이스가 어쩌다...\"그리즈만 축구화 닦는 수준\" 이어 또 西 혹평 터졌다",
+        "summary": "\"이강인이 공 받으면 모든 게 느려져\" 韓 축구 에이스가 어쩌다...\"그리즈만 축구화 닦는 수준\" 이어 또 西 혹평 터졌다",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 15시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘\"이강인이 공 받으면 모든 게 느려져\" 韓 축구 에이스가 어쩌다...\"그리즈만 축구화 닦는 수준\" 이어 또 西 혹평 터졌다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "머니투데이",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZGJLcS1yYmNYTHlSbDZMYm1OU0hPZUdibExwMG5TeG1helEtMTlrT1Rac196QnB2bUtwSlJscWpsR2lVNllMVm1meU8wdlpCb0x5YThnNzlRb3JGeTFyaDFNeTdrT05PdEHSAW9BVV95cUxObVcyNG91MFlFcFoxTHlHajJGa3gwclBrekhVUUVzcnFpQ2xqV3N2TkFsT1gwVFd3dGJSRk01WUM0djR5VENEbTRFNDFGOTZTT2hfbm5iMFJYekhsOUVLWVFpMWFzTUJFam5vNDNXNEE?oc=5",
+        "published_at": "2026-12-21T06:54:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 15.9,
+          "first_report_at": "2026-12-21T06:54:00Z",
+          "last_report_at": "2026-12-21T22:48:34Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZGJLcS1yYmNYTHlSbDZMYm1OU0hPZUdibExwMG5TeG1helEtMTlrT1Rac196QnB2bUtwSlJscWpsR2lVNllMVm1meU8wdlpCb0x5YThnNzlRb3JGeTFyaDFNeTdrT05PdEHSAW9BVV95cUxObVcyNG91MFlFcFoxTHlHajJGa3gwclBrekhVUUVzcnFpQ2xqV3N2TkFsT1gwVFd3dGJSRk01WUM0djR5VENEbTRFNDFGOTZTT2hfbm5iMFJYekhsOUVLWVFpMWFzTUJFam5vNDNXNEE?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMczR0Mlp0VjdBREIxVjhuSGJ0ZXVONWVEcUVNWDUxY2hzZzF1Mjh4Y1BCcW5Ic2g3d1EwT3BGbE5ETXN6S0hmWm1hMURDTUN3cFcxeGtpWUlqbVhTdFJWS2stc0lTc0Y5Q1RJTXdHcmpNQQ?oc=5",
+          "sources": [
+            {
+              "name": "스포츠동아",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMczR0Mlp0VjdBREIxVjhuSGJ0ZXVONWVEcUVNWDUxY2hzZzF1Mjh4Y1BCcW5Ic2g3d1EwT3BGbE5ETXN6S0hmWm1hMURDTUN3cFcxeGtpWUlqbVhTdFJWS2stc0lTc0Y5Q1RJTXdHcmpNQQ?oc=5",
+              "published_at": "2026-12-21T22:48:34Z",
+              "headline": "‘그리즈만 축구화나 닦는 수준’ 이강인에 충격 비판→‘스타일 바꿀까’"
+            },
+            {
+              "name": "SPOTV NEWS",
+              "group": "spotvnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQbVNsSWV4S1hSWlA0cVlqbFN6bklaVkllQkg1TFA0REtxOWI5Nm9VMHdPbzBncFNuUndFY0VoNGg0UHpQN2YwLW5vUnRyRHNmTzdHbXhaWnY4SV9ZVm9WNGo4RVVyZW1UZF9qNnpOYWU?oc=5",
+              "published_at": "2026-12-21T16:52:27Z",
+              "headline": "\"이강인이 공을 받으면 모든 게 지체된다\" 드리블 성공률 100% 찍고도 이런 혹평을…스페인서 충격 평가 나왔다 \"LEE 원터치 플레이 불가→그리즈만 대체 못 해\""
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZGJLcS1yYmNYTHlSbDZMYm1OU0hPZUdibExwMG5TeG1helEtMTlrT1Rac196QnB2bUtwSlJscWpsR2lVNllMVm1meU8wdlpCb0x5YThnNzlRb3JGeTFyaDFNeTdrT05PdEHSAW9BVV95cUxObVcyNG91MFlFcFoxTHlHajJGa3gwclBrekhVUUVzcnFpQ2xqV3N2TkFsT1gwVFd3dGJSRk01WUM0djR5VENEbTRFNDFGOTZTT2hfbm5iMFJYekhsOUVLWVFpMWFzTUJFam5vNDNXNEE?oc=5",
+              "published_at": "2026-12-21T06:54:00Z",
+              "headline": "\"이강인이 공 받으면 모든 게 느려져\" 韓 축구 에이스가 어쩌다...\"그리즈만 축구화 닦는 수준\" 이어 또 西 혹평 터졌다"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        0,
+        0,
+        3
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 26
     },
     {
       "topic": {
@@ -1839,15 +1834,73 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
-        3,
+        1,
+        2,
         0
       ],
       "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 26
+      "rank": 27
+    },
+    {
+      "topic": {
+        "id": "352a6563ec34c47637db",
+        "category": "문화·예술",
+        "title": "우수 신작 창작지원…예술위 '창작산실 올해의신작' 26편 공개",
+        "summary": "우수 신작 창작지원…예술위 '창작산실 올해의신작' 26편 공개",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 10시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘우수 신작 창작지원…예술위 '창작산실 올해의신작' 26편 공개’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "연합뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16MDFEMUdhUzJrR3VIb1FzblM3clUxZnJELWJpSndzNGNzMVJSMWFCRV9tVHh3WlE2MDg0LVZ3MjlVMW5zcTgydDZVVC13ZnJwVDdNandZaEZ2SkHSAWBBVV95cUxOTkxEZW5XWV9Ta2xJS1dHSUxmYjlNdnZhSWZIaS1mVFM4cm1rakpxUFNNRG9UM2RfZTJ1X01tNTY4UFJjVHRrQjJaTmpZd1lpbGhuWFZQaHB6NHJQYy0wQWs?oc=5",
+        "published_at": "2026-12-21T08:39:12Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 10.8,
+          "first_report_at": "2026-12-21T08:39:12Z",
+          "last_report_at": "2026-12-21T19:30:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16MDFEMUdhUzJrR3VIb1FzblM3clUxZnJELWJpSndzNGNzMVJSMWFCRV9tVHh3WlE2MDg0LVZ3MjlVMW5zcTgydDZVVC13ZnJwVDdNandZaEZ2SkHSAWBBVV95cUxOTkxEZW5XWV9Ta2xJS1dHSUxmYjlNdnZhSWZIaS1mVFM4cm1rakpxUFNNRG9UM2RfZTJ1X01tNTY4UFJjVHRrQjJaTmpZd1lpbGhuWFZQaHB6NHJQYy0wQWs?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9udlpUR0FtajZrbU5jTkYzVHU2YnIySkNGRVV5dTZFd2VFUVpia0FzVUFkZXlZbWZKcnRCNzE3cmpJQ0JsdzNtRjR2RXIxcG9YcHhjTTJtZk0?oc=5",
+          "sources": [
+            {
+              "name": "국민일보",
+              "group": "kmib.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9udlpUR0FtajZrbU5jTkYzVHU2YnIySkNGRVV5dTZFd2VFUVpia0FzVUFkZXlZbWZKcnRCNzE3cmpJQ0JsdzNtRjR2RXIxcG9YcHhjTTJtZk0?oc=5",
+              "published_at": "2026-12-21T19:30:00Z",
+              "headline": "예술위, ‘공연예술창작산실 올해의신작’ 26편 선정"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTd2JVYnNDU24xVnoyMTRiZTRnQjBNSDN6Q0paS2FhNEdWcHA3TGxKTTg3SVcxZWtYZ0FzTUo0OWxTSEJWMmtYNDdIdGdSdlhkS2dmenRNQUF2QUxOOTctdtIBeEFVX3lxTE5hN0xSb2d3UnhDdkVKWnBVS3FscC1yWVV2VlBFYmVYSThqZE9WV1RNQVRqZV9wMTBVU0tLV3RzZTNsa3dSaWRDQ1lKV3lQa3p4OXpoY0M5VkVBN25nRDdiTjJJWnJ3bGRHMkptMW9ZQXV4eGFkWFZZUQ?oc=5",
+              "published_at": "2026-12-21T08:52:03Z",
+              "headline": "연극·뮤지컬·오페라·무용…예술위, 내년 신작 26편 지원"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16MDFEMUdhUzJrR3VIb1FzblM3clUxZnJELWJpSndzNGNzMVJSMWFCRV9tVHh3WlE2MDg0LVZ3MjlVMW5zcTgydDZVVC13ZnJwVDdNandZaEZ2SkHSAWBBVV95cUxOTkxEZW5XWV9Ta2xJS1dHSUxmYjlNdnZhSWZIaS1mVFM4cm1rakpxUFNNRG9UM2RfZTJ1X01tNTY4UFJjVHRrQjJaTmpZd1lpbGhuWFZQaHB6NHJQYy0wQWs?oc=5",
+              "published_at": "2026-12-21T08:39:12Z",
+              "headline": "우수 신작 창작지원…예술위 '창작산실 올해의신작' 26편 공개"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        0,
+        0,
+        3
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 28
     },
     {
       "topic": {
@@ -1905,7 +1958,7 @@
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 27
+      "rank": 29
     },
     {
       "topic": {
@@ -1949,122 +2002,6 @@
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iOVBkakI3REM0UU85LW5RZ2JiM1h2XzZDWVoydWxrdGdzM2dzZGY2dXI4a21FYVpMbXRyTENsRUJyWDRiSXE3blZGcnFCOV9NVlRLNzQ5RXY3dzA?oc=5",
               "published_at": "2026-12-19T02:26:00Z",
               "headline": "야구선수·치어리더 커플 탄생…'1차 지명 출신' SSG 정동윤, 강지은과 열애"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        3,
-        0,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 28
-    },
-    {
-      "topic": {
-        "id": "6b3462b4f58709f1b701",
-        "category": "연예",
-        "title": "“달라이 라마 복장에서 영감”... 中, 할리우드 영화 ‘듄3’ 시사회 돌연 취소",
-        "summary": "“달라이 라마 복장에서 영감”... 中, 할리우드 영화 ‘듄3’ 시사회 돌연 취소",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘“달라이 라마 복장에서 영감”... 中, 할리우드 영화 ‘듄3’ 시사회 돌연 취소’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "조선일보",
-        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQm41aC0xXzBCLV8zeEhHRkc3M2F3NDZpd1c1Ti1qeUkxS1AxSW1kNlZHVGU1UlpjdjdUZDg2ZDIwUE9VODdFdGJYWl9PSVFCTWhDVkRFX1JHajZtUWU3ZHpYTDF1TERSbW9aelpsVUthdnE0WS1KQ3pVblJrb0h1ZFNlQzJkWGxjU09OU1dCRWxQVWk0UlFDOThqQ2Fvdw?oc=5",
-        "published_at": "2026-12-20T02:04:50Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 5.3,
-          "first_report_at": "2026-12-20T02:04:50Z",
-          "last_report_at": "2026-12-20T07:23:05Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQm41aC0xXzBCLV8zeEhHRkc3M2F3NDZpd1c1Ti1qeUkxS1AxSW1kNlZHVGU1UlpjdjdUZDg2ZDIwUE9VODdFdGJYWl9PSVFCTWhDVkRFX1JHajZtUWU3ZHpYTDF1TERSbW9aelpsVUthdnE0WS1KQ3pVblJrb0h1ZFNlQzJkWGxjU09OU1dCRWxQVWk0UlFDOThqQ2Fvdw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMTNhcERvQnVCYXp4anU3RWduYUhidXBTSE5QaDc4ZXVNZG1aWGJTLTZpb0JDTXM5NjhMRmYxWC1kU2ZrSGlvZFV0X1FuMG5Qd2lvSHplM1lsZENYd1R6eklXeGtuQ3BTcDA0TFZZT1Badnh6Q3dz?oc=5",
-          "sources": [
-            {
-              "name": "서울신문",
-              "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMTNhcERvQnVCYXp4anU3RWduYUhidXBTSE5QaDc4ZXVNZG1aWGJTLTZpb0JDTXM5NjhMRmYxWC1kU2ZrSGlvZFV0X1FuMG5Qd2lvSHplM1lsZENYd1R6eklXeGtuQ3BTcDA0TFZZT1Badnh6Q3dz?oc=5",
-              "published_at": "2026-12-20T07:23:05Z",
-              "headline": "“달라이 라마에 의상 영감” 한마디에 영화 ‘듄3’ 중국서 날벼락"
-            },
-            {
-              "name": "매일경제",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wUlpGTFZIWFplUXFwU0tuVVBjX29tRmpHdkJzbHlCOEp4enUxQ3FwakJlX09IRVFyVnJ4SmZhQjJ3eldick9WYnNSS3Z2cFBJNkEtNA?oc=5",
-              "published_at": "2026-12-20T02:28:16Z",
-              "headline": "“달라이 라마”에 화들짝…中 정부 영화 ‘듄3’ 시사회 취소"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQm41aC0xXzBCLV8zeEhHRkc3M2F3NDZpd1c1Ti1qeUkxS1AxSW1kNlZHVGU1UlpjdjdUZDg2ZDIwUE9VODdFdGJYWl9PSVFCTWhDVkRFX1JHajZtUWU3ZHpYTDF1TERSbW9aelpsVUthdnE0WS1KQ3pVblJrb0h1ZFNlQzJkWGxjU09OU1dCRWxQVWk0UlFDOThqQ2Fvdw?oc=5",
-              "published_at": "2026-12-20T02:04:50Z",
-              "headline": "“달라이 라마 복장에서 영감”... 中, 할리우드 영화 ‘듄3’ 시사회 돌연 취소"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        0,
-        3,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 29
-    },
-    {
-      "topic": {
-        "id": "0b0f3f82a8efbeed0130",
-        "category": "연예",
-        "title": "중·고생 100명 만난 김상환 헌재소장…헌법 토크콘서트 참석",
-        "summary": "중·고생 100명 만난 김상환 헌재소장…헌법 토크콘서트 참석",
-        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘중·고생 100명 만난 김상환 헌재소장…헌법 토크콘서트 참석’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "한국경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oS200MGFPazZTaUJGTkxEd2dieHBjZVJPaGkwWk5UOTZkUS1xWkJYQWo0RnlWSDNRSnNlWUliYWxCOG4wT216UnBJdGtRUkJzb3N2TVJDNVNVZw?oc=5",
-        "published_at": "2026-12-19T05:13:52Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 6,
-          "span_hours": 3.3,
-          "first_report_at": "2026-12-19T01:56:49Z",
-          "last_report_at": "2026-12-19T05:13:52Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uNi1qYjFPaW56LWlXdmg5dGpXa2cweVNPR1hmUDZjMzc0bk9kVzJYaXdTRHJvZ3JDOUs3NUJQMWxvTlU1dTBvWkEwUzVYYk9LUVdKaTJXVEVDOHJrSUI5cC1aZXJEMHdXeVU2LUFaQTFlQ0RUbjRNV9IBeEFVX3lxTE1uNi1qYjFPaW56LWlXdmg5dGpXa2cweVNPR1hmUDZjMzc0bk9kVzJYaXdTRHJvZ3JDOUs3NUJQMWxvTlU1dTBvWkEwUzVYYk9LUVdKaTJXVEVDOHJrSUI5cC1aZXJEMHdXeVU2LUFaQTFlQ0RUbjRNVw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oS200MGFPazZTaUJGTkxEd2dieHBjZVJPaGkwWk5UOTZkUS1xWkJYQWo0RnlWSDNRSnNlWUliYWxCOG4wT216UnBJdGtRUkJzb3N2TVJDNVNVZw?oc=5",
-          "sources": [
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oS200MGFPazZTaUJGTkxEd2dieHBjZVJPaGkwWk5UOTZkUS1xWkJYQWo0RnlWSDNRSnNlWUliYWxCOG4wT216UnBJdGtRUkJzb3N2TVJDNVNVZw?oc=5",
-              "published_at": "2026-12-19T05:13:52Z",
-              "headline": "중·고생 100명 만난 김상환 헌재소장…헌법 토크콘서트 참석"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVi03ZzRqM3EyZ2ZwX3A5MldRekNqRXpDUkxNUFpORDJhLVdsNlVmNmFSMmRQOVdBRWYtckZwZkF2QkhWblRKV3psVUJfQUc3Y0dpZk5qcUh0MEhtM1AwZQ?oc=5",
-              "published_at": "2026-12-19T02:33:30Z",
-              "headline": "토크 콘서트 참석한 김상환 헌재소장"
-            },
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IZGMxMjgwcEFiMnJuZzd4dFg2T2tmRjBpNm9LNEVNOUxmQllUbDRqZ3FQWGxUUmtWVW1zYzRsdGw3VFN4cnNFanJoOA?oc=5",
-              "published_at": "2026-12-19T02:12:40Z",
-              "headline": "김상환 헌재소장, 청소년들과 토크콘서트"
             }
           ]
         }
