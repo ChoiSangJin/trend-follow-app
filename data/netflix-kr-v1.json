@@ -3,11 +3,10 @@
   "country": "KR",
   "source_url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
   "chart_url": "https://www.netflix.com/tudum/top10/south-korea",
-  "fetched_at": "2026-12-25T13:40:32.478860+00:00",
+  "fetched_at": "2026-12-25T22:49:57.270510+00:00",
   "weeks": [
     {
       "week": "2026-12-20",
-      "previous_available": true,
       "charts": {
         "TV": [
           {
@@ -16,7 +15,17 @@
             "season": "Tantara: Limited Series",
             "rank": 1,
             "previous_rank": 1,
-            "weeks_in_top10": 2
+            "weeks_in_top10": 2,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81987919?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81987919?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81987919?locale=ko-KR",
+              "synopsis": "화려한 무대를 동경하던 이들이 저마다의 꿈을 품고 거칠고 치열한 1970년대 연예계에 뛰어든다. 가진 것은 없어도, 눈물을 삼키고 서로를 의지하며 성공을 향해 나아간다.",
+              "synopsis_language": "ko",
+              "local_title": "천천히 강렬하게",
+              "kind": "드라마",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXZpkjEJaDCzxIVXXTq_E_rTqL7Xs3H-cgP4XEF4leV3zjeQ3l-g1s0GYVOSSKSZYkdKvdcDCDc7B8T9vEe1yWcn94gC4e6ySOFw.jpg?r=e9b"
+            }
           },
           {
             "id": "TV:Good Partner|Good Partner: Season 2",
@@ -24,7 +33,14 @@
             "season": "Good Partner: Season 2",
             "rank": 2,
             "previous_rank": 2,
-            "weeks_in_top10": 5
+            "weeks_in_top10": 5,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/83355633?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "With her divorce firm booming, Eun-kyung hires a tenacious lawyer just as a former classmate moves in upstairs and tries to lure away her clients.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:Gift|Gift: Limited Series",
@@ -32,7 +48,17 @@
             "season": "Gift: Limited Series",
             "rank": 3,
             "previous_rank": 3,
-            "weeks_in_top10": 3
+            "weeks_in_top10": 3,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "synopsis": "벼랑 끝에 몰린 야구 코치. 어느 날, 선수들의 재능을 한눈에 알아보는 신비한 능력이 생긴다. 그는 그 특별한 힘을 무기로, 패배에 익숙해진 고교 야구팀을 승리로 이끌기 위한 승부에 나선다.",
+              "synopsis_language": "ko",
+              "local_title": "기프트",
+              "kind": "드라마",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdaKTeC2LpssUwCrg60tizf2DY_Cp5FlpDMxkP5fxhcBTiFTpJlQBwVhS4-GXeYqyvp7Nim_LADwQwkyv1HAxfcn-_y9aPS1RI8I.jpg?r=0c4"
+            }
           },
           {
             "id": "TV:100 Days of Deception|100 Days of Deception: Limited Series",
@@ -48,7 +74,7 @@
               "synopsis": "자유를 찾아 미국행을 꿈꾸던 경성 최고의 소매치기. 조선총독부에 잠입해 기밀을 훔치는 임무를 맡게 된 그녀는 뜻밖에도 표적의 아들과 사랑에 빠지고 만다.",
               "synopsis_language": "ko",
               "local_title": "100일의 거짓말",
-              "image_url": "https://occ-0-3012-33.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjaHdvkvOI9jYdxPopZ1d16mk0cKKql5lmESExNt3xm5Ao9hRh0hqZpUIJ4TgjYX8KlrMhRcLHNTVTw52PXCkjQdJq1bgCH7I4i.jpg?r=4a1"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjaHdvkvOI9jYdxPopZ1d16mk0cKKql5lmESExNt3xm5Ao9hRh0hqZpUIJ4TgjYX8KlrMhRcLHNTVTw52PXCkjQdJq1bgCH7I4i.jpg?r=4a1"
             }
           },
           {
@@ -57,7 +83,14 @@
             "season": "Nine to Six: Season1",
             "rank": 5,
             "previous_rank": 5,
-            "weeks_in_top10": 4
+            "weeks_in_top10": 4,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/83373837?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "A false accusation threatens a deputy manager's job as she navigates corporate rivalries alongside a kindly intern and a director who sees her potential.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:Sword & Silence|Sword & Silence: Season 1",
@@ -65,7 +98,14 @@
             "season": "Sword & Silence: Season 1",
             "rank": 6,
             "previous_rank": 7,
-            "weeks_in_top10": 6
+            "weeks_in_top10": 6,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/82799831?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "Six centuries of war have left the Three Kingdoms in turmoil. Facing powerful rivals, a small nation fights to unite a divided land.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:I am Solo|I am Solo: Part 34 - 35",
@@ -73,7 +113,17 @@
             "season": "I am Solo: Part 34 - 35",
             "rank": 7,
             "previous_rank": 8,
-            "weeks_in_top10": 11
+            "weeks_in_top10": 11,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "synopsis": "외로움은 겪을 만큼 겪었다! 솔로 탈출을 간절히 원하는 싱글 남녀들이 사랑과 결혼 상대를 찾아 나섰다. 데이트의 설렘은 물론, 로맨스의 온갖 우여곡절을 고스란히 담아낸 현실 연애 프로그램.",
+              "synopsis_language": "ko",
+              "local_title": "나는 솔로",
+              "kind": "예능",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUu8iUFU8E9OxgzebnZ6HTNqZtREpqFSaDHEAH25iYyZIWEuUSGoXL6GyVTdWmirkxv5alpLVutThtS0AYFr26tVxqyAuVCMz_ry.jpg?r=b55"
+            }
           },
           {
             "id": "TV:The Blue Road|The Blue Road: Limited Series",
@@ -81,7 +131,16 @@
             "season": "The Blue Road: Limited Series",
             "rank": 8,
             "previous_rank": 6,
-            "weeks_in_top10": 5
+            "weeks_in_top10": 5,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "synopsis": "잔혹한 죽음. 의문의 메시지. 국경을 넘어 반복되는 살인 사건의 수사를 위해 양국의 형사가 공조한다. 범인은 대체 무엇을 말하려는 걸까. 진실은 가까운 곳에 있을지 모른다.",
+              "synopsis_language": "ko",
+              "local_title": "푸른길",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbmHTxtjtdts0wwt04ZdbhiJ29srNVLIt7Jzl0QBWtK9sptwhSi34xgw7PFT1ghoE9fl01WtFzoQADZKECZZigcotTu8WuFHwnuC.jpg?r=01c"
+            }
           },
           {
             "id": "TV:Signal|Signal: Limited Series",
@@ -89,7 +148,16 @@
             "season": "Signal: Limited Series",
             "rank": 9,
             "previous_rank": null,
-            "weeks_in_top10": 1
+            "weeks_in_top10": 1,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/80987077?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/80987077?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/80987077?locale=ko-KR",
+              "synopsis": "과거와 현재를 잇는 무전기를 통해 대화를 나누는 1989년의 형사와 2015년의 프로파일러. 그리고 두 사람 모두와 연결되어 있는 또 한 명의 형사. 사건을 해결하고 정의를 실현하기 위한 기묘한 공조 수사가 시작된다.",
+              "synopsis_language": "ko",
+              "local_title": "시그널",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf2KUq-vITAO7CFDrEY5-x_rzQyVisuraIWYvSB6oan8G52H_jcjsCLj3gq2SlorBn9PT-R4uKKNxx2P7xKdoZLNrseLAUMpAR55.jpg?r=cd6"
+            }
           },
           {
             "id": "TV:Special Ops: Lioness|Special Ops: Lioness: Season 1",
@@ -97,7 +165,14 @@
             "season": "Special Ops: Lioness: Season 1",
             "rank": 10,
             "previous_rank": 9,
-            "weeks_in_top10": 2
+            "weeks_in_top10": 2,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/81939829?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "A CIA operative juggles motherhood with her job leading an undercover unit on high-risk missions as she sends her new Marine recruit out into the field.",
+              "synopsis_language": "en"
+            }
           }
         ],
         "Films": [
@@ -156,11 +231,13 @@
             "previous_rank": null,
             "weeks_in_top10": 1,
             "metadata": {
-              "source_url": "https://www.netflix.com/tudum/top10/south-korea",
+              "source_url": "https://www.netflix.com/kr/title/83101758?locale=ko-KR",
               "title_url": "https://www.netflix.com/kr/title/83101758?locale=ko-KR",
-              "watch_url": "https://www.netflix.com/tudum/top10/south-korea",
-              "synopsis": "Two teenage outcasts fall under the tutelage of an eccentric, unpredictable kung fu master — and land in the middle of a centuries-old martial arts feud.",
-              "synopsis_language": "en"
+              "watch_url": "https://www.netflix.com/kr/title/83101758?locale=ko-KR",
+              "synopsis": "학교에서 겉돌던 두 소년이 어디로 튈지 모르는 괴짜 쿵푸 고수의 제자가 되면서, 수백 년 동안 이어져 온 무술 고수들 사이의 불화에 휘말린다.",
+              "synopsis_language": "ko",
+              "local_title": "쿵푸(인터내셔널 컷)",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYOUVoUa1uy-dMgexrDUmNgMHaLwxgqluntZbQHXlhqhfYIVXYTA0ETcXWYWCiHXBoyiu6i6BSXDloBE82hdPfxnMZKAtIzePln6.jpg?r=563"
             }
           },
           {
@@ -220,11 +297,13 @@
             "previous_rank": null,
             "weeks_in_top10": 1,
             "metadata": {
-              "source_url": "https://www.netflix.com/tudum/top10/south-korea",
+              "source_url": "https://www.netflix.com/kr/title/83052781?locale=ko-KR",
               "title_url": "https://www.netflix.com/kr/title/83052781?locale=ko-KR",
-              "watch_url": "https://www.netflix.com/tudum/top10/south-korea",
-              "synopsis": "A single mother who can pull entities from the Further into the living world fights a dead cult leader hunting her daughter.",
-              "synopsis_language": "en"
+              "watch_url": "https://www.netflix.com/kr/title/83052781?locale=ko-KR",
+              "synopsis": "‘더 먼 곳’의 죽은 자들을 현실 세계로 불러들이는 능력을 가진 싱글맘. 자신의 딸을 노리는 죽은 사이비 교주의 음모에 맞서 싸운다.",
+              "synopsis_language": "ko",
+              "local_title": "인시디어스: 그들이 넘어왔다",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbHXuZSJOA_3pmqiS_oUU2j-kzaPRAnVrBer-JQn8fA7zy03ypmPQfDTvJSCk1tq37amAD1tdMgRAmyjJXgKglycOSPg6pD5-X2E.jpg?r=fa8"
             }
           },
           {
@@ -263,7 +342,8 @@
             }
           }
         ]
-      }
+      },
+      "previous_available": true
     },
     {
       "week": "2026-12-13",
@@ -276,7 +356,17 @@
             "season": "Tantara: Limited Series",
             "rank": 1,
             "previous_rank": null,
-            "weeks_in_top10": 1
+            "weeks_in_top10": 1,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81987919?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81987919?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81987919?locale=ko-KR",
+              "synopsis": "화려한 무대를 동경하던 이들이 저마다의 꿈을 품고 거칠고 치열한 1970년대 연예계에 뛰어든다. 가진 것은 없어도, 눈물을 삼키고 서로를 의지하며 성공을 향해 나아간다.",
+              "synopsis_language": "ko",
+              "local_title": "천천히 강렬하게",
+              "kind": "드라마",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXZpkjEJaDCzxIVXXTq_E_rTqL7Xs3H-cgP4XEF4leV3zjeQ3l-g1s0GYVOSSKSZYkdKvdcDCDc7B8T9vEe1yWcn94gC4e6ySOFw.jpg?r=e9b"
+            }
           },
           {
             "id": "TV:Good Partner|Good Partner: Season 2",
@@ -284,7 +374,14 @@
             "season": "Good Partner: Season 2",
             "rank": 2,
             "previous_rank": 1,
-            "weeks_in_top10": 4
+            "weeks_in_top10": 4,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/83355633?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "With her divorce firm booming, Eun-kyung hires a tenacious lawyer just as a former classmate moves in upstairs and tries to lure away her clients.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:Gift|Gift: Limited Series",
@@ -292,7 +389,17 @@
             "season": "Gift: Limited Series",
             "rank": 3,
             "previous_rank": 7,
-            "weeks_in_top10": 2
+            "weeks_in_top10": 2,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "synopsis": "벼랑 끝에 몰린 야구 코치. 어느 날, 선수들의 재능을 한눈에 알아보는 신비한 능력이 생긴다. 그는 그 특별한 힘을 무기로, 패배에 익숙해진 고교 야구팀을 승리로 이끌기 위한 승부에 나선다.",
+              "synopsis_language": "ko",
+              "local_title": "기프트",
+              "kind": "드라마",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdaKTeC2LpssUwCrg60tizf2DY_Cp5FlpDMxkP5fxhcBTiFTpJlQBwVhS4-GXeYqyvp7Nim_LADwQwkyv1HAxfcn-_y9aPS1RI8I.jpg?r=0c4"
+            }
           },
           {
             "id": "TV:100 Days of Deception|100 Days of Deception: Limited Series",
@@ -308,7 +415,7 @@
               "synopsis": "자유를 찾아 미국행을 꿈꾸던 경성 최고의 소매치기. 조선총독부에 잠입해 기밀을 훔치는 임무를 맡게 된 그녀는 뜻밖에도 표적의 아들과 사랑에 빠지고 만다.",
               "synopsis_language": "ko",
               "local_title": "100일의 거짓말",
-              "image_url": "https://occ-0-3012-33.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjaHdvkvOI9jYdxPopZ1d16mk0cKKql5lmESExNt3xm5Ao9hRh0hqZpUIJ4TgjYX8KlrMhRcLHNTVTw52PXCkjQdJq1bgCH7I4i.jpg?r=4a1"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjaHdvkvOI9jYdxPopZ1d16mk0cKKql5lmESExNt3xm5Ao9hRh0hqZpUIJ4TgjYX8KlrMhRcLHNTVTw52PXCkjQdJq1bgCH7I4i.jpg?r=4a1"
             }
           },
           {
@@ -317,7 +424,14 @@
             "season": "Nine to Six: Season1",
             "rank": 5,
             "previous_rank": 4,
-            "weeks_in_top10": 3
+            "weeks_in_top10": 3,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/83373837?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "A false accusation threatens a deputy manager's job as she navigates corporate rivalries alongside a kindly intern and a director who sees her potential.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:The Blue Road|The Blue Road: Limited Series",
@@ -325,7 +439,16 @@
             "season": "The Blue Road: Limited Series",
             "rank": 6,
             "previous_rank": 3,
-            "weeks_in_top10": 4
+            "weeks_in_top10": 4,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "synopsis": "잔혹한 죽음. 의문의 메시지. 국경을 넘어 반복되는 살인 사건의 수사를 위해 양국의 형사가 공조한다. 범인은 대체 무엇을 말하려는 걸까. 진실은 가까운 곳에 있을지 모른다.",
+              "synopsis_language": "ko",
+              "local_title": "푸른길",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbmHTxtjtdts0wwt04ZdbhiJ29srNVLIt7Jzl0QBWtK9sptwhSi34xgw7PFT1ghoE9fl01WtFzoQADZKECZZigcotTu8WuFHwnuC.jpg?r=01c"
+            }
           },
           {
             "id": "TV:Sword & Silence|Sword & Silence: Season 1",
@@ -333,7 +456,14 @@
             "season": "Sword & Silence: Season 1",
             "rank": 7,
             "previous_rank": 6,
-            "weeks_in_top10": 5
+            "weeks_in_top10": 5,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/82799831?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "Six centuries of war have left the Three Kingdoms in turmoil. Facing powerful rivals, a small nation fights to unite a divided land.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:I am Solo|I am Solo: Part 34 - 35",
@@ -341,7 +471,17 @@
             "season": "I am Solo: Part 34 - 35",
             "rank": 8,
             "previous_rank": 8,
-            "weeks_in_top10": 10
+            "weeks_in_top10": 10,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "synopsis": "외로움은 겪을 만큼 겪었다! 솔로 탈출을 간절히 원하는 싱글 남녀들이 사랑과 결혼 상대를 찾아 나섰다. 데이트의 설렘은 물론, 로맨스의 온갖 우여곡절을 고스란히 담아낸 현실 연애 프로그램.",
+              "synopsis_language": "ko",
+              "local_title": "나는 솔로",
+              "kind": "예능",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUu8iUFU8E9OxgzebnZ6HTNqZtREpqFSaDHEAH25iYyZIWEuUSGoXL6GyVTdWmirkxv5alpLVutThtS0AYFr26tVxqyAuVCMz_ry.jpg?r=b55"
+            }
           },
           {
             "id": "TV:Special Ops: Lioness|Special Ops: Lioness: Season 1",
@@ -349,7 +489,14 @@
             "season": "Special Ops: Lioness: Season 1",
             "rank": 9,
             "previous_rank": null,
-            "weeks_in_top10": 1
+            "weeks_in_top10": 1,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/81939829?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "A CIA operative juggles motherhood with her job leading an undercover unit on high-risk missions as she sends her new Marine recruit out into the field.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:Good Partner|Good Partner: Season 1",
@@ -504,7 +651,14 @@
             "season": "Good Partner: Season 2",
             "rank": 1,
             "previous_rank": 2,
-            "weeks_in_top10": 3
+            "weeks_in_top10": 3,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/83355633?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "With her divorce firm booming, Eun-kyung hires a tenacious lawyer just as a former classmate moves in upstairs and tries to lure away her clients.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:100 Days of Deception|100 Days of Deception: Limited Series",
@@ -520,7 +674,7 @@
               "synopsis": "자유를 찾아 미국행을 꿈꾸던 경성 최고의 소매치기. 조선총독부에 잠입해 기밀을 훔치는 임무를 맡게 된 그녀는 뜻밖에도 표적의 아들과 사랑에 빠지고 만다.",
               "synopsis_language": "ko",
               "local_title": "100일의 거짓말",
-              "image_url": "https://occ-0-3012-33.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjaHdvkvOI9jYdxPopZ1d16mk0cKKql5lmESExNt3xm5Ao9hRh0hqZpUIJ4TgjYX8KlrMhRcLHNTVTw52PXCkjQdJq1bgCH7I4i.jpg?r=4a1"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjaHdvkvOI9jYdxPopZ1d16mk0cKKql5lmESExNt3xm5Ao9hRh0hqZpUIJ4TgjYX8KlrMhRcLHNTVTw52PXCkjQdJq1bgCH7I4i.jpg?r=4a1"
             }
           },
           {
@@ -529,7 +683,16 @@
             "season": "The Blue Road: Limited Series",
             "rank": 3,
             "previous_rank": 1,
-            "weeks_in_top10": 3
+            "weeks_in_top10": 3,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "synopsis": "잔혹한 죽음. 의문의 메시지. 국경을 넘어 반복되는 살인 사건의 수사를 위해 양국의 형사가 공조한다. 범인은 대체 무엇을 말하려는 걸까. 진실은 가까운 곳에 있을지 모른다.",
+              "synopsis_language": "ko",
+              "local_title": "푸른길",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbmHTxtjtdts0wwt04ZdbhiJ29srNVLIt7Jzl0QBWtK9sptwhSi34xgw7PFT1ghoE9fl01WtFzoQADZKECZZigcotTu8WuFHwnuC.jpg?r=01c"
+            }
           },
           {
             "id": "TV:Nine to Six|Nine to Six: Season1",
@@ -537,7 +700,14 @@
             "season": "Nine to Six: Season1",
             "rank": 4,
             "previous_rank": 5,
-            "weeks_in_top10": 2
+            "weeks_in_top10": 2,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/83373837?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "A false accusation threatens a deputy manager's job as she navigates corporate rivalries alongside a kindly intern and a director who sees her potential.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:The Day|The Day 2026",
@@ -553,7 +723,14 @@
             "season": "Sword & Silence: Season 1",
             "rank": 6,
             "previous_rank": 6,
-            "weeks_in_top10": 4
+            "weeks_in_top10": 4,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/82799831?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "Six centuries of war have left the Three Kingdoms in turmoil. Facing powerful rivals, a small nation fights to unite a divided land.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:Gift|Gift: Limited Series",
@@ -561,7 +738,17 @@
             "season": "Gift: Limited Series",
             "rank": 7,
             "previous_rank": null,
-            "weeks_in_top10": 1
+            "weeks_in_top10": 1,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/83132023?locale=ko-KR",
+              "synopsis": "벼랑 끝에 몰린 야구 코치. 어느 날, 선수들의 재능을 한눈에 알아보는 신비한 능력이 생긴다. 그는 그 특별한 힘을 무기로, 패배에 익숙해진 고교 야구팀을 승리로 이끌기 위한 승부에 나선다.",
+              "synopsis_language": "ko",
+              "local_title": "기프트",
+              "kind": "드라마",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdaKTeC2LpssUwCrg60tizf2DY_Cp5FlpDMxkP5fxhcBTiFTpJlQBwVhS4-GXeYqyvp7Nim_LADwQwkyv1HAxfcn-_y9aPS1RI8I.jpg?r=0c4"
+            }
           },
           {
             "id": "TV:I am Solo|I am Solo: Part 34 - 35",
@@ -569,7 +756,17 @@
             "season": "I am Solo: Part 34 - 35",
             "rank": 8,
             "previous_rank": 8,
-            "weeks_in_top10": 9
+            "weeks_in_top10": 9,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "synopsis": "외로움은 겪을 만큼 겪었다! 솔로 탈출을 간절히 원하는 싱글 남녀들이 사랑과 결혼 상대를 찾아 나섰다. 데이트의 설렘은 물론, 로맨스의 온갖 우여곡절을 고스란히 담아낸 현실 연애 프로그램.",
+              "synopsis_language": "ko",
+              "local_title": "나는 솔로",
+              "kind": "예능",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUu8iUFU8E9OxgzebnZ6HTNqZtREpqFSaDHEAH25iYyZIWEuUSGoXL6GyVTdWmirkxv5alpLVutThtS0AYFr26tVxqyAuVCMz_ry.jpg?r=b55"
+            }
           },
           {
             "id": "TV:The Devil's Plan B|The Devil's Plan B: Season 1",
@@ -716,7 +913,16 @@
             "season": "The Blue Road: Limited Series",
             "rank": 1,
             "previous_rank": 1,
-            "weeks_in_top10": 2
+            "weeks_in_top10": 2,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81941626?locale=ko-KR",
+              "synopsis": "잔혹한 죽음. 의문의 메시지. 국경을 넘어 반복되는 살인 사건의 수사를 위해 양국의 형사가 공조한다. 범인은 대체 무엇을 말하려는 걸까. 진실은 가까운 곳에 있을지 모른다.",
+              "synopsis_language": "ko",
+              "local_title": "푸른길",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbmHTxtjtdts0wwt04ZdbhiJ29srNVLIt7Jzl0QBWtK9sptwhSi34xgw7PFT1ghoE9fl01WtFzoQADZKECZZigcotTu8WuFHwnuC.jpg?r=01c"
+            }
           },
           {
             "id": "TV:Good Partner|Good Partner: Season 2",
@@ -724,7 +930,14 @@
             "season": "Good Partner: Season 2",
             "rank": 2,
             "previous_rank": 3,
-            "weeks_in_top10": 2
+            "weeks_in_top10": 2,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/83355633?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "With her divorce firm booming, Eun-kyung hires a tenacious lawyer just as a former classmate moves in upstairs and tries to lure away her clients.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:The Devil's Plan|The Devil's Plan: Season 3",
@@ -748,7 +961,7 @@
               "synopsis": "자유를 찾아 미국행을 꿈꾸던 경성 최고의 소매치기. 조선총독부에 잠입해 기밀을 훔치는 임무를 맡게 된 그녀는 뜻밖에도 표적의 아들과 사랑에 빠지고 만다.",
               "synopsis_language": "ko",
               "local_title": "100일의 거짓말",
-              "image_url": "https://occ-0-3012-33.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjaHdvkvOI9jYdxPopZ1d16mk0cKKql5lmESExNt3xm5Ao9hRh0hqZpUIJ4TgjYX8KlrMhRcLHNTVTw52PXCkjQdJq1bgCH7I4i.jpg?r=4a1"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjaHdvkvOI9jYdxPopZ1d16mk0cKKql5lmESExNt3xm5Ao9hRh0hqZpUIJ4TgjYX8KlrMhRcLHNTVTw52PXCkjQdJq1bgCH7I4i.jpg?r=4a1"
             }
           },
           {
@@ -757,7 +970,14 @@
             "season": "Nine to Six: Season1",
             "rank": 5,
             "previous_rank": null,
-            "weeks_in_top10": 1
+            "weeks_in_top10": 1,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/83373837?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "A false accusation threatens a deputy manager's job as she navigates corporate rivalries alongside a kindly intern and a director who sees her potential.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:Sword & Silence|Sword & Silence: Season 1",
@@ -765,7 +985,14 @@
             "season": "Sword & Silence: Season 1",
             "rank": 6,
             "previous_rank": 4,
-            "weeks_in_top10": 3
+            "weeks_in_top10": 3,
+            "metadata": {
+              "source_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "title_url": "https://www.netflix.com/kr/title/82799831?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/tudum/top10/south-korea/tv",
+              "synopsis": "Six centuries of war have left the Three Kingdoms in turmoil. Facing powerful rivals, a small nation fights to unite a divided land.",
+              "synopsis_language": "en"
+            }
           },
           {
             "id": "TV:The Devil's Plan B|The Devil's Plan B: Season 1",
@@ -781,7 +1008,17 @@
             "season": "I am Solo: Part 34 - 35",
             "rank": 8,
             "previous_rank": 9,
-            "weeks_in_top10": 8
+            "weeks_in_top10": 8,
+            "metadata": {
+              "source_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "title_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "watch_url": "https://www.netflix.com/kr/title/81551819?locale=ko-KR",
+              "synopsis": "외로움은 겪을 만큼 겪었다! 솔로 탈출을 간절히 원하는 싱글 남녀들이 사랑과 결혼 상대를 찾아 나섰다. 데이트의 설렘은 물론, 로맨스의 온갖 우여곡절을 고스란히 담아낸 현실 연애 프로그램.",
+              "synopsis_language": "ko",
+              "local_title": "나는 솔로",
+              "kind": "예능",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUu8iUFU8E9OxgzebnZ6HTNqZtREpqFSaDHEAH25iYyZIWEuUSGoXL6GyVTdWmirkxv5alpLVutThtS0AYFr26tVxqyAuVCMz_ry.jpg?r=b55"
+            }
           },
           {
             "id": "TV:Doctor X: Mafia in White|Doctor X: Mafia in White: Limited Series",

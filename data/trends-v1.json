@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-25T13:40:37.888641Z",
-  "tracking_started_at": "2026-12-22T13:55:53.825798Z",
+  "updated_at": "2026-12-25T22:50:09.815763Z",
+  "tracking_started_at": "2026-12-22T23:01:55.293819Z",
   "snapshot_count": 10,
   "cards": [
     {
@@ -11,7 +11,7 @@
         "category": "스포츠",
         "title": "사발렌카, 리바키나, 시비옹테크 ... 여자 테니스 수퍼스타 6인, 한국서 ‘크리스마스 매치’ 치른다",
         "summary": "사발렌카, 리바키나, 시비옹테크 ... 여자 테니스 수퍼스타 6인, 한국서 ‘크리스마스 매치’ 치른다",
-        "why_now": "수집 범위에서 관련 보도 12개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 28시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 13개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 28시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘사발렌카, 리바키나, 시비옹테크 ... 여자 테니스 수퍼스타 6인, 한국서 ‘크리스마스 매치’ 치른다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "조선일보",
@@ -20,12 +20,12 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 8,
-          "report_count": 12,
+          "report_count": 13,
           "span_hours": 28.3,
           "first_report_at": "2026-12-24T08:10:03Z",
           "last_report_at": "2026-12-25T12:27:00Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DRURIZ2ZmNHNlVXpOSzhBNS16OS12eWYzZDlFQmVodnFNVEIzSW5tU096SU43WmpHeFk1Q3NhdEFrWTlaUUVZZXBkdjRmVU1fTEhSblZlRGprc1XSAWBBVV95cUxNcXpvMk95OEpmN2pLaWxMWGVIZXpzMndlZl9QMmZ5VGhLSzlLd1EyNjdzNDJlT18tZmo4a0JfTUNnX0dpdTdZRWNuajRONkdhV2F5ZkYtTEpFNlY3RGZicGY?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrdG4tREFkc01pZVExREN2QTUzdEdqMHV1bVQweHRINlQ4bHdLQUFUSUpVTk55aFRURE1yMEp5bEotT1NwbHBOcXVhd1AxZzVRV1ZsaGUtQjZ2Sjd2eWhKajBPekFNUQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HRTNMVHI2b0plSzFXUlBNcGR5dVVrX3VUUUY2MXpZYjVmcjFsVzBJTTQwUEFRNndFaFJXX2VKUnpPYmhTbkhvdHV3ZFdNREZWRG0wVzJtQk43clU?oc=5",
           "sources": [
             {
               "name": "KBS 뉴스",
@@ -92,11 +92,97 @@
         9,
         3
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 1
+    },
+    {
+      "topic": {
+        "id": "f763b1b3a70298ab6c35",
+        "category": "스포츠",
+        "title": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
+        "summary": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
+        "why_now": "수집 범위에서 관련 보도 16개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 51시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "동아일보",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PbXlveVZrbFktd2t3OUw4TTRLWm5vMkJZTmY4WENsekdGNUhFby14cjdQOXpGS1kyYmtaSVFTX0lnSjNsRW5TVjJyNDZGTHpEUzNGLTlpYTlSbFpnQ21wSDg5QUtocnhpaktCbXpXMzBLVmxW0gFmQVVfeXFMTTZkQnFZZW0tU3lYdXhqRUJxSzhEZTd4WHlMTzBMOUhVTnZMejZoU1I0Ykltdm9oVkNNVkNZNjlWT1o5WDNfdm5VUzM1NFNoV1ZGUko1V1JFQU5zQlZ6Q1c0SjhlamZn?oc=5",
+        "published_at": "2026-12-25T01:16:07Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 7,
+          "report_count": 16,
+          "span_hours": 51.4,
+          "first_report_at": "2026-12-23T03:11:57Z",
+          "last_report_at": "2026-12-25T06:34:22Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zTTZ1S28yc09mZlplYU52Z015czVMTktmTzJNNUVJbHRya1FzcmV0cTJ4LVlHME1hUFptVkpYSGZUMEhxY0YtWmlaR1h2SHVCUDltNTU5T2dwZGFsbmJJaXFQTnA1R2ZvaHfSAW9BVV95cUxPNjB2X2dZX3BIcndBMFJSdHRPdVFsRVVrVWloTGVUSVR5anJUWlV1NUg3MGVrM1ZyMW9CNUE1LXMxcUdjQm9aU0FoX0QzemJNQ1Q4azliRkI0MXdvZXlOR1RMZzlxcjhUVnhLRW9MczA?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMWJoN04xdTdLQ2pLMlNhbVIwSE55d3U4WlRDdHJ2WHNLU3VicEh3R2xObWI5c21ycDQ1b0FTSG1lVFhYem9uU3pmNndOeGtid0pMcDB0MFYyblBPNTlpbWJqNXkwa3NYR1VfY291Wk9ZQVdKQjlwMEZzbU5zZw?oc=5",
+          "sources": [
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMWJoN04xdTdLQ2pLMlNhbVIwSE55d3U4WlRDdHJ2WHNLU3VicEh3R2xObWI5c21ycDQ1b0FTSG1lVFhYem9uU3pmNndOeGtid0pMcDB0MFYyblBPNTlpbWJqNXkwa3NYR1VfY291Wk9ZQVdKQjlwMEZzbU5zZw?oc=5",
+              "published_at": "2026-12-25T06:34:22Z",
+              "headline": "[오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직면...박싱데이 결장자 줄줄이 확정, 히샬리송 이탈까지 발생"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSLTdUNHJyTlFDX2FyU0wwZ2dkZnFDazhlTW8tOXdYY3FCZWNoUWMzbzZOSWg2aUNrYjFFdzhsRVVRSm1tdmVhUnBiYWxhV0I3OENkaXk1N2NPaDFsc2Q0c1FScEhMZmhQejlaTnh30gFzQVVfeXFMT2FFempldmpuZXhHOVVfRXBaM0VhZ1Jud1pyYWF6czRUdXIxYmhzejREbkpReTQ3dUJ4QnFfQS0yX1pHRl9yaTlSU2FxYzVNakxpTmcxbEFfWnhuNWxReVlOa3V0MmJzRkNUR3NMdW1BM09tRQ?oc=5",
+              "published_at": "2026-12-25T03:57:00Z",
+              "headline": "손흥민 옛 동료 히샤를리송, 튀르키예 트라브존스포르 이적"
+            },
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PbXlveVZrbFktd2t3OUw4TTRLWm5vMkJZTmY4WENsekdGNUhFby14cjdQOXpGS1kyYmtaSVFTX0lnSjNsRW5TVjJyNDZGTHpEUzNGLTlpYTlSbFpnQ21wSDg5QUtocnhpaktCbXpXMzBLVmxW0gFmQVVfeXFMTTZkQnFZZW0tU3lYdXhqRUJxSzhEZTd4WHlMTzBMOUhVTnZMejZoU1I0Ykltdm9oVkNNVkNZNjlWT1o5WDNfdm5VUzM1NFNoV1ZGUko1V1JFQU5zQlZ6Q1c0SjhlamZn?oc=5",
+              "published_at": "2026-12-25T01:16:07Z",
+              "headline": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행"
+            },
+            {
+              "name": "엑스포츠뉴스",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MX3lBbWdGd1dmd2NkTEFLaGlXdk5wS2hMZ2lTS3dVRXYtWTlKM0pxci05dXJNZFFyMF9yTkY4WkhMbE84ZGpCR1dFaGlwRmlDSjZCVA?oc=5",
+              "published_at": "2026-12-25T00:21:43Z",
+              "headline": "[오피셜] \"손흥민 동상 세우자\" 히샬리송, 토트넘에서 쫓겨나듯 떠났다…'1024억→170억' 몸값 대폭락, 튀르키예 트라브존 이적 '굴욕'"
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NWmV1VWJrSGlxMENNSU5QZ1RsWDRTeWd4WWFUS2J5bzRtSFRXcXJYWjV0ODg5T3RJVDBxbzlGY09ySElVeTRwS1dFS0x0UUhYNmZxSFdWSW8tRnJtZERiakJDZkVMU2cwc1HSAW9BVV95cUxOdlNrMEs0c0JmV1V2Z25CYi1hT21KM1V4aVM4OWsxY2wycTl6VnRLSC13eU1UQXk2TFNITG04SG4yR2V4cndWQ2ZhTVRmM3I3N1pxcDhDUGhLZjZndmJBTlI1a0MzX2tKMWczMEs4QXc?oc=5",
+              "published_at": "2026-12-24T22:00:06Z",
+              "headline": "[오피셜] 손흥민 떠나자 2군 강등 수모 '그 이후'... '1032억' 히샬리송, 114억 헐값에 튀르키예 생활 시작 '트라브존스포르행'"
+            },
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FV0JOVGhwQU1QT3hJb241Zmk4SnF4TjU4V284aDNmeVRlclZVMTNKb19mcGU1ZnptU24wM0M4bmZjNW1IbE1mMDV1OWJ4bUdfWl9HX01zbFIzM3JUdDB6OQ?oc=5",
+              "published_at": "2026-12-24T13:30:00Z",
+              "headline": "`손흥민 절친, 토트넘에서 점점 사라진다`…`토트넘 유니폼 다시 입기 어렵다` 충격 평가"
+            },
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TjBMTjU5RzFvUEUySXNfQVVhSjhSdVFLRXgtdHZiYWNHS2hpM0ZLZmRKSjd3WUkzcmJNX1VUZlF4MzdRVkNUcmlVZlVkQk1wRW9KZ05WZktmRy13VXfSAWNBVV95cUxQUUpHdjMzM081b01qYi1wbU1LeDFEYzB5c2lxTF9BeERlSEpGZEZVbFBqNDhXeVRoekthajRGZldreWpRaGlKWVNZajJVTzFvdmNTNllIcjh5ZjU1RGZHNjdxLTQ?oc=5",
+              "published_at": "2026-12-24T12:18:00Z",
+              "headline": "[오피셜] 손흥민 동상 건설 ‘절대 지지’ 외쳤던 동료 히샬리송 결국 PL 무대 떠난다···“트라브존스포르 이적..."
+            }
+          ]
+        }
+      },
+      "source_groups": 7,
+      "daily_sources": [
+        1,
+        4,
+        4
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 2
     },
     {
       "topic": {
@@ -178,11 +264,11 @@
         3,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 2
+      "rank": 3
     },
     {
       "topic": {
@@ -257,11 +343,11 @@
         0,
         1
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 3
+      "rank": 4
     },
     {
       "topic": {
@@ -334,13 +420,13 @@
       "daily_sources": [
         0,
         5,
-        2
+        1
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 4
+      "rank": 5
     },
     {
       "topic": {
@@ -408,11 +494,11 @@
         1,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 5
+      "rank": 6
     },
     {
       "topic": {
@@ -476,83 +562,11 @@
       },
       "source_groups": 5,
       "daily_sources": [
-        2,
-        3,
+        5,
+        0,
         0
       ],
-      "tracking_hours": 14.8,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 6
-    },
-    {
-      "topic": {
-        "id": "6421602ec29ad1c01085",
-        "category": "스포츠",
-        "title": "손흥민 옛 동료 히샤를리송, 튀르키예 트라브존스포르 이적",
-        "summary": "손흥민 옛 동료 히샤를리송, 튀르키예 트라브존스포르 이적",
-        "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 15시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘손흥민 옛 동료 히샤를리송, 튀르키예 트라브존스포르 이적’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "한국일보",
-        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSLTdUNHJyTlFDX2FyU0wwZ2dkZnFDazhlTW8tOXdYY3FCZWNoUWMzbzZOSWg2aUNrYjFFdzhsRVVRSm1tdmVhUnBiYWxhV0I3OENkaXk1N2NPaDFsc2Q0c1FScEhMZmhQejlaTnh30gFzQVVfeXFMT2FFempldmpuZXhHOVVfRXBaM0VhZ1Jud1pyYWF6czRUdXIxYmhzejREbkpReTQ3dUJ4QnFfQS0yX1pHRl9yaTlSU2FxYzVNakxpTmcxbEFfWnhuNWxReVlOa3V0MmJzRkNUR3NMdW1BM09tRQ?oc=5",
-        "published_at": "2026-12-25T03:57:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 10,
-          "span_hours": 15.7,
-          "first_report_at": "2026-12-24T12:18:00Z",
-          "last_report_at": "2026-12-25T03:57:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TjBMTjU5RzFvUEUySXNfQVVhSjhSdVFLRXgtdHZiYWNHS2hpM0ZLZmRKSjd3WUkzcmJNX1VUZlF4MzdRVkNUcmlVZlVkQk1wRW9KZ05WZktmRy13VXfSAWNBVV95cUxQUUpHdjMzM081b01qYi1wbU1LeDFEYzB5c2lxTF9BeERlSEpGZEZVbFBqNDhXeVRoekthajRGZldreWpRaGlKWVNZajJVTzFvdmNTNllIcjh5ZjU1RGZHNjdxLTQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSLTdUNHJyTlFDX2FyU0wwZ2dkZnFDazhlTW8tOXdYY3FCZWNoUWMzbzZOSWg2aUNrYjFFdzhsRVVRSm1tdmVhUnBiYWxhV0I3OENkaXk1N2NPaDFsc2Q0c1FScEhMZmhQejlaTnh30gFzQVVfeXFMT2FFempldmpuZXhHOVVfRXBaM0VhZ1Jud1pyYWF6czRUdXIxYmhzejREbkpReTQ3dUJ4QnFfQS0yX1pHRl9yaTlSU2FxYzVNakxpTmcxbEFfWnhuNWxReVlOa3V0MmJzRkNUR3NMdW1BM09tRQ?oc=5",
-          "sources": [
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSLTdUNHJyTlFDX2FyU0wwZ2dkZnFDazhlTW8tOXdYY3FCZWNoUWMzbzZOSWg2aUNrYjFFdzhsRVVRSm1tdmVhUnBiYWxhV0I3OENkaXk1N2NPaDFsc2Q0c1FScEhMZmhQejlaTnh30gFzQVVfeXFMT2FFempldmpuZXhHOVVfRXBaM0VhZ1Jud1pyYWF6czRUdXIxYmhzejREbkpReTQ3dUJ4QnFfQS0yX1pHRl9yaTlSU2FxYzVNakxpTmcxbEFfWnhuNWxReVlOa3V0MmJzRkNUR3NMdW1BM09tRQ?oc=5",
-              "published_at": "2026-12-25T03:57:00Z",
-              "headline": "손흥민 옛 동료 히샤를리송, 튀르키예 트라브존스포르 이적"
-            },
-            {
-              "name": "엑스포츠뉴스",
-              "group": "xportsnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MX3lBbWdGd1dmd2NkTEFLaGlXdk5wS2hMZ2lTS3dVRXYtWTlKM0pxci05dXJNZFFyMF9yTkY4WkhMbE84ZGpCR1dFaGlwRmlDSjZCVA?oc=5",
-              "published_at": "2026-12-25T00:21:43Z",
-              "headline": "[오피셜] \"손흥민 동상 세우자\" 히샬리송, 토트넘에서 쫓겨나듯 떠났다…'1024억→170억' 몸값 대폭락, 튀르키예 트라브존 이적 '굴욕'"
-            },
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NWmV1VWJrSGlxMENNSU5QZ1RsWDRTeWd4WWFUS2J5bzRtSFRXcXJYWjV0ODg5T3RJVDBxbzlGY09ySElVeTRwS1dFS0x0UUhYNmZxSFdWSW8tRnJtZERiakJDZkVMU2cwc1HSAW9BVV95cUxOdlNrMEs0c0JmV1V2Z25CYi1hT21KM1V4aVM4OWsxY2wycTl6VnRLSC13eU1UQXk2TFNITG04SG4yR2V4cndWQ2ZhTVRmM3I3N1pxcDhDUGhLZjZndmJBTlI1a0MzX2tKMWczMEs4QXc?oc=5",
-              "published_at": "2026-12-24T22:00:06Z",
-              "headline": "[오피셜] 손흥민 떠나자 2군 강등 수모 '그 이후'... '1032억' 히샬리송, 114억 헐값에 튀르키예 생활 시작 '트라브존스포르행'"
-            },
-            {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JR0xoX0V4SVpRSE1VWFpjOUpsTnpFcUpnVnlob09JVGsxUERMMURIQ281dVZ1czZ0WVhZQkpHLTlrWFZhVFZjbjJ6N1c1dXBxMDI1TGM3MGU0WmE0c1pYYnRyeDJ5QmlOV2lfNWxCcWM3N1BYSXZ2SlBVRkNydw?oc=5",
-              "published_at": "2026-12-24T20:34:17Z",
-              "headline": "[오피셜]깜짝 '공식발표', '손흥민 절친' 히샬리송 마침내 토트넘 유니폼 벗는다...트라브존스포르 이적 합의, 2027년 1월 합류 확정"
-            },
-            {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TjBMTjU5RzFvUEUySXNfQVVhSjhSdVFLRXgtdHZiYWNHS2hpM0ZLZmRKSjd3WUkzcmJNX1VUZlF4MzdRVkNUcmlVZlVkQk1wRW9KZ05WZktmRy13VXfSAWNBVV95cUxQUUpHdjMzM081b01qYi1wbU1LeDFEYzB5c2lxTF9BeERlSEpGZEZVbFBqNDhXeVRoekthajRGZldreWpRaGlKWVNZajJVTzFvdmNTNllIcjh5ZjU1RGZHNjdxLTQ?oc=5",
-              "published_at": "2026-12-24T12:18:00Z",
-              "headline": "[오피셜] 손흥민 동상 건설 ‘절대 지지’ 외쳤던 동료 히샬리송 결국 PL 무대 떠난다···“트라브존스포르 이적..."
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        0,
-        2,
-        4
-      ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -620,11 +634,11 @@
       },
       "source_groups": 5,
       "daily_sources": [
-        3,
-        2,
+        5,
+        0,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -696,7 +710,7 @@
         0,
         5
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -768,7 +782,7 @@
         5,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -840,141 +854,11 @@
         5,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 11
-    },
-    {
-      "topic": {
-        "id": "221fc59bcde8842758d9",
-        "category": "스포츠",
-        "title": "이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기",
-        "summary": "이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기",
-        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 63시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "스포츠경향",
-        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44M2R1RUZybGVac2F0NGw1VFdBaVdiZGZtbFZpNkxYMFZiRkFSX3liYl9iTUZBT25LeHRCTGhVSGFpV1RNajFjNm1mXzVhOTlLeUVTWWRZVDJETUpKb3fSAWNBVV95cUxPQkQwZWxaeTFqalVGelF3NGlyTGVNZm9YUlpnZXRzSjZLQVJ4WVBreDJYT3B2ZTFhcGRKZnpLbXJVMThXNXIzMnI5QzlUVm1mU1Zxa3IzZnJCTEs1d1JLajNUamM?oc=5",
-        "published_at": "2026-12-25T00:12:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 8,
-          "span_hours": 63.4,
-          "first_report_at": "2026-12-22T19:10:00Z",
-          "last_report_at": "2026-12-25T10:35:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rS09nMm8yVW02ekNWdUxvX1JqdnlFdi1IdV9xeWg3RU9OdERjMVUyTVc4SUMzQkNaaktweHlSNFNNSUJTaFFWdjU3WTVaVmpIMjAwUm5QVWRlX0NqS0xfRg?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqZEJXMmVaYUZCb2ozeDRFbU50U3A3czA4MDNKV1V6eUwyMjNaMFJjS0RWQTNuaXF6MlNPSmVTcXV1eTYyN2NMUjBLVEhFbUlMSWwtZWZpcVVJUnNnLXk1U1ZheE95czdXWVHSAW9BVV95cUxQOXRXSEdEZGw5ZWNKQm9oTndLX0Myb0FwXzdJSUc5Ulk0Qm53YUNVZ3Q0bXJ5X2JSejJENUY5aEQ4SU5YME9DMlRfVDlKOHh0aGxsTWhBLWVneHEtamtucUk5UVRTQnNwbDZvQXlYZk0?oc=5",
-          "sources": [
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqZEJXMmVaYUZCb2ozeDRFbU50U3A3czA4MDNKV1V6eUwyMjNaMFJjS0RWQTNuaXF6MlNPSmVTcXV1eTYyN2NMUjBLVEhFbUlMSWwtZWZpcVVJUnNnLXk1U1ZheE95czdXWVHSAW9BVV95cUxQOXRXSEdEZGw5ZWNKQm9oTndLX0Myb0FwXzdJSUc5Ulk0Qm53YUNVZ3Q0bXJ5X2JSejJENUY5aEQ4SU5YME9DMlRfVDlKOHh0aGxsTWhBLWVneHEtamtucUk5UVRTQnNwbDZvQXlYZk0?oc=5",
-              "published_at": "2026-12-25T10:35:00Z",
-              "headline": "이강인 이름은 빠졌다! \"대변혁 일어날 수도\" 아틀레티코 '1월 이적 후보' 8명 공개...경쟁자 루크먼·쇠를로트 포함"
-            },
-            {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44M2R1RUZybGVac2F0NGw1VFdBaVdiZGZtbFZpNkxYMFZiRkFSX3liYl9iTUZBT25LeHRCTGhVSGFpV1RNajFjNm1mXzVhOTlLeUVTWWRZVDJETUpKb3fSAWNBVV95cUxPQkQwZWxaeTFqalVGelF3NGlyTGVNZm9YUlpnZXRzSjZLQVJ4WVBreDJYT3B2ZTFhcGRKZnpLbXJVMThXNXIzMnI5QzlUVm1mU1Zxa3IzZnJCTEs1d1JLajNUamM?oc=5",
-              "published_at": "2026-12-25T00:12:00Z",
-              "headline": "이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTU5tOWFKMWtnTW9rMVBsOG4tMWJUbWEzSy1aRWtXeVV1LVZULVpZYzlFMlFZRDZlQ0dHYnZMVHZCUzFib3NIN3lWTGZMOHg3X2x2WG5QbVJaclp2T3ZId1FFTy1aR0hKa2c4WUI1bE1YSkthZXBTM2pkRDZmNllYR0ZiaVlYMFVQT1pr?oc=5",
-              "published_at": "2026-12-23T17:57:00Z",
-              "headline": "\"초대박!\" '이강인 스승' 아틀레티코 마드리드 지휘 15주년…'스페인 축구계에서 가장 중요한 인물'"
-            },
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ySW1uR2MyRlJqaUNRcnZRc1o0WVZ2c2pGdWlzNGpjQnJiVUpsUlppUGdfekI0Q1UxeVVlTW1IVzhLNmFwdFpzWmVwNW5VNmRjQTZRLUo3TnZXVHdrRmRFMw?oc=5",
-              "published_at": "2026-12-23T10:00:00Z",
-              "headline": "`다재다능한 이강인이 해결책`…아틀레티코 공격진 줄부상, 복귀 시기 불투명"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        1,
-        1,
-        2
-      ],
-      "tracking_hours": 14.8,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 12
-    },
-    {
-      "topic": {
-        "id": "cb713d059971fe27a62c",
-        "category": "스포츠",
-        "title": "“맨유 제안 거절” 손흥민 친정팀, 토트넘 홋스퍼 손 잡는다!→“아우질리오 스포츠 디렉터, 스퍼스 부임 준비”",
-        "summary": "“맨유 제안 거절” 손흥민 친정팀, 토트넘 홋스퍼 손 잡는다!→“아우질리오 스포츠 디렉터, 스퍼스 부임 준비”",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 59시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘“맨유 제안 거절” 손흥민 친정팀, 토트넘 홋스퍼 손 잡는다!→“아우질리오 스포츠 디렉터, 스퍼스 부임 준비”’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "스포츠경향",
-        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JT0hqWHUtUGVBcl9KSzl3MVprWUZkNGhyZ1FBeGI4TE5ZZjROdUZzVkxlSHAwSmNhN2FjWHM1LVQ4RWNNN1RJdTNpckxUZkNFTnVkR0FDUVBEYl93ZHfSAWNBVV95cUxPaDRiU3pXTkFMMTNjYnhzQWF5UHB5aDhaNHZOUVkwMlByRGU1bVNxR1VtcE5lWTIzZTBYWnNCaC16UDBvM3lNRmx1dk1UUU1fdzhnLWVPRVJIcG8yZjNsZldhZmc?oc=5",
-        "published_at": "2026-12-22T19:04:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 59.5,
-          "first_report_at": "2026-12-22T19:04:00Z",
-          "last_report_at": "2026-12-25T06:34:22Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JT0hqWHUtUGVBcl9KSzl3MVprWUZkNGhyZ1FBeGI4TE5ZZjROdUZzVkxlSHAwSmNhN2FjWHM1LVQ4RWNNN1RJdTNpckxUZkNFTnVkR0FDUVBEYl93ZHfSAWNBVV95cUxPaDRiU3pXTkFMMTNjYnhzQWF5UHB5aDhaNHZOUVkwMlByRGU1bVNxR1VtcE5lWTIzZTBYWnNCaC16UDBvM3lNRmx1dk1UUU1fdzhnLWVPRVJIcG8yZjNsZldhZmc?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMWJoN04xdTdLQ2pLMlNhbVIwSE55d3U4WlRDdHJ2WHNLU3VicEh3R2xObWI5c21ycDQ1b0FTSG1lVFhYem9uU3pmNndOeGtid0pMcDB0MFYyblBPNTlpbWJqNXkwa3NYR1VfY291Wk9ZQVdKQjlwMEZzbU5zZw?oc=5",
-          "sources": [
-            {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMWJoN04xdTdLQ2pLMlNhbVIwSE55d3U4WlRDdHJ2WHNLU3VicEh3R2xObWI5c21ycDQ1b0FTSG1lVFhYem9uU3pmNndOeGtid0pMcDB0MFYyblBPNTlpbWJqNXkwa3NYR1VfY291Wk9ZQVdKQjlwMEZzbU5zZw?oc=5",
-              "published_at": "2026-12-25T06:34:22Z",
-              "headline": "[오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직면...박싱데이 결장자 줄줄이 확정, 히샬리송 이탈까지 발생"
-            },
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zTTZ1S28yc09mZlplYU52Z015czVMTktmTzJNNUVJbHRya1FzcmV0cTJ4LVlHME1hUFptVkpYSGZUMEhxY0YtWmlaR1h2SHVCUDltNTU5T2dwZGFsbmJJaXFQTnA1R2ZvaHfSAW9BVV95cUxPNjB2X2dZX3BIcndBMFJSdHRPdVFsRVVrVWloTGVUSVR5anJUWlV1NUg3MGVrM1ZyMW9CNUE1LXMxcUdjQm9aU0FoX0QzemJNQ1Q4azliRkI0MXdvZXlOR1RMZzlxcjhUVnhLRW9MczA?oc=5",
-              "published_at": "2026-12-23T03:11:57Z",
-              "headline": "'손흥민 절친도 결국 토트넘 떠난다!' 천억 먹튀로 전락한 히샬리송, 튀르키예 트라브존스포르 전격 이적 성사"
-            },
-            {
-              "name": "OSEN",
-              "group": "osen.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DTFpRNkR3eGs1X0N5REN5MVlnU1JaYllDWHdBd1E4WEJOYXVTQmh4dk45cTgxWnhoRWkyV0RQSFZuZmY1ZUV6Ui1yeFI5SnpLQ2NqMw?oc=5",
-              "published_at": "2026-12-22T19:05:20Z",
-              "headline": "'손흥민 61분' 토트넘, 모스크바에 3-1 역전승… 유로파리그 진출"
-            },
-            {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JT0hqWHUtUGVBcl9KSzl3MVprWUZkNGhyZ1FBeGI4TE5ZZjROdUZzVkxlSHAwSmNhN2FjWHM1LVQ4RWNNN1RJdTNpckxUZkNFTnVkR0FDUVBEYl93ZHfSAWNBVV95cUxPaDRiU3pXTkFMMTNjYnhzQWF5UHB5aDhaNHZOUVkwMlByRGU1bVNxR1VtcE5lWTIzZTBYWnNCaC16UDBvM3lNRmx1dk1UUU1fdzhnLWVPRVJIcG8yZjNsZldhZmc?oc=5",
-              "published_at": "2026-12-22T19:04:00Z",
-              "headline": "“맨유 제안 거절” 손흥민 친정팀, 토트넘 홋스퍼 손 잡는다!→“아우질리오 스포츠 디렉터, 스퍼스 부임 준비”"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        3,
-        0,
-        1
-      ],
-      "tracking_hours": 14.8,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 13
     },
     {
       "topic": {
@@ -1035,11 +919,11 @@
         1,
         2
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 14
+      "rank": 12
     },
     {
       "topic": {
@@ -1100,11 +984,11 @@
         2,
         1
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 15
+      "rank": 13
     },
     {
       "topic": {
@@ -1162,14 +1046,14 @@
       "source_groups": 4,
       "daily_sources": [
         3,
-        0,
-        1
+        1,
+        0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 16
+      "rank": 14
     },
     {
       "topic": {
@@ -1230,11 +1114,11 @@
         1,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 17
+      "rank": 15
     },
     {
       "topic": {
@@ -1295,11 +1179,76 @@
         4,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 18
+      "rank": 16
+    },
+    {
+      "topic": {
+        "id": "fb5725cda35ac0fdd0c5",
+        "category": "기술·과학",
+        "title": "스페이스X, 사상 첫 1·2단 로켓 ‘더블 캐치’ 성공…완전 재사용 시대 성큼",
+        "summary": "스페이스X, 사상 첫 1·2단 로켓 ‘더블 캐치’ 성공…완전 재사용 시대 성큼",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 22시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘스페이스X, 사상 첫 1·2단 로켓 ‘더블 캐치’ 성공…완전 재사용 시대 성큼’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+        "source": "조선일보",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFJJRXU5WjZhaGlBTlJjX3JESmlWOFI0STNZRTBHdkpTaF9lZXhMZWVyMGlwWHR0eVJEdnVsM0o1RUpYeGZVdGZyX3FMeHZ4OUdNLWpncmp3RDRMYTI0X0g3UWNWdjZsLWpEa1Z5Z2s0dnBkdEtLYnhQNVU0RFd0SEhVUQ?oc=5",
+        "published_at": "2026-12-22T23:37:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 4,
+          "span_hours": 22.2,
+          "first_report_at": "2026-12-22T23:37:00Z",
+          "last_report_at": "2026-12-23T21:50:59Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFJJRXU5WjZhaGlBTlJjX3JESmlWOFI0STNZRTBHdkpTaF9lZXhMZWVyMGlwWHR0eVJEdnVsM0o1RUpYeGZVdGZyX3FMeHZ4OUdNLWpncmp3RDRMYTI0X0g3UWNWdjZsLWpEa1Z5Z2s0dnBkdEtLYnhQNVU0RFd0SEhVUQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHcC1ITDQtV0hYc1NSZnJGWkVWd3M4WVI4ZUYyUERvR1NNWnQ3dkhHakNYelUzYUhQQmVrZWd6bDNsbnhVUjRnbDR0M0hxVi0wTkE2SFZDc0JIb3BCSjhneVYzb3pvUTZrd1llTTBqTDJRTDZfSEhHWGVDY9IBe0FVX3lxTFAzVVJ2QnNoTkp5bDhnTjIwQi0wTmpRWjc5Y08wbWN2WWx1X3hmZ2hXU19ybWZPbUVzZTFaZ3JZc3hGd3M4S1Eyd2ZITmdZbnBWZ2tRTEdjT0NZS3MzX2kxRzVuNkpRdTFTeExTakFNOHNuZG1KTjBqT2Zraw?oc=5",
+          "sources": [
+            {
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHcC1ITDQtV0hYc1NSZnJGWkVWd3M4WVI4ZUYyUERvR1NNWnQ3dkhHakNYelUzYUhQQmVrZWd6bDNsbnhVUjRnbDR0M0hxVi0wTkE2SFZDc0JIb3BCSjhneVYzb3pvUTZrd1llTTBqTDJRTDZfSEhHWGVDY9IBe0FVX3lxTFAzVVJ2QnNoTkp5bDhnTjIwQi0wTmpRWjc5Y08wbWN2WWx1X3hmZ2hXU19ybWZPbUVzZTFaZ3JZc3hGd3M4S1Eyd2ZITmdZbnBWZ2tRTEdjT0NZS3MzX2kxRzVuNkpRdTFTeExTakFNOHNuZG1KTjBqT2Zraw?oc=5",
+              "published_at": "2026-12-23T21:50:59Z",
+              "headline": "로봇팔로 1·2단 '더블캐치'‥완전 재사용 성큼"
+            },
+            {
+              "name": "매일경제 마켓",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EQW9Uc0lIMlAwODFnZWE4TEJtbVZfVnh4RVN1blBQY2M1LWxPZlliQXdaOXhQWFNOTEFqYWdHZUNXb2t0NHZvR2liekR0eU9leHc?oc=5",
+              "published_at": "2026-12-23T07:58:17Z",
+              "headline": "스페이스X, 사상 첫 '더블 캐치'…우주산업 판도 바뀐다"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Pa0R0d0VDcHd5U09hQW1oR20tbzhYSS1mME96djVqOHhPbUZRRDJINDZoTlJ3MFV5R3RKVUdORE5KaXZldGFNaklUQk1lNlNyTU5qYkJmREJSN1HSAWBBVV95cUxPLTlkV2dFdjlpUFdEVGM5SG1QSUNDY0Fta0Z3a0xPTVZyUUprc1A3c0gyUmpUSW0yaG9lSms4Yk05RzN4dHNXd3I0bGVGRkYtbWdnNWlCWWhjYjFSWEVtcmQ?oc=5",
+              "published_at": "2026-12-23T05:21:36Z",
+              "headline": "[영상] 발사대 로봇팔에 '착착'…스페이스X, 사상 첫 '더블 캐치' 성공"
+            },
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFJJRXU5WjZhaGlBTlJjX3JESmlWOFI0STNZRTBHdkpTaF9lZXhMZWVyMGlwWHR0eVJEdnVsM0o1RUpYeGZVdGZyX3FMeHZ4OUdNLWpncmp3RDRMYTI0X0g3UWNWdjZsLWpEa1Z5Z2s0dnBkdEtLYnhQNVU0RFd0SEhVUQ?oc=5",
+              "published_at": "2026-12-22T23:37:00Z",
+              "headline": "스페이스X, 사상 첫 1·2단 로켓 ‘더블 캐치’ 성공…완전 재사용 시대 성큼"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        4,
+        0,
+        0
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 17
     },
     {
       "topic": {
@@ -1360,11 +1309,11 @@
         4,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 19
+      "rank": 18
     },
     {
       "topic": {
@@ -1425,11 +1374,11 @@
         3,
         1
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 20
+      "rank": 19
     },
     {
       "topic": {
@@ -1490,11 +1439,11 @@
         2,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 21
+      "rank": 20
     },
     {
       "topic": {
@@ -1555,11 +1504,11 @@
         0,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 22
+      "rank": 21
     },
     {
       "topic": {
@@ -1567,7 +1516,7 @@
         "category": "문화·예술",
         "title": "하루키 ‘가호’ 올해 최장 1위…9주째 베스트셀러 정상",
         "summary": "하루키 ‘가호’ 올해 최장 1위…9주째 베스트셀러 정상",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 8시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 8시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘하루키 ‘가호’ 올해 최장 1위…9주째 베스트셀러 정상’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
         "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
         "source": "경향신문",
@@ -1576,7 +1525,7 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 4,
+          "report_count": 6,
           "span_hours": 8.6,
           "first_report_at": "2026-12-25T00:20:00Z",
           "last_report_at": "2026-12-25T08:53:00Z",
@@ -1593,14 +1542,14 @@
             {
               "name": "세계일보",
               "group": "segye.com",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yUHNkdmFuRUF2dzZ0TWs4MThOM1BpTWRrWm1mcUlyMU03WTM2ejV0a2FLdUlhdGNsZzVBOU0tUmg5U2puT00wTzNZZnhYbDA1ZDJhSHR0cUhtdUVrbzdyX0VWZ1YtZWgwUjFB?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfcXNXN0FSX0szaFZ3T3hCX0xiQ1dlUlZTQmh0Y05GbG1XSjFsblloMGVjdS1rdmJMYnMwcy1jMUlfRW5DS2xXX2NNcHpZZ3hoUVFCNg?oc=5",
               "published_at": "2026-12-25T05:47:39Z",
               "headline": "하루키 이름값 여전하네…신작 ‘가호’ 9주 연속 베스트셀러 1위"
             },
             {
               "name": "서울신문",
               "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMVpIR2hmRnpnR1dCX29oeDYtdVU5UjVHUng1eE9ocWRrTm5HUGM4TnRIQVhhV2VIakpfMVZiZmlaNi16dklMcjk5eDVCN0E4ODVyX3JVOEtFQko4TGtROHFKTXk4d2tvVjl4Z2ZYdjVIRXpkdmlQTjV4M3BZV2s4MTdRX0c1ci1MTVE?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mclBoYWJTUHNHQ0Zra21yMnBWMVBWV21vM2E4YXFLYkRkdUJka1REeDVNak9IVjZHTkstZzFaVnhsN1BNWXIwbXpnd25FUmVlYnJIbkxLRQ?oc=5",
               "published_at": "2026-12-25T04:26:32Z",
               "headline": "[베스트셀러]하루키 소설 ‘가호’ 올해 1위 가장 오래 지킨 베스트셀러"
             },
@@ -1620,11 +1569,11 @@
         0,
         4
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 23
+      "rank": 22
     },
     {
       "topic": {
@@ -1685,76 +1634,11 @@
         0,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 24
-    },
-    {
-      "topic": {
-        "id": "e1b6684d699d027fe0d9",
-        "category": "기술·과학",
-        "title": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼",
-        "summary": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
-        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-        "source": "매일경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92THVOUTZqOFhsa0t0U2p0dFFvRVNxeWpYMkFfQ0xpUzJyTzZ0OU5ycHFGY0xhbi1QcllyR2FLVm5lWGg4cFlCWEtDZUpHZw?oc=5",
-        "published_at": "2026-12-22T21:59:18Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 1.7,
-          "first_report_at": "2026-12-22T21:54:30Z",
-          "last_report_at": "2026-12-22T23:37:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Um5VV1R4UG9GN2NvWFU0YTh5UE8xaDNjRG04RTlIRXJTUlZ1b1NwaWQ2MDlSeEVWWVJ0am43b3h0eFJERHV6dmx4aUZkVjRab2hCbGZrR19IaWF4dHViQ1RqakZGclNM0gFuQVVfeXFMTUppaWRUOXgxaUxrQmJrVUNRd0tCMDA1eXcyZmk3YVhBckZRUnhHa3pTbkdsa0lkSENuV2lZQWtYSnhJR01SU2EwbktPWnpjOUotRDhhWlJseFJhSmEwWWxWLWFwSVRXUnVLUnpJbHc?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFJJRXU5WjZhaGlBTlJjX3JESmlWOFI0STNZRTBHdkpTaF9lZXhMZWVyMGlwWHR0eVJEdnVsM0o1RUpYeGZVdGZyX3FMeHZ4OUdNLWpncmp3RDRMYTI0X0g3UWNWdjZsLWpEa1Z5Z2s0dnBkdEtLYnhQNVU0RFd0SEhVUQ?oc=5",
-          "sources": [
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFJJRXU5WjZhaGlBTlJjX3JESmlWOFI0STNZRTBHdkpTaF9lZXhMZWVyMGlwWHR0eVJEdnVsM0o1RUpYeGZVdGZyX3FMeHZ4OUdNLWpncmp3RDRMYTI0X0g3UWNWdjZsLWpEa1Z5Z2s0dnBkdEtLYnhQNVU0RFd0SEhVUQ?oc=5",
-              "published_at": "2026-12-22T23:37:00Z",
-              "headline": "스페이스X, 사상 첫 1·2단 로켓 ‘더블 캐치’ 성공…완전 재사용 시대 성큼"
-            },
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tdzZOZHhFRDhmN1oyYjU1Q0dfOUJRMDBkVmZoY3IzblhOZGhqQ05LZG50bF90anJ6NnJ3b2dadmZOaVlWUkI2bXMwdS03QQ?oc=5",
-              "published_at": "2026-12-22T22:18:28Z",
-              "headline": "[포토] 스페이스X, 로켓 1·2단 동시 회수…재사용 우주 시대 열었다"
-            },
-            {
-              "name": "매일경제",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92THVOUTZqOFhsa0t0U2p0dFFvRVNxeWpYMkFfQ0xpUzJyTzZ0OU5ycHFGY0xhbi1QcllyR2FLVm5lWGg4cFlCWEtDZUpHZw?oc=5",
-              "published_at": "2026-12-22T21:59:18Z",
-              "headline": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼"
-            },
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Um5VV1R4UG9GN2NvWFU0YTh5UE8xaDNjRG04RTlIRXJTUlZ1b1NwaWQ2MDlSeEVWWVJ0am43b3h0eFJERHV6dmx4aUZkVjRab2hCbGZrR19IaWF4dHViQ1RqakZGclNM0gFuQVVfeXFMTUppaWRUOXgxaUxrQmJrVUNRd0tCMDA1eXcyZmk3YVhBckZRUnhHa3pTbkdsa0lkSENuV2lZQWtYSnhJR01SU2EwbktPWnpjOUotRDhhWlJseFJhSmEwWWxWLWFwSVRXUnVLUnpJbHc?oc=5",
-              "published_at": "2026-12-22T21:54:30Z",
-              "headline": "스페이스X, 세계 최초 우주 로켓 1·2단부 완전 회수…더블캐치 성공"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        4,
-        0,
-        0
-      ],
-      "tracking_hours": 14.8,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 25
+      "rank": 23
     },
     {
       "topic": {
@@ -1808,7 +1692,123 @@
         1,
         1
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 24
+    },
+    {
+      "topic": {
+        "id": "ac3ff6f9418c39b7ee22",
+        "category": "스포츠",
+        "title": "`다재다능한 이강인이 해결책`…아틀레티코 공격진 줄부상, 복귀 시기 불투명",
+        "summary": "`다재다능한 이강인이 해결책`…아틀레티코 공격진 줄부상, 복귀 시기 불투명",
+        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 53시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘`다재다능한 이강인이 해결책`…아틀레티코 공격진 줄부상, 복귀 시기 불투명’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "마이데일리",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ySW1uR2MyRlJqaUNRcnZRc1o0WVZ2c2pGdWlzNGpjQnJiVUpsUlppUGdfekI0Q1UxeVVlTW1IVzhLNmFwdFpzWmVwNW5VNmRjQTZRLUo3TnZXVHdrRmRFMw?oc=5",
+        "published_at": "2026-12-23T10:00:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 8,
+          "span_hours": 53.4,
+          "first_report_at": "2026-12-23T05:12:00Z",
+          "last_report_at": "2026-12-25T10:36:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBocEdqSUp1bE14TGNkRlprc1JmLVRpQWk2bWJvY256eVF5S24xQi1fRHhlSURYOTUxUGVTRC1RTUhkdHBjc0ZKQXl2SjAwUFlTZ0FqdTl1OE5nS2VxOW1NT3lVcFBkQQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc1NWUDFQQ196SEVlTmt2LXoxRUxEbmk4dWxsQXUxYlV2cnc5M3BZZC10LVVuYkZrdzY5M2VxS2xOTUlVVzJsellzdk1QSjRhUWxITUR6Z0VtN3FRdFBTRzYwOGRLZEFhbjFWUGtDNndjTHpsSU43RkNTVHpSM2JfVlppY2lsbm1qWURz?oc=5",
+          "sources": [
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc1NWUDFQQ196SEVlTmt2LXoxRUxEbmk4dWxsQXUxYlV2cnc5M3BZZC10LVVuYkZrdzY5M2VxS2xOTUlVVzJsellzdk1QSjRhUWxITUR6Z0VtN3FRdFBTRzYwOGRLZEFhbjFWUGtDNndjTHpsSU43RkNTVHpSM2JfVlppY2lsbm1qWURz?oc=5",
+              "published_at": "2026-12-25T10:36:00Z",
+              "headline": "이강인 이름은 빠졌다! \"대변혁 일어날 수도\" 아틀레티코 '1월 이적 후보' 8명 공개...경쟁자 루크먼·쇠를로트 포함"
+            },
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44M2R1RUZybGVac2F0NGw1VFdBaVdiZGZtbFZpNkxYMFZiRkFSX3liYl9iTUZBT25LeHRCTGhVSGFpV1RNajFjNm1mXzVhOTlLeUVTWWRZVDJETUpKb3fSAWNBVV95cUxPQkQwZWxaeTFqalVGelF3NGlyTGVNZm9YUlpnZXRzSjZLQVJ4WVBreDJYT3B2ZTFhcGRKZnpLbXJVMThXNXIzMnI5QzlUVm1mU1Zxa3IzZnJCTEs1d1JLajNUamM?oc=5",
+              "published_at": "2026-12-25T00:12:00Z",
+              "headline": "이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기"
+            },
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ySW1uR2MyRlJqaUNRcnZRc1o0WVZ2c2pGdWlzNGpjQnJiVUpsUlppUGdfekI0Q1UxeVVlTW1IVzhLNmFwdFpzWmVwNW5VNmRjQTZRLUo3TnZXVHdrRmRFMw?oc=5",
+              "published_at": "2026-12-23T10:00:00Z",
+              "headline": "`다재다능한 이강인이 해결책`…아틀레티코 공격진 줄부상, 복귀 시기 불투명"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        2,
+        0,
+        2
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 25
+    },
+    {
+      "topic": {
+        "id": "4876d9017da48b9a4b13",
+        "category": "스포츠",
+        "title": "프로농구 SK·소노, '크리스마스 홈경기' 이벤트",
+        "summary": "프로농구 SK·소노, '크리스마스 홈경기' 이벤트",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 51시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘프로농구 SK·소노, '크리스마스 홈경기' 이벤트’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "news.sbs.co.kr",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlJTY1NzcmF5a2tRdXR2Q3NjTmpBc3JObkd6Z3p0RlpjUGpYUlpQc3FTMmQ2MmV4LVFQcC1OcXlaWXR2X2gyNWo2ek9DQ1JIVjdNckZsRmVrNnhNNk1zT2pmS3poNVJkeVZtXzRHUU9yOHliQ0U2VFhlbmJQelJCYnBVczhoVVVtY3VlZTZZUQ?oc=5",
+        "published_at": "2026-12-23T01:47:33Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 4,
+          "span_hours": 51.7,
+          "first_report_at": "2026-12-23T01:25:19Z",
+          "last_report_at": "2026-12-25T05:07:50Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YV3BSa3kzaVZPLWVvdy1tRDYxUjdHc0hXMTdMSEdNMkN0MThUbmdOUXF0SmltS0h6VV9oLUtEOUlRV0hSakthQTRrNFRqVmdtZlB1MVlBVjhwMEXSAWBBVV95cUxQUy1EWkhTU3dZQnNSWDVSbTBFcFp5cEtwZDlSeWlWMmUxRjF2a0g0MjBNT1NTdzRRazAtZTF6RjFHVFBfMWtMdnZYbmEtZEdqOV83R0l6Y2JqOXNPZXRHcm0?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNyejVITXcxN2dMY0ZIZ1d0dzFuRDAwekZWYktlTjlRM3pIMlRhRm1YeWVfSW4xRzlwQ2s5a2w2NEJNaWtBMGozdnZSaWRCc0U1RE13WFJlVFXSAWBBVV95cUxNVGQwZm91VkxHU0Vya2I0dHl6c2tOa2JUZHBWTHowNmp0VzEtdFlWNkZON2JkZ2hmZWNPWmZIQTJ6SGtMNnc3b3dieWF5eUtEMEg5XzR5N2hTQWRJRzlETmk?oc=5",
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNyejVITXcxN2dMY0ZIZ1d0dzFuRDAwekZWYktlTjlRM3pIMlRhRm1YeWVfSW4xRzlwQ2s5a2w2NEJNaWtBMGozdnZSaWRCc0U1RE13WFJlVFXSAWBBVV95cUxNVGQwZm91VkxHU0Vya2I0dHl6c2tOa2JUZHBWTHowNmp0VzEtdFlWNkZON2JkZ2hmZWNPWmZIQTJ6SGtMNnc3b3dieWF5eUtEMEg5XzR5N2hTQWRJRzlETmk?oc=5",
+              "published_at": "2026-12-25T05:07:50Z",
+              "headline": "성탄절 프로농구 창원-대구 경기"
+            },
+            {
+              "name": "세계일보",
+              "group": "segye.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yaVhrMEY3U1RYN0R3bnV6SE5sOXNLQkpNLUlTTVdoV0VQc2c2RmxLaGZtWVVNdmNxeC1zS1BrRnZEVGFrUzk5MVJ5bk9mSndYN1RQVQ?oc=5",
+              "published_at": "2026-12-23T02:12:08Z",
+              "headline": "프로농구 서울 SK, 크리스마스 연휴 홈 2연전서 특별 팬 이벤트"
+            },
+            {
+              "name": "news.sbs.co.kr",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlJTY1NzcmF5a2tRdXR2Q3NjTmpBc3JObkd6Z3p0RlpjUGpYUlpQc3FTMmQ2MmV4LVFQcC1OcXlaWXR2X2gyNWo2ek9DQ1JIVjdNckZsRmVrNnhNNk1zT2pmS3poNVJkeVZtXzRHUU9yOHliQ0U2VFhlbmJQelJCYnBVczhoVVVtY3VlZTZZUQ?oc=5",
+              "published_at": "2026-12-23T01:47:33Z",
+              "headline": "프로농구 SK·소노, '크리스마스 홈경기' 이벤트"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        3,
+        0,
+        1
+      ],
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1866,69 +1866,11 @@
         0,
         1
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 27
-    },
-    {
-      "topic": {
-        "id": "f986e9fd5b7f06b1567d",
-        "category": "스포츠",
-        "title": "메이저리거 'KBO 대거 이적' 현실화?…美 매체, KT 로렌젠 '시즌 중 MLB 복귀 허용' 조항 주목→\"다른 선수들까지 끌어들일 수 있다\"",
-        "summary": "메이저리거 'KBO 대거 이적' 현실화?…美 매체, KT 로렌젠 '시즌 중 MLB 복귀 허용' 조항 주목→\"다른 선수들까지 끌어들일 수 있다\"",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 37시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘메이저리거 'KBO 대거 이적' 현실화?…美 매체, KT 로렌젠 '시즌 중 MLB 복귀 허용' 조항 주목→\"다른 선수들까지 끌어들일 수 있다\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "엑스포츠뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Idi04d3NuVVdFc1NMZlpVUUk2UklNN0l3TXk0UVhZU2ptNWZaZ1hJeUVnUU5UVjJiR0J5U2RMZVdESWxBQUJTdXM2NmJRNWdnVVNJZA?oc=5",
-        "published_at": "2026-12-22T16:19:56Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 4,
-          "span_hours": 37.2,
-          "first_report_at": "2026-12-22T16:19:56Z",
-          "last_report_at": "2026-12-24T05:32:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Idi04d3NuVVdFc1NMZlpVUUk2UklNN0l3TXk0UVhZU2ptNWZaZ1hJeUVnUU5UVjJiR0J5U2RMZVdESWxBQUJTdXM2NmJRNWdnVVNJZA?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04NTM0RkNwTW1hLTZ4TjczSEppYXlBNHNSdm5RaUJhaG1UTjJTR0dQYXIzS1pUVzE2eGFDemRvWU5MVGNKWENLUDJjXzZwSlhqY3ZwMFkyMFBMMHBTakdOUzlKUEMwQQ?oc=5",
-          "sources": [
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04NTM0RkNwTW1hLTZ4TjczSEppYXlBNHNSdm5RaUJhaG1UTjJTR0dQYXIzS1pUVzE2eGFDemRvWU5MVGNKWENLUDJjXzZwSlhqY3ZwMFkyMFBMMHBTakdOUzlKUEMwQQ?oc=5",
-              "published_at": "2026-12-24T05:32:00Z",
-              "headline": "'깜짝' 310억 KBO 신기록 계약...더 놀라운 건 내년에 곧바로 '파기 가능', MLB 포스팅 '2회' 보장→NC의 김주원 '특급 대우'"
-            },
-            {
-              "name": "스타뉴스",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kSldpc2o4S1pFUG4xZEtYYm9fbmxaZ0hLc1FHN2FEczU4OW9XcExpTkl1UGZSWXBKcmxleVRKU3poY3J5WHNsa1hQTDRfdEM5dGxYSDlUQXFsTnBmclhGSmhKUl96T3lSOW91ajNOdFV6VmNVbEE?oc=5",
-              "published_at": "2026-12-22T20:05:00Z",
-              "headline": "와 머리 좋네! \"로렌젠이 처음 아냐\" 거물급 타자에게도 '시즌 중 MLB 옵트아웃' 제안한 KBO 구단 더 있다?"
-            },
-            {
-              "name": "엑스포츠뉴스",
-              "group": "xportsnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Idi04d3NuVVdFc1NMZlpVUUk2UklNN0l3TXk0UVhZU2ptNWZaZ1hJeUVnUU5UVjJiR0J5U2RMZVdESWxBQUJTdXM2NmJRNWdnVVNJZA?oc=5",
-              "published_at": "2026-12-22T16:19:56Z",
-              "headline": "메이저리거 'KBO 대거 이적' 현실화?…美 매체, KT 로렌젠 '시즌 중 MLB 복귀 허용' 조항 주목→\"다른 선수들까지 끌어들일 수 있다\""
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        2,
-        1,
-        0
-      ],
-      "tracking_hours": 14.8,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 28
     },
     {
       "topic": {
@@ -1982,11 +1924,11 @@
         1,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 29
+      "rank": 28
     },
     {
       "topic": {
@@ -2040,7 +1982,65 @@
         2,
         0
       ],
-      "tracking_hours": 14.8,
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 29
+    },
+    {
+      "topic": {
+        "id": "31e60e2f0f23d575fcc9",
+        "category": "문화·예술",
+        "title": "캐논코리아, '찰나의 계절, 캐논의 시선' 사진전 개최",
+        "summary": "캐논코리아, '찰나의 계절, 캐논의 시선' 사진전 개최",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 24시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘캐논코리아, '찰나의 계절, 캐논의 시선' 사진전 개최’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+        "source": "지디넷코리아",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ESGN6ZV8xZlU1bXY3aVJXMmxBSE80QzJMUUQ1S0pSR2MybFBPOUFrQnNjRlg4UHQ0U1VESV80VTRsdlotTll2N0tJbEZOSG9MNUFaUFRR?oc=5",
+        "published_at": "2026-12-24T01:13:40Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 24.7,
+          "first_report_at": "2026-12-24T01:13:40Z",
+          "last_report_at": "2026-12-25T01:53:12Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ESGN6ZV8xZlU1bXY3aVJXMmxBSE80QzJMUUQ1S0pSR2MybFBPOUFrQnNjRlg4UHQ0U1VESV80VTRsdlotTll2N0tJbEZOSG9MNUFaUFRR?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nYng1R2thaVJzRFE0UDJqM1ExWGlLb19MU291YS0zdk5xN09HNnc5bmdPSTM0YWZ3d3lXQTRTa1dnRmNmM18tLXlVRGRsbFppdklwMzNub25McXZIa29GLVkzdWwwMHPSAWxBVV95cUxQSnNZb25iSnRCbmhoWlVLcVRZcy13dnc2WHZzaTdkeTRuZjg3VXhqWWRzdy1aSnFpRXBUMXVYaDRILUVxSU5wU05TN2QtTWlGS1RzRENsMy1DUUpYRVN0UWRLT2RGTi1xM3VpNVk?oc=5",
+          "sources": [
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nYng1R2thaVJzRFE0UDJqM1ExWGlLb19MU291YS0zdk5xN09HNnc5bmdPSTM0YWZ3d3lXQTRTa1dnRmNmM18tLXlVRGRsbFppdklwMzNub25McXZIa29GLVkzdWwwMHPSAWxBVV95cUxQSnNZb25iSnRCbmhoWlVLcVRZcy13dnc2WHZzaTdkeTRuZjg3VXhqWWRzdy1aSnFpRXBUMXVYaDRILUVxSU5wU05TN2QtTWlGS1RzRENsMy1DUUpYRVN0UWRLT2RGTi1xM3VpNVk?oc=5",
+              "published_at": "2026-12-25T01:53:12Z",
+              "headline": "캐논코리아, 사계절 여행지 담은 사진전 개최…내년 2월까지"
+            },
+            {
+              "name": "전자신문",
+              "group": "etnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SaldTXzJBMDZGd2JhakdwNHViZUZaR2RvazZfbGpZRWdwTmZ6WjlQek1xbVNNTnFMYmk1ZnVrYWdEbFNvTWtGVWplX0tIZw?oc=5",
+              "published_at": "2026-12-24T01:43:13Z",
+              "headline": "캐논코리아, 사진전 '찰나의 계절, 캐논의 시선' 개최"
+            },
+            {
+              "name": "지디넷코리아",
+              "group": "zdnet.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ESGN6ZV8xZlU1bXY3aVJXMmxBSE80QzJMUUQ1S0pSR2MybFBPOUFrQnNjRlg4UHQ0U1VESV80VTRsdlotTll2N0tJbEZOSG9MNUFaUFRR?oc=5",
+              "published_at": "2026-12-24T01:13:40Z",
+              "headline": "캐논코리아, '찰나의 계절, 캐논의 시선' 사진전 개최"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        0,
+        2,
+        1
+      ],
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",

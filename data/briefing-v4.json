@@ -2,14 +2,14 @@
   "schema_version": 4,
   "region": "KR",
   "edition": "daily",
-  "updated_at": "2026-12-25T13:40:37.888641Z",
+  "updated_at": "2026-12-25T22:50:09.815763Z",
   "cards": [
     {
-      "id": "c38e1799f61ad723fce9",
+      "id": "6276c776ebdda6461dcc",
       "category": "문화·예술",
       "title": "하루키 ‘가호’ 올해 최장 1위…9주째 베스트셀러 정상",
       "summary": "하루키 ‘가호’ 올해 최장 1위…9주째 베스트셀러 정상",
-      "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 6시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 8시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
       "opener": "‘하루키 ‘가호’ 올해 최장 1위…9주째 베스트셀러 정상’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
       "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
       "source": "경향신문",
@@ -17,20 +17,34 @@
       "published_at": "2026-12-25T00:20:00Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 3,
-        "report_count": 3,
-        "span_hours": 6.8,
-        "first_report_at": "2026-12-24T23:00:02Z",
-        "last_report_at": "2026-12-25T05:47:39Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZRmJkNzNNVlJUZEt0eGxaRnNUVHZEeF9jTUNJYTN4MV9NZmpYZWRHNnF1dzJxNDVUdmU2Y3Y3cmRNc2t5SkI3Q3RZVHRWcy12TDhnOHBzZlpBNm_SAWBBVV95cUxNM2h3a0I3MThMSnBySVh6aDJ0WGV0dG1BcUFMWFpCSGlCRVVzOXk4YVRITEp3MVFhaENhRDUwajNkbktNZHU2OWVoR2N5dHNpUHdaQ0t3Zm84T0hFX3RYaUE?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yUHNkdmFuRUF2dzZ0TWs4MThOM1BpTWRrWm1mcUlyMU03WTM2ejV0a2FLdUlhdGNsZzVBOU0tUmg5U2puT00wTzNZZnhYbDA1ZDJhSHR0cUhtdUVrbzdyX0VWZ1YtZWgwUjFB?oc=5",
+        "source_groups": 4,
+        "report_count": 4,
+        "span_hours": 8.6,
+        "first_report_at": "2026-12-25T00:20:00Z",
+        "last_report_at": "2026-12-25T08:53:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Y3dTVGZKWjVnMndvalZqdUFfTVdmajdodUhSTVZrcVhPdUd2WV9XYXJDb1Azc2MzOWlkTXduOU1RUEtkZkdmZW94bVhhZEdocjZrSndyQjVIUdIBX0FVX3lxTE02TGZDMy02RGs3dnAxMXJ4eGJFWE5veS1VWTBlc0FPYUZld1RVcjNtNHllelJ4OTl3WkRlOUF5MFhKSGoxZC1Id3FuNk9EWW1Vem5oNlBCOWZRSndxaVU4?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hVndzRTJZWEc1UGVlTkRKbjhEWHJLalVZT285RjV4ZVhTM0IyRXBKRDZkUXlKZEJmaUR6Uk1kNVpfSXBRbVRmZnZiTk1vaTNkT2s3WHd5UGJNajJvZFhBcXMtNkhOdGg2RTQzVkJn0gFzQVVfeXFMUDhJdlZnQmZOdkJIVUl6VUxDc014LTVMb3A5TlJpTGpXTksxNGJlcEdTT0pIVWlMU0R6QkwxMGZjMkg1WW9XWGFRODBCVFZYU2Zjb1lISWZRV09KcXc0STJ4aGpsSWctNWRBa3BId3NnRVNScw?oc=5",
         "sources": [
+          {
+            "name": "한국일보",
+            "group": "hankookilbo.com",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hVndzRTJZWEc1UGVlTkRKbjhEWHJLalVZT285RjV4ZVhTM0IyRXBKRDZkUXlKZEJmaUR6Uk1kNVpfSXBRbVRmZnZiTk1vaTNkT2s3WHd5UGJNajJvZFhBcXMtNkhOdGg2RTQzVkJn0gFzQVVfeXFMUDhJdlZnQmZOdkJIVUl6VUxDc014LTVMb3A5TlJpTGpXTksxNGJlcEdTT0pIVWlMU0R6QkwxMGZjMkg1WW9XWGFRODBCVFZYU2Zjb1lISWZRV09KcXc0STJ4aGpsSWctNWRBa3BId3NnRVNScw?oc=5",
+            "published_at": "2026-12-25T08:53:00Z",
+            "headline": "올해 최장 베스트셀러는 하루키 '가호'… 9주째 1위"
+          },
           {
             "name": "세계일보",
             "group": "segye.com",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yUHNkdmFuRUF2dzZ0TWs4MThOM1BpTWRrWm1mcUlyMU03WTM2ejV0a2FLdUlhdGNsZzVBOU0tUmg5U2puT00wTzNZZnhYbDA1ZDJhSHR0cUhtdUVrbzdyX0VWZ1YtZWgwUjFB?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfcXNXN0FSX0szaFZ3T3hCX0xiQ1dlUlZTQmh0Y05GbG1XSjFsblloMGVjdS1rdmJMYnMwcy1jMUlfRW5DS2xXX2NNcHpZZ3hoUVFCNg?oc=5",
             "published_at": "2026-12-25T05:47:39Z",
             "headline": "하루키 이름값 여전하네…신작 ‘가호’ 9주 연속 베스트셀러 1위"
+          },
+          {
+            "name": "서울신문",
+            "group": "seoul.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mclBoYWJTUHNHQ0Zra21yMnBWMVBWV21vM2E4YXFLYkRkdUJka1REeDVNak9IVjZHTkstZzFaVnhsN1BNWXIwbXpnd25FUmVlYnJIbkxLRQ?oc=5",
+            "published_at": "2026-12-25T04:26:32Z",
+            "headline": "[베스트셀러]하루키 소설 ‘가호’ 올해 1위 가장 오래 지킨 베스트셀러"
           },
           {
             "name": "경향신문",
@@ -38,24 +52,63 @@
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Y3dTVGZKWjVnMndvalZqdUFfTVdmajdodUhSTVZrcVhPdUd2WV9XYXJDb1Azc2MzOWlkTXduOU1RUEtkZkdmZW94bVhhZEdocjZrSndyQjVIUdIBX0FVX3lxTE02TGZDMy02RGs3dnAxMXJ4eGJFWE5veS1VWTBlc0FPYUZld1RVcjNtNHllelJ4OTl3WkRlOUF5MFhKSGoxZC1Id3FuNk9EWW1Vem5oNlBCOWZRSndxaVU4?oc=5",
             "published_at": "2026-12-25T00:20:00Z",
             "headline": "하루키 ‘가호’ 올해 최장 1위…9주째 베스트셀러 정상"
-          },
-          {
-            "name": "연합뉴스",
-            "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZRmJkNzNNVlJUZEt0eGxaRnNUVHZEeF9jTUNJYTN4MV9NZmpYZWRHNnF1dzJxNDVUdmU2Y3Y3cmRNc2t5SkI3Q3RZVHRWcy12TDhnOHBzZlpBNm_SAWBBVV95cUxNM2h3a0I3MThMSnBySVh6aDJ0WGV0dG1BcUFMWFpCSGlCRVVzOXk4YVRITEp3MVFhaENhRDUwajNkbktNZHU2OWVoR2N5dHNpUHdaQ0t3Zm84T0hFX3RYaUE?oc=5",
-            "published_at": "2026-12-24T23:00:02Z",
-            "headline": "[베스트셀러] 하루키 '가호' 9주째 정상…올해 최장 1위 기록"
           }
         ]
       },
       "selection_rank": 1
     },
     {
+      "id": "b467f4b806e97f26b4e6",
+      "category": "문화·예술",
+      "title": "우리금융, 발달장애 미술가 특별전",
+      "summary": "우리금융, 발달장애 미술가 특별전",
+      "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 8시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘우리금융, 발달장애 미술가 특별전’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+      "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
+      "source": "한국경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Y2p3ZG9IelZQVmVGVWhKMW9pVDJXQ0REamh4S2lwdmxjVUVYRkNPRmFxWGNwQl9RdXowQU5FLWtLOG1MdUh5MzhOSnY0WnV2a2ZMY0dkSUJUQQ?oc=5",
+      "published_at": "2026-12-25T08:47:12Z",
+      "evidence": "headline",
+      "coverage": {
+        "source_groups": 3,
+        "report_count": 3,
+        "span_hours": 8.8,
+        "first_report_at": "2026-12-25T00:00:00Z",
+        "last_report_at": "2026-12-25T08:47:12Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zdEpQUGU1TnJPZUJRN3U3MXluUy1LVEZtclFuenNoaDFGU3RySTNHVDlnQnZoVEhCYlRRbDVaOTJYUnlHelRYdTh6WThVVDUxTWc?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Y2p3ZG9IelZQVmVGVWhKMW9pVDJXQ0REamh4S2lwdmxjVUVYRkNPRmFxWGNwQl9RdXowQU5FLWtLOG1MdUh5MzhOSnY0WnV2a2ZMY0dkSUJUQQ?oc=5",
+        "sources": [
+          {
+            "name": "한국경제",
+            "group": "hankyung.com",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Y2p3ZG9IelZQVmVGVWhKMW9pVDJXQ0REamh4S2lwdmxjVUVYRkNPRmFxWGNwQl9RdXowQU5FLWtLOG1MdUh5MzhOSnY0WnV2a2ZMY0dkSUJUQQ?oc=5",
+            "published_at": "2026-12-25T08:47:12Z",
+            "headline": "우리금융, 발달장애 미술가 특별전"
+          },
+          {
+            "name": "한국일보",
+            "group": "hankookilbo.com",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ERmdkR1FoQnhUdHc1eGlsRHpIVzlvbnFCRGNMQ0tHcjhPenpZZHhFcjhBVHlJS25yWE5kRXhFX0RjazZnSW5XbTBoYUVyMVU0NTJncWsxcnpzTTdqWUduNm9mU09SOU9Ba0VpalVpWVpEWlXSAXNBVV95cUxPREZnZEdRaEJ4VHR3NXhpbER6SFc5b25xQkRjTENLR3I4T3p6WWR4RXI4QVR5SUtuclhOZEV4RV9EY2s2Z0luV20waGFFcjFVNDUyZ3FrMXJ6c003allHbjZvZlNPUjlPQWtFaWpVaVlaRFpV?oc=5",
+            "published_at": "2026-12-25T08:45:00Z",
+            "headline": "우리금융, 발달장애 미술가 특별전 개최… 신진 작가 12명 참여"
+          },
+          {
+            "name": "매일경제 마켓",
+            "group": "mk.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zdEpQUGU1TnJPZUJRN3U3MXluUy1LVEZtclFuenNoaDFGU3RySTNHVDlnQnZoVEhCYlRRbDVaOTJYUnlHelRYdTh6WThVVDUxTWc?oc=5",
+            "published_at": "2026-12-25T00:00:00Z",
+            "headline": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'"
+          }
+        ]
+      },
+      "selection_rank": 2
+    },
+    {
       "id": "c2650ccea154770fa371",
       "category": "연예",
       "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
       "summary": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
-      "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
       "opener": "‘코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
       "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
       "source": "KBS 뉴스",
@@ -63,8 +116,8 @@
       "published_at": "2026-12-25T02:15:00Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 4,
-        "report_count": 6,
+        "source_groups": 3,
+        "report_count": 4,
         "span_hours": 3.6,
         "first_report_at": "2026-12-25T02:03:30Z",
         "last_report_at": "2026-12-25T05:37:06Z",
@@ -79,17 +132,10 @@
             "headline": "코르티스, 데뷔 앨범으로 스포티파이 ‘9억 스트리밍’ 달성"
           },
           {
-            "name": "YTN",
-            "group": "ytn.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fVzlkeHRmSlpWQUIwV3Q3M1VzWmtDZ0ZaellWQW91VWtoeXdfcURSWHkzeVhRQkN3bk0yZEkzbWdZa3VuRk90cmN1QW4wcHBRUnRnQ1VnWEpsd0N6WlE?oc=5",
-            "published_at": "2026-12-25T04:47:00Z",
-            "headline": "코르티스 데뷔 앨범 9억 스트리밍...'레드레드' 뮤직비디오 1억뷰"
-          },
-          {
-            "name": "SBS 뉴스",
+            "name": "news.sbs.co.kr",
             "group": "sbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NSlBXMXVaM2p0WmR4RnFYdTBPZ1RnbW1nQlJFTlVxV3RCWTBxcjVvQVlCd1cxa1ZDYzczWE9mSGdZYlZuZ0xaNUNHMTQwenExMzNoZnBScWFvekloSXBlNWtualVIN3RfWWc?oc=5",
-            "published_at": "2026-12-25T04:42:53Z",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWo3WnRVQXVQYzVSTW4zbXc1NnVGS01UQmdPQ2VzMFN0MTMxMDZ0TWhNbnpGbkN3WDJEUTZJaktQNHkwZUVTbi1HQWp2RE1oVDNLV0Rpenp5OEctclZvWU1rVVJjOFZuZzIwbWFaSTN5VTFqdE9iOVRucnRTeVZGM29fZ3dfdmZHVlA1ZG1tdw?oc=5",
+            "published_at": "2026-12-25T04:35:23Z",
             "headline": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억 뷰"
           },
           {
@@ -145,24 +191,31 @@
     {
       "id": "14458be2ce1849dff424",
       "category": "스포츠",
-      "title": "사발렌카, 리바키나, 시비옹테크 ... 여자 테니스 수퍼스타 6인, 한국서 ‘크리스마스 매치’ 치른다",
-      "summary": "사발렌카, 리바키나, 시비옹테크 ... 여자 테니스 수퍼스타 6인, 한국서 ‘크리스마스 매치’ 치른다",
-      "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 23시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘사발렌카, 리바키나, 시비옹테크 ... 여자 테니스 수퍼스타 6인, 한국서 ‘크리스마스 매치’ 치른다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+      "title": "사발렌카·리바키나 등 테니스 여왕 후보 6명, 크리스마스 韓서 격돌",
+      "summary": "사발렌카·리바키나 등 테니스 여왕 후보 6명, 크리스마스 韓서 격돌",
+      "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 28시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘사발렌카·리바키나 등 테니스 여왕 후보 6명, 크리스마스 韓서 격돌’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
       "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-      "source": "조선일보",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHRfamZacXh4aFloanhqbm5MQ1M2eTJhWGVTcWR3TUpLVDQwR2ZhVFBuSUt4OGJidm1VdmMzY2pwNlFJdVdLOGRjekNPdnBuVU9tX3pHMDZmN3g4TEJVVzV1bGRpZHZLNWowYWJRMXJMRktmNDlHNkVyaWhMLTlCdkVJTTVfNHZIeUo4Q2I2VmE5UzFjT1UxUmdTbDJnZw?oc=5",
-      "published_at": "2026-12-24T08:34:40Z",
+      "source": "동아일보",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2LUpjZnJWcFhYTXBZQjJHX29fSG54XzJwNkc0eXk5aUhZQzRsaWJYVVNtbnJlRmtfLXNzTkNkRktpQ0o0XzZmYk1YeGhMdUo5VzRsZ0hrSTlEa01FdTZMRnE1ZGJzOWlZN2poWE1MeG5sdDlx0gFmQVVfeXFMTXRjdmxKSjJXQnE3SzcwUWt2cE5GT2VHUFQwUlRaOTA0eUxnVUpNRU0xd2hPVHgwWGtMU2FIbC1rMW9ucHdYem9rZ202UW54UFVpOFhOVmpvdEZGWUJ2cjBHMlpRdzBR?oc=5",
+      "published_at": "2026-12-24T08:54:00Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 6,
-        "report_count": 6,
-        "span_hours": 23.1,
+        "report_count": 8,
+        "span_hours": 28.3,
         "first_report_at": "2026-12-24T08:10:03Z",
-        "last_report_at": "2026-12-25T07:16:00Z",
+        "last_report_at": "2026-12-25T12:27:00Z",
         "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DRURIZ2ZmNHNlVXpOSzhBNS16OS12eWYzZDlFQmVodnFNVEIzSW5tU096SU43WmpHeFk1Q3NhdEFrWTlaUUVZZXBkdjRmVU1fTEhSblZlRGprc1XSAWBBVV95cUxNcXpvMk95OEpmN2pLaWxMWGVIZXpzMndlZl9QMmZ5VGhLSzlLd1EyNjdzNDJlT18tZmo4a0JfTUNnX0dpdTdZRWNuajRONkdhV2F5ZkYtTEpFNlY3RGZicGY?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GZW45ZkJzRnBmRFBTd2J5d0RWWmVfMzZ0WDdtdlNsNUdINVhLNzlBd1RzVHFxMjBmdmtJSFV3ZEZub1N4am41STJQSGJtRzVuXzhEcUM2ZEgta2hvTVVtWmxnUXowN3VXY2RMTDRR0gFzQVVfeXFMTmRJXzM5OFBOYS1aYWN4SVdCTzd3U0h4azVaYzVnZ2FCbjIwMUN2QUItc1h4c3FDRW9Bekp5SXRJRWdJbUFBTTA3aGNxMEpPMkNlQ3gzbTJHaDU2X05IWWtaOEtueFpDc1pqTHBmb0FNcFBUNA?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HRTNMVHI2b0plSzFXUlBNcGR5dVVrX3VUUUY2MXpZYjVmcjFsVzBJTTQwUEFRNndFaFJXX2VKUnpPYmhTbkhvdHV3ZFdNREZWRG0wVzJtQk43clU?oc=5",
         "sources": [
+          {
+            "name": "KBS 뉴스",
+            "group": "kbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrdG4tREFkc01pZVExREN2QTUzdEdqMHV1bVQweHRINlQ4bHdLQUFUSUpVTk55aFRURE1yMEp5bEotT1NwbHBOcXVhd1AxZzVRV1ZsaGUtQjZ2Sjd2eWhKajBPekFNUQ?oc=5",
+            "published_at": "2026-12-25T12:27:00Z",
+            "headline": "‘성탄 특선’ 테니스 슈퍼매치 개봉박두…사발렌카, 기선제압!"
+          },
           {
             "name": "한국일보",
             "group": "hankookilbo.com",
@@ -176,13 +229,6 @@
             "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWk1LMG9BWFN3NEFmUDNDUGx0WVI4aWMwUHhxT2xBYkhzWnNJSU1ZcmRwb25yV1o3N05WMVZGYWRfRW5VSnBzbEVSRQ?oc=5",
             "published_at": "2026-12-25T06:52:16Z",
             "headline": "테니스 여제들의 성탄절 매치"
-          },
-          {
-            "name": "KBS 뉴스",
-            "group": "kbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02ZGZTQ2hjM2ZQRVZhaXhPU3RxQUxpMzBSSDNMYmg5UzhnZUp6cHllT1NWcHFBRnpzMTg2blFXaFludHlXVkliMWo5WXlrZF9pSlM3WnNlc3VqR0E?oc=5",
-            "published_at": "2026-12-24T22:17:00Z",
-            "headline": "성탄절 뜨거운 여자 테니스 축제 펼칠 별들이 떴다!"
           },
           {
             "name": "동아일보",
@@ -210,104 +256,89 @@
       "selection_rank": 1
     },
     {
-      "id": "6421602ec29ad1c01085",
+      "id": "596545b8b123f4f1e776",
       "category": "스포츠",
-      "title": "[공식발표] 손흥민과 우승도 했었는데...'방출 명단' 히샬리송, 결국 토트넘 떠난다! 튀르키예 트라브존스포르행→살라와 한솥밥",
-      "summary": "[공식발표] 손흥민과 우승도 했었는데...'방출 명단' 히샬리송, 결국 토트넘 떠난다! 튀르키예 트라브존스포르행→살라와 한솥밥",
-      "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 12시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘[공식발표] 손흥민과 우승도 했었는데...'방출 명단' 히샬리송, 결국 토트넘 떠난다! 튀르키예 트라브존스포르행→살라와 한솥밥’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+      "title": "K리그1 포항, 2005년생 미드필더 황서웅과 재계약",
+      "summary": "K리그1 포항, 2005년생 미드필더 황서웅과 재계약",
+      "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 45시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘K리그1 포항, 2005년생 미드필더 황서웅과 재계약’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
       "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-      "source": "머니투데이",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10VVQtZ1RjUWctU0loNl8wcDJDUW5wOUVTU2dfTU91LVR5OEZqTHlvZmdCNGt2UlBEamYtNXVkaTBtQXNoVTlJaFZISktCRlZHN2tFS2w5bVFqcU5yRGhKcE1SQndhSTBiOVHSAW9BVV95cUxPV1l1c3YzdFVmUjUwa254ZGFJSzlycHVrcWFHZWdMU2xhQnRiMjBKWlVpS19aNWNUOTNyUVRiREIxYV9kcUhJNWFTMnJLb09aaDRQSDNLTmlnUzMwWVZsaFZCRk1vdks0dXpJVFdhdTA?oc=5",
-      "published_at": "2026-12-24T15:00:00Z",
+      "source": "news.sbs.co.kr",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVlVrZzVMMDdPQ3k4dEliNzF3U200UE9kVXJ5UERZT1FOcGJOdDlralJoT0Z5WHBfdlFGWmZkMzZ1OEExUjdMWDMwLW9KYkFmcWtZUEVaRVNlSVJnaERtMlVlUmwyN0dWLV9iSlRoeVdJZHRjemVTNTFGWEp1d2lySk9IdWkteFlzMTlZYUR3NA?oc=5",
+      "published_at": "2026-12-25T01:00:27Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 5,
-        "report_count": 6,
-        "span_hours": 12.1,
-        "first_report_at": "2026-12-24T12:18:00Z",
-        "last_report_at": "2026-12-25T00:21:43Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TjBMTjU5RzFvUEUySXNfQVVhSjhSdVFLRXgtdHZiYWNHS2hpM0ZLZmRKSjd3WUkzcmJNX1VUZlF4MzdRVkNUcmlVZlVkQk1wRW9KZ05WZktmRy13VXfSAWNBVV95cUxQUUpHdjMzM081b01qYi1wbU1LeDFEYzB5c2lxTF9BeERlSEpGZEZVbFBqNDhXeVRoekthajRGZldreWpRaGlKWVNZajJVTzFvdmNTNllIcjh5ZjU1RGZHNjdxLTQ?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MX3lBbWdGd1dmd2NkTEFLaGlXdk5wS2hMZ2lTS3dVRXYtWTlKM0pxci05dXJNZFFyMF9yTkY4WkhMbE84ZGpCR1dFaGlwRmlDSjZCVA?oc=5",
+        "source_groups": 3,
+        "report_count": 10,
+        "span_hours": 45.8,
+        "first_report_at": "2026-12-23T05:32:35Z",
+        "last_report_at": "2026-12-25T03:22:56Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZQWxkeVdQLVBPeW5tWE5XdWJCQlJ2RVNaOFpDbmRzODZELVZ3cHpvT2x0aWIwRk5Ib1ZtcFZJdHktTlNvdWgwdWgyRFI3X29qWG0tNjRGZUdmQlnSAWBBVV95cUxPekt4b2QtVy12a1ZmZ29ZUURjOEVfdm9nMmE3UEQtc0V5bmNZcFhYa19oam15eGN4UGRUeHc4NHJWQVVCYW5PQlpKdzJfamg3bDFLcFNzWWxPSkxRdjZ4dmo?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yaFhJVFE0ek9idmxYSUxpZ0p1Vkp5OHp6TU1tRlcxczJaZUptUDQwVFRjeW5EMGJ2Wk8zQVYzWi1rOTI0WVNOQ29qLVhmblU1SGptLWFPNThuNm9oelFSa9IBeEFVX3lxTE9HeFQ5dWhZV3p5Q3FJV0RFR1p2M250bXdTRWoyS2N3SFpKSGRuX3MyeGRXV3JlNXlLSzFxaWM4UU1ZcUREUDk0RS1vd2syTHR2bmdIcE5ka1ZLNC1sUkNxQ2MzdXM2YlFnVzdrbG1IT3l6dHJNMU5mRA?oc=5",
         "sources": [
           {
-            "name": "엑스포츠뉴스",
-            "group": "xportsnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MX3lBbWdGd1dmd2NkTEFLaGlXdk5wS2hMZ2lTS3dVRXYtWTlKM0pxci05dXJNZFFyMF9yTkY4WkhMbE84ZGpCR1dFaGlwRmlDSjZCVA?oc=5",
-            "published_at": "2026-12-25T00:21:43Z",
-            "headline": "[오피셜] \"손흥민 동상 세우자\" 히샬리송, 토트넘에서 쫓겨나듯 떠났다…'1024억→170억' 몸값 대폭락, 튀르키예 트라브존 이적 '굴욕'"
+            "name": "뉴시스",
+            "group": "wire:뉴스1",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yaFhJVFE0ek9idmxYSUxpZ0p1Vkp5OHp6TU1tRlcxczJaZUptUDQwVFRjeW5EMGJ2Wk8zQVYzWi1rOTI0WVNOQ29qLVhmblU1SGptLWFPNThuNm9oelFSa9IBeEFVX3lxTE9HeFQ5dWhZV3p5Q3FJV0RFR1p2M250bXdTRWoyS2N3SFpKSGRuX3MyeGRXV3JlNXlLSzFxaWM4UU1ZcUREUDk0RS1vd2syTHR2bmdIcE5ka1ZLNC1sUkNxQ2MzdXM2YlFnVzdrbG1IT3l6dHJNMU5mRA?oc=5",
+            "published_at": "2026-12-25T03:22:56Z",
+            "headline": "K리그1 포항, 구단 유스 출신 미드필더 황서웅과 재계약"
           },
           {
-            "name": "스타뉴스",
-            "group": "starnewskorea.com",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0d19hRTZSNjhUdDVIdDRyTjNOeTMtNDlMc3N3WFdudWdFY01HYnhHaVpvMGxwNnQ1TDQwcE9XRTI0MXRhOWl5XzRTLTBLZ3RQWHdMOXhfX0xicDZ0SjA5RlNjaU56MjNXTk1YWU5JNEtuejVEdkE?oc=5",
-            "published_at": "2026-12-24T22:00:06Z",
-            "headline": "[오피셜] 손흥민 떠나자 2군 강등 수모 '그 이후'... '1032억' 히샬리송, 114억 헐값에 튀르키예 생활 시작 '트라브존스포르행'"
+            "name": "news.sbs.co.kr",
+            "group": "sbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVlVrZzVMMDdPQ3k4dEliNzF3U200UE9kVXJ5UERZT1FOcGJOdDlralJoT0Z5WHBfdlFGWmZkMzZ1OEExUjdMWDMwLW9KYkFmcWtZUEVaRVNlSVJnaERtMlVlUmwyN0dWLV9iSlRoeVdJZHRjemVTNTFGWEp1d2lySk9IdWkteFlzMTlZYUR3NA?oc=5",
+            "published_at": "2026-12-25T01:00:27Z",
+            "headline": "K리그1 포항, 2005년생 미드필더 황서웅과 재계약"
           },
           {
-            "name": "스포츠조선",
-            "group": "chosun.com",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JR0xoX0V4SVpRSE1VWFpjOUpsTnpFcUpnVnlob09JVGsxUERMMURIQ281dVZ1czZ0WVhZQkpHLTlrWFZhVFZjbjJ6N1c1dXBxMDI1TGM3MGU0WmE0c1pYYnRyeDJ5QmlOV2lfNWxCcWM3N1BYSXZ2SlBVRkNydw?oc=5",
-            "published_at": "2026-12-24T20:34:17Z",
-            "headline": "[오피셜]깜짝 '공식발표', '손흥민 절친' 히샬리송 마침내 토트넘 유니폼 벗는다...트라브존스포르 이적 합의, 2027년 1월 합류 확정"
-          },
-          {
-            "name": "머니투데이",
-            "group": "mt.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10VVQtZ1RjUWctU0loNl8wcDJDUW5wOUVTU2dfTU91LVR5OEZqTHlvZmdCNGt2UlBEamYtNXVkaTBtQXNoVTlJaFZISktCRlZHN2tFS2w5bVFqcU5yRGhKcE1SQndhSTBiOVHSAW9BVV95cUxPV1l1c3YzdFVmUjUwa254ZGFJSzlycHVrcWFHZWdMU2xhQnRiMjBKWlVpS19aNWNUOTNyUVRiREIxYV9kcUhJNWFTMnJLb09aaDRQSDNLTmlnUzMwWVZsaFZCRk1vdks0dXpJVFdhdTA?oc=5",
-            "published_at": "2026-12-24T15:00:00Z",
-            "headline": "[공식발표] 손흥민과 우승도 했었는데...'방출 명단' 히샬리송, 결국 토트넘 떠난다! 튀르키예 트라브존스포르행→살라와 한솥밥"
-          },
-          {
-            "name": "스포츠경향",
-            "group": "khan.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TjBMTjU5RzFvUEUySXNfQVVhSjhSdVFLRXgtdHZiYWNHS2hpM0ZLZmRKSjd3WUkzcmJNX1VUZlF4MzdRVkNUcmlVZlVkQk1wRW9KZ05WZktmRy13VXfSAWNBVV95cUxQUUpHdjMzM081b01qYi1wbU1LeDFEYzB5c2lxTF9BeERlSEpGZEZVbFBqNDhXeVRoekthajRGZldreWpRaGlKWVNZajJVTzFvdmNTNllIcjh5ZjU1RGZHNjdxLTQ?oc=5",
-            "published_at": "2026-12-24T12:18:00Z",
-            "headline": "[오피셜] 손흥민 동상 건설 ‘절대 지지’ 외쳤던 동료 히샬리송 결국 PL 무대 떠난다···“트라브존스포르 이적..."
+            "name": "KBS 뉴스",
+            "group": "kbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tRkkzdEdPdUoyMGt5TjJrSTIxSEt2UW12Z2w5X1J2OV9kZ2J1YnlNUkt5aDRMbTUyWEJobmlqckM3SXZFQzI4MVNLdkZFZk1ZNXA4U1Y3WWFyM3c?oc=5",
+            "published_at": "2026-12-24T04:19:00Z",
+            "headline": "‘1년 만에 K리그1 복귀’ 수원FC, 박건하 감독과 재계약"
           }
         ]
       },
       "selection_rank": 2
     },
     {
-      "id": "6de3ca5a893194e51438",
+      "id": "0b6f9c23567ba186fc0f",
       "category": "기술·과학",
-      "title": "메타 AI안경 네덜란드서 판매 중단 명령‥\"사생활 침해 우려\"",
-      "summary": "메타 AI안경 네덜란드서 판매 중단 명령‥\"사생활 침해 우려\"",
-      "why_now": "이전 수집(12.25 14:55 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
-      "opener": "‘메타 AI안경 네덜란드서 판매 중단 명령‥\"사생활 침해 우려\"’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+      "title": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결",
+      "summary": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
       "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-      "source": "MBC 뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwc240eGI1OC1wZktMaXB2a2xpT250NEdablJpb2lqWkwwWXh4a3JELTNfbUZMSlBXa25Qc2xRbVMwT1NoMUNfVmg5QXJuSmFpUWFDZ3JMVE1LejdOZ1pxVFlnb3VFTWF0ajBOM3M2ZlBkZTFkblHSAXZBVV95cUxOUHhUckhkZDBDSDl1dzZuY0pBZjJzQzFBVGNtN1VFeHk3c2FzVUw3bExnQ3ZyeWJwNTJpMzFOQ1R4UDkwWjFCOGh5LTZoRFVkc3ZKQ0RGLTlaMU1rNFJWTGp1ZjFncWloTXphamgtckZDd1VPbnV3?oc=5",
-      "published_at": "2026-12-24T23:03:22Z",
+      "source": "조선일보",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
+      "published_at": "2026-12-25T15:34:00Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 2,
-        "report_count": 3,
-        "span_hours": 1.7,
-        "first_report_at": "2026-12-24T21:21:00Z",
-        "last_report_at": "2026-12-24T23:03:22Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiR0F4bDJsUDNNUWZRZ0g3cVQ2QmF1ZWhvbTloV1ZxRkFpT1FwRnAyWk5EVEtERHpUVW56dUotUHZVRmFiS1pTSEJQcm1QZk9wRnE2T3kzaHFiakk?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwc240eGI1OC1wZktMaXB2a2xpT250NEdablJpb2lqWkwwWXh4a3JELTNfbUZMSlBXa25Qc2xRbVMwT1NoMUNfVmg5QXJuSmFpUWFDZ3JMVE1LejdOZ1pxVFlnb3VFTWF0ajBOM3M2ZlBkZTFkblHSAXZBVV95cUxOUHhUckhkZDBDSDl1dzZuY0pBZjJzQzFBVGNtN1VFeHk3c2FzVUw3bExnQ3ZyeWJwNTJpMzFOQ1R4UDkwWjFCOGh5LTZoRFVkc3ZKQ0RGLTlaMU1rNFJWTGp1ZjFncWloTXphamgtckZDd1VPbnV3?oc=5",
+        "report_count": 2,
+        "span_hours": 3.3,
+        "first_report_at": "2026-12-25T12:17:00Z",
+        "last_report_at": "2026-12-25T15:34:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZU0xUk5xWllPbzN0bk9lMWluOEJuMzBQT1BSekdFWjBsdGVxNU9jNUs4aExkYXJBRmRxNzNuSDFsd0piem1XWG9sa0NxNjVkLUpNUHNEekxpWlU?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
         "sources": [
           {
-            "name": "MBC 뉴스",
-            "group": "imbc.com",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwc240eGI1OC1wZktMaXB2a2xpT250NEdablJpb2lqWkwwWXh4a3JELTNfbUZMSlBXa25Qc2xRbVMwT1NoMUNfVmg5QXJuSmFpUWFDZ3JMVE1LejdOZ1pxVFlnb3VFTWF0ajBOM3M2ZlBkZTFkblHSAXZBVV95cUxOUHhUckhkZDBDSDl1dzZuY0pBZjJzQzFBVGNtN1VFeHk3c2FzVUw3bExnQ3ZyeWJwNTJpMzFOQ1R4UDkwWjFCOGh5LTZoRFVkc3ZKQ0RGLTlaMU1rNFJWTGp1ZjFncWloTXphamgtckZDd1VPbnV3?oc=5",
-            "published_at": "2026-12-24T23:03:22Z",
-            "headline": "메타 AI안경 네덜란드서 판매 중단 명령‥\"사생활 침해 우려\""
+            "name": "조선일보",
+            "group": "chosun.com",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
+            "published_at": "2026-12-25T15:34:00Z",
+            "headline": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결"
           },
           {
             "name": "KBS 뉴스",
             "group": "kbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiR0F4bDJsUDNNUWZRZ0g3cVQ2QmF1ZWhvbTloV1ZxRkFpT1FwRnAyWk5EVEtERHpUVW56dUotUHZVRmFiS1pTSEJQcm1QZk9wRnE2T3kzaHFiakk?oc=5",
-            "published_at": "2026-12-24T21:21:00Z",
-            "headline": "네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가”"
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZU0xUk5xWllPbzN0bk9lMWluOEJuMzBQT1BSekdFWjBsdGVxNU9jNUs4aExkYXJBRmRxNzNuSDFsd0piem1XWG9sa0NxNjVkLUpNUHNEekxpWlU?oc=5",
+            "published_at": "2026-12-25T12:17:00Z",
+            "headline": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”"
           }
         ]
       },
-      "selection_rank": 1,
-      "last_collected_at": "2026-12-25T05:55:35.359173Z"
+      "selection_rank": 1
     },
     {
       "id": "218b1881f7eda962514f",
@@ -350,11 +381,64 @@
       "last_collected_at": "2026-12-24T22:50:16.945246Z"
     },
     {
+      "id": "62936bb4aa194e86c48c",
+      "category": "사회",
+      "title": "\"성탄절 큰 선물\"…비번 경찰관, 버스 기사 심폐소생술로 살려",
+      "summary": "\"성탄절 큰 선물\"…비번 경찰관, 버스 기사 심폐소생술로 살려",
+      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘\"성탄절 큰 선물\"…비번 경찰관, 버스 기사 심폐소생술로 살려’라는 소식을 봤어요. 이런 변화가 일상에 도움이 될 것 같아요?",
+      "context": "제도 시행일과 적용 대상은 원문·공식 안내를 확인하고, 정치적 입장이나 개인 사정을 단정하지 마세요.",
+      "source": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQZUJrRlRKVW42MklvQm13a3BMUy1VWjY3aXJ0X0R2TGpTNGtWSkxFaEtaRC1ObFlZaGhpcUloOFpVZDhVLTNLTHpyTFlQSkVBTGRCaVUwaThYQ0nSAWBBVV95cUxNMUtaMXpBRXpsWGFmd1BickhWTU1BTUFaWHpqLU1ncjlKRHNMTC1LTVJnMWFQVEJRQXZqWHhnalMzcEdlRmpSYjZaRWhWX1BRaWNzSl9pV3dhMHVEb0ZUb0Q?oc=5",
+      "published_at": "2026-12-25T08:01:24Z",
+      "evidence": "headline",
+      "coverage": {
+        "source_groups": 4,
+        "report_count": 4,
+        "span_hours": 4.5,
+        "first_report_at": "2026-12-25T08:01:24Z",
+        "last_report_at": "2026-12-25T12:28:24Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQZUJrRlRKVW42MklvQm13a3BMUy1VWjY3aXJ0X0R2TGpTNGtWSkxFaEtaRC1ObFlZaGhpcUloOFpVZDhVLTNLTHpyTFlQSkVBTGRCaVUwaThYQ0nSAWBBVV95cUxNMUtaMXpBRXpsWGFmd1BickhWTU1BTUFaWHpqLU1ncjlKRHNMTC1LTVJnMWFQVEJRQXZqWHhnalMzcEdlRmpSYjZaRWhWX1BRaWNzSl9pV3dhMHVEb0ZUb0Q?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUzlJQUJ3ekd5b1NaSzM1dHZGZXVuSFA1cDBrc0JiaVRfN2JOWHhXMkQ4VWZLRkxKTXFlQ2k3RmFOR29kX3U5T1ZPSG5BaF9nYVppUjBISjZsQQ?oc=5",
+        "sources": [
+          {
+            "name": "한국경제",
+            "group": "hankyung.com",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUzlJQUJ3ekd5b1NaSzM1dHZGZXVuSFA1cDBrc0JiaVRfN2JOWHhXMkQ4VWZLRkxKTXFlQ2k3RmFOR29kX3U5T1ZPSG5BaF9nYVppUjBISjZsQQ?oc=5",
+            "published_at": "2026-12-25T12:28:24Z",
+            "headline": "\"성탄절 선물 받았다\"…비번 경찰이 살린 버스기사 생명"
+          },
+          {
+            "name": "세계일보",
+            "group": "segye.com",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XTHlzRGt4WHZRSFE1NlA3VnloWGlBeFFhZW1XTENpYjNjVmhyeU0zTWNWNmJqblBuYlJwOUZ6SjNNejV1YU5ZWGpXdTFUSmFJc0dZSg?oc=5",
+            "published_at": "2026-12-25T08:38:35Z",
+            "headline": "“성탄절 큰 선물 받아”…의식 잃은 버스 기사 심폐소생술로 살린 경찰관 [사건수첩]"
+          },
+          {
+            "name": "SBS 뉴스",
+            "group": "sbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zVDBocWtpQUJiUnAyS1RDVkF3RnQwOXhfZnhnbW1JSGhvRmpaeENuQjRZQVJHUjRyVmR0NFFiSjhtTldFUnpHSGF4SVplT0ZsVDYzdzlRWU16R0xSbVVvMEFBT3dwcjR2RkE?oc=5",
+            "published_at": "2026-12-25T08:19:07Z",
+            "headline": "\"성탄절 큰 선물\"…운전 중 쓰러진 버스 기사 살린 경찰"
+          },
+          {
+            "name": "연합뉴스",
+            "group": "wire:연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQZUJrRlRKVW42MklvQm13a3BMUy1VWjY3aXJ0X0R2TGpTNGtWSkxFaEtaRC1ObFlZaGhpcUloOFpVZDhVLTNLTHpyTFlQSkVBTGRCaVUwaThYQ0nSAWBBVV95cUxNMUtaMXpBRXpsWGFmd1BickhWTU1BTUFaWHpqLU1ncjlKRHNMTC1LTVJnMWFQVEJRQXZqWHhnalMzcEdlRmpSYjZaRWhWX1BRaWNzSl9pV3dhMHVEb0ZUb0Q?oc=5",
+            "published_at": "2026-12-25T08:01:24Z",
+            "headline": "\"성탄절 큰 선물\"…비번 경찰관, 버스 기사 심폐소생술로 살려"
+          }
+        ]
+      },
+      "selection_rank": 1
+    },
+    {
       "id": "ef3f4b3146ad323c3420",
       "category": "사회",
       "title": "[속보] 한국은행 세종으로···174개 공공기관 지방으로 간다",
       "summary": "[속보] 한국은행 세종으로···174개 공공기관 지방으로 간다",
-      "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 22시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "이전 수집(12.25 22:40 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
       "opener": "‘[속보] 한국은행 세종으로···174개 공공기관 지방으로 간다’라는 소식을 봤어요. 이런 변화가 일상에 도움이 될 것 같아요?",
       "context": "제도 시행일과 적용 대상은 원문·공식 안내를 확인하고, 정치적 입장이나 개인 사정을 단정하지 마세요.",
       "source": "경향신문",
@@ -407,46 +491,61 @@
           }
         ]
       },
-      "selection_rank": 1
+      "selection_rank": 2,
+      "last_collected_at": "2026-12-25T13:40:37.888641Z"
     },
     {
-      "id": "ccfdc82245749cfee089",
-      "category": "사회",
-      "title": "정부 2차 공공기관 지방 이전 ‘후폭풍’…“전면 재검토해야”",
-      "summary": "정부 2차 공공기관 지방 이전 ‘후폭풍’…“전면 재검토해야”",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 38시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘정부 2차 공공기관 지방 이전 ‘후폭풍’…“전면 재검토해야”’라는 소식을 봤어요. 이런 변화가 일상에 도움이 될 것 같아요?",
-      "context": "제도 시행일과 적용 대상은 원문·공식 안내를 확인하고, 정치적 입장이나 개인 사정을 단정하지 마세요.",
-      "source": "KBS 뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZREZwSWh0YzIxd1FvQUthNXQtUmZRQTluYTBuYnd3Rk02SWFzT1hWSEpzRnNsS2pPeEhWRG00Sjc0MzZ3eElEZnpzdml0NHAtM1g3d2FtcmFicHc?oc=5",
-      "published_at": "2026-12-24T09:58:00Z",
+      "id": "480d7a4b4a01bfca80c7",
+      "category": "경제·주식",
+      "title": "트럼프, 첨단 AI칩 수출통제법 서명 예고…中 보복 경고",
+      "summary": "트럼프, 첨단 AI칩 수출통제법 서명 예고…中 보복 경고",
+      "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 49시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘트럼프, 첨단 AI칩 수출통제법 서명 예고…中 보복 경고’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
+      "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
+      "source": "블로터",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NZlFTVTQ0OTU4VlUxR2FlU0xPUllxcU85SmQ0NUZObVh6OF92VS01QmN6TmR5dmxaOFdacUtDemZGOFNYNXg2WnppT0lYcHZIMFRWNmpUUmNnTDVBUWl1U0tZbGtTWHVV0gFsQVVfeXFMT3BndEpPOWFtbnFDaE1Beno2aU03T2lYcjM5OHluTGxickI4WlVjUW5Dbm53QjQyTDRtdm5Td1BEdFJhVUhVSkJRLWprSXpGTXVzWlFaWDFzUzVxbkF5NW5rYi1hOTE0U3MyUTB6?oc=5",
+      "published_at": "2026-12-24T21:11:06Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 2,
-        "report_count": 2,
-        "span_hours": 38.0,
-        "first_report_at": "2026-12-22T20:00:02Z",
-        "last_report_at": "2026-12-24T09:58:00Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1scmlwMEZfTzI2ekVWY1FWRkk3WEwwb3VPSXd0ZHRDd0JWV2NrOHVESXVEeW53LURGdEdrSF9vM1hCbUlrcjZ5WDBiNGh4V0RjOW1ULXhvR2NmdmPSAWBBVV95cUxNZzFjdHhGNXdLQTRna3cxY1NpUkhkWWhmNWpieG5PemkwTzZoU2lFejFMTmE1dHcwbWJSalM2akF4TzhqMnFGWEFwU2tHaFdYejJaRkMzZERBa21WLXB3WVA?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZREZwSWh0YzIxd1FvQUthNXQtUmZRQTluYTBuYnd3Rk02SWFzT1hWSEpzRnNsS2pPeEhWRG00Sjc0MzZ3eElEZnpzdml0NHAtM1g3d2FtcmFicHc?oc=5",
+        "source_groups": 4,
+        "report_count": 5,
+        "span_hours": 49.5,
+        "first_report_at": "2026-12-22T23:07:24Z",
+        "last_report_at": "2026-12-25T00:39:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWjVxUUNLQnpHN21LOHVxQXlSMlBJRkFtMFB5ei1nVjEzbWZ3Vm5sTng0LWlreGhRckVkdXZSTWRGd2pvTjJvcTdfX09RMUFqamlmNVg5WTRDa3owS3JHVkNaeFFoblNhSDFiLUtvOXQxdERsQURpc2NKNGhqTWNhQw?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtVWtRMm9SS0l5Z1JiTElxdmtfRHpBNjcxWjVNZjBNZHRTQV9GREY3RGhfSmpmY3dJWkh6Slg1VWFXTzlOWGhTMHpBdnZsRl9qUTlwMDJ2Nk5pYnhhQ2c2ZmI2QzdBZw?oc=5",
         "sources": [
           {
             "name": "KBS 뉴스",
             "group": "kbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZREZwSWh0YzIxd1FvQUthNXQtUmZRQTluYTBuYnd3Rk02SWFzT1hWSEpzRnNsS2pPeEhWRG00Sjc0MzZ3eElEZnpzdml0NHAtM1g3d2FtcmFicHc?oc=5",
-            "published_at": "2026-12-24T09:58:00Z",
-            "headline": "정부 2차 공공기관 지방 이전 ‘후폭풍’…“전면 재검토해야”"
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtVWtRMm9SS0l5Z1JiTElxdmtfRHpBNjcxWjVNZjBNZHRTQV9GREY3RGhfSmpmY3dJWkh6Slg1VWFXTzlOWGhTMHpBdnZsRl9qUTlwMDJ2Nk5pYnhhQ2c2ZmI2QzdBZw?oc=5",
+            "published_at": "2026-12-25T00:39:00Z",
+            "headline": "트럼프 “칩 수출통제법에 거부권 아닌 서명할 것”"
           },
           {
-            "name": "연합뉴스",
-            "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1scmlwMEZfTzI2ekVWY1FWRkk3WEwwb3VPSXd0ZHRDd0JWV2NrOHVESXVEeW53LURGdEdrSF9vM1hCbUlrcjZ5WDBiNGh4V0RjOW1ULXhvR2NmdmPSAWBBVV95cUxNZzFjdHhGNXdLQTRna3cxY1NpUkhkWWhmNWpieG5PemkwTzZoU2lFejFMTmE1dHcwbWJSalM2akF4TzhqMnFGWEFwU2tHaFdYejJaRkMzZERBa21WLXB3WVA?oc=5",
-            "published_at": "2026-12-22T20:00:02Z",
-            "headline": "정부, 2차 공공기관 지방이전 발표…수도권 소재 350곳 대상"
+            "name": "블로터",
+            "group": "bloter.net",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NZlFTVTQ0OTU4VlUxR2FlU0xPUllxcU85SmQ0NUZObVh6OF92VS01QmN6TmR5dmxaOFdacUtDemZGOFNYNXg2WnppT0lYcHZIMFRWNmpUUmNnTDVBUWl1U0tZbGtTWHVV0gFsQVVfeXFMT3BndEpPOWFtbnFDaE1Beno2aU03T2lYcjM5OHluTGxickI4WlVjUW5Dbm53QjQyTDRtdm5Td1BEdFJhVUhVSkJRLWprSXpGTXVzWlFaWDFzUzVxbkF5NW5rYi1hOTE0U3MyUTB6?oc=5",
+            "published_at": "2026-12-24T21:11:06Z",
+            "headline": "트럼프, 첨단 AI칩 수출통제법 서명 예고…中 보복 경고"
+          },
+          {
+            "name": "이데일리",
+            "group": "edaily.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSHVkZGdiQ08yejdWTHlpSVNSd1JRSmN0WVZtRGViQzhHdU0zaDM0ZDZ6Rm5jS3JPVWpOS1RHdDhENDBaQllaTGRLUzVOQmR6b01uWF9iSG43aF9LZjRDZzJPaElxNVg4SlFPb3IzcU5EQzFxckZyQ09iRzNkOXdTUw?oc=5",
+            "published_at": "2026-12-24T18:22:31Z",
+            "headline": "트럼프, 대중 칩 수출통제법 서명키로…中 \"단호한 대응\" 경고"
+          },
+          {
+            "name": "매일경제",
+            "group": "mk.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84cnNoWS1xZFB3N3hQSWNpOHluSEpfa2dGUUJIZGpCV0FUTzVCd0NvNkRZVnEyZ2N4ZnpQNFQxa3hQdlphRHdteTlLY1gtRFQySXc?oc=5",
+            "published_at": "2026-12-23T02:01:40Z",
+            "headline": "트럼프 “반도체株 급락할 수도”…칩 수출통제법 우려 표명"
           }
         ]
       },
-      "selection_rank": 2
+      "selection_rank": 1
     },
     {
       "id": "1bc08e669c66b1cfae53",
@@ -482,45 +581,6 @@
             "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95bnpfOUFRdTlVN1pqWVNVOHNITm9jZnBJQzJXUVd2clkweEtnRndqM0F1VzBXU3dsY0RFMEROalRZTWZtME9SYVNlXzd1bWhXU09MSjVnekRFXzTSAWBBVV95cUxObkdiQUtOWW41anZLYVVsVTV6b3QyZEU1bGZRSUdVemg2RGt0bEtMeGFtdWRrWldwZnA4TW94blFvRUVfNi1DcUtrNVZyRUZoc055SzJYeWVRUzRLZGNOdVQ?oc=5",
             "published_at": "2026-12-23T02:00:09Z",
             "headline": "반도체 호황에 기업실적 개선…업종 양극화·한계기업 증가"
-          }
-        ]
-      },
-      "selection_rank": 1
-    },
-    {
-      "id": "9c8daba95fa52421f68a",
-      "category": "경제·주식",
-      "title": "월가 \"美 내년 1월부터 금리 두 차례 더 올릴 것\"",
-      "summary": "월가 \"美 내년 1월부터 금리 두 차례 더 올릴 것\"",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘월가 \"美 내년 1월부터 금리 두 차례 더 올릴 것\"’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
-      "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
-      "source": "조선일보",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJmSHRKTjRHTXdId0ZUOXNYUTJldWFvZS15QlJnNEhDNXdrM1JIMkJYMmtuNmRmWmt0cXpIMUNpREljUm1mTEdjMGlGN2tqSFlZaXJuTXhoY21zNnE3djFqNmw3aVZXcGtkejFsWmREQnF6aUppaDJJMFAxamtQYWR5cEt5WkRzTE9GM0hR?oc=5",
-      "published_at": "2026-12-25T02:55:09Z",
-      "evidence": "headline",
-      "coverage": {
-        "source_groups": 2,
-        "report_count": 2,
-        "span_hours": 0.4,
-        "first_report_at": "2026-12-25T02:30:00Z",
-        "last_report_at": "2026-12-25T02:55:09Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJmSHRKTjRHTXdId0ZUOXNYUTJldWFvZS15QlJnNEhDNXdrM1JIMkJYMmtuNmRmWmt0cXpIMUNpREljUm1mTEdjMGlGN2tqSFlZaXJuTXhoY21zNnE3djFqNmw3aVZXcGtkejFsWmREQnF6aUppaDJJMFAxamtQYWR5cEt5WkRzTE9GM0hR?oc=5",
-        "sources": [
-          {
-            "name": "조선일보",
-            "group": "chosun.com",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJmSHRKTjRHTXdId0ZUOXNYUTJldWFvZS15QlJnNEhDNXdrM1JIMkJYMmtuNmRmWmt0cXpIMUNpREljUm1mTEdjMGlGN2tqSFlZaXJuTXhoY21zNnE3djFqNmw3aVZXcGtkejFsWmREQnF6aUppaDJJMFAxamtQYWR5cEt5WkRzTE9GM0hR?oc=5",
-            "published_at": "2026-12-25T02:55:09Z",
-            "headline": "월가 \"美 내년 1월부터 금리 두 차례 더 올릴 것\""
-          },
-          {
-            "name": "한겨레",
-            "group": "hani.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
-            "published_at": "2026-12-25T02:30:00Z",
-            "headline": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯"
           }
         ]
       },
