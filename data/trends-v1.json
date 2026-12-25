@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-24T22:50:16.945246Z",
-  "tracking_started_at": "2026-12-22T00:29:58.297537Z",
+  "updated_at": "2026-12-25T05:55:35.359173Z",
+  "tracking_started_at": "2026-12-22T13:55:53.825798Z",
   "snapshot_count": 9,
   "cards": [
     {
@@ -89,10 +89,10 @@
       "source_groups": 12,
       "daily_sources": [
         11,
-        2,
+        1,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -185,104 +185,11 @@
         1,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 2
-    },
-    {
-      "topic": {
-        "id": "3a3213ad18467ffb2c4b",
-        "category": "스포츠",
-        "title": "김영찬 골프존 회장, ‘버디기금’ 5800만원 기부",
-        "summary": "김영찬 골프존 회장, ‘버디기금’ 5800만원 기부",
-        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 8곳, 32시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘김영찬 골프존 회장, ‘버디기금’ 5800만원 기부’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "동아일보",
-        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tVVkzaWNFLVJFS2dnZXF1SjFkel9iOFAwWnhUQnhpLVRsS0dhM3F2UG9jRlFUeUEwWElCcXlDcVhmZnJUTDRRVDh4MGI5UFVEQzllNG1sbmlhNklsWVgzUUN5b1RhZ9IBZkFVX3lxTE5tVVkzaWNFLVJFS2dnZXF1SjFkel9iOFAwWnhUQnhpLVRsS0dhM3F2UG9jRlFUeUEwWElCcXlDcVhmZnJUTDRRVDh4MGI5UFVEQzllNG1sbmlhNklsWVgzUUN5b1RhZw?oc=5",
-        "published_at": "2026-12-22T19:30:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 8,
-          "report_count": 9,
-          "span_hours": 32.6,
-          "first_report_at": "2026-12-22T00:53:20Z",
-          "last_report_at": "2026-12-23T09:27:21Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3Mzh1aTk4UDBJUnpMNDhBTEpTdG5FM2ZFUGMybko0Nl9oZGNXalM3aXl1eWZGa2toR0IwWTdldHlhOFJFLWNldXlTWWVqZE9HVXpyR1FWVGM4ekHSAWBBVV95cUxNWkw0dVR2QTBOcmlhc3pvTWdpM2EtR3llQVU2LW1yeEFOcW5uTHVjRFI4eHdWRnZlTVl4Z1p4dFBocW1XX3FoNzRzSm1RbDFBckR3VnVJYzMzSHQteDA3dFo?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUZHakNTeTNOTVgzSFctaFoyMEx5RW5qcnExMVlaNXB0M2tUbjR2NDVuTTBiWlpKNmQtWHFVY1hOSS01VVVhcVZVVnFPazNTd2xCakVQYkZ0STAtX291SVltLXJXWDB1SkxjYmEwc2lVOHRVd29WeGtXMUJuMy1rVg?oc=5",
-          "sources": [
-            {
-              "name": "www.edaily.co.kr",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUZHakNTeTNOTVgzSFctaFoyMEx5RW5qcnExMVlaNXB0M2tUbjR2NDVuTTBiWlpKNmQtWHFVY1hOSS01VVVhcVZVVnFPazNTd2xCakVQYkZ0STAtX291SVltLXJXWDB1SkxjYmEwc2lVOHRVd29WeGtXMUJuMy1rVg?oc=5",
-              "published_at": "2026-12-23T09:27:21Z",
-              "headline": "김영찬 골프존 회장, 골프로 나눈 온기…7년간 3억6000만원 기부"
-            },
-            {
-              "name": "파이낸셜뉴스",
-              "group": "fnnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXS3hWclI0d0FyX1J5WHNWWXNmZmRZNV81VXRHLTVQSmoycGF0Qy1zb2t3Znd0VlBYTVZwT2JGblo5LVVvVTZFbll1RzByUjlnWTNTVG5SSERGQQ?oc=5",
-              "published_at": "2026-12-23T00:06:51Z",
-              "headline": "버디 잡고, 에이지 슈트 찍어 '연탄 5만 8000장'… 골프존 김영찬 회장의 품격 있는 7년"
-            },
-            {
-              "name": "동아일보",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tVVkzaWNFLVJFS2dnZXF1SjFkel9iOFAwWnhUQnhpLVRsS0dhM3F2UG9jRlFUeUEwWElCcXlDcVhmZnJUTDRRVDh4MGI5UFVEQzllNG1sbmlhNklsWVgzUUN5b1RhZ9IBZkFVX3lxTE5tVVkzaWNFLVJFS2dnZXF1SjFkel9iOFAwWnhUQnhpLVRsS0dhM3F2UG9jRlFUeUEwWElCcXlDcVhmZnJUTDRRVDh4MGI5UFVEQzllNG1sbmlhNklsWVgzUUN5b1RhZw?oc=5",
-              "published_at": "2026-12-22T19:30:00Z",
-              "headline": "김영찬 골프존 회장, ‘버디기금’ 5800만원 기부"
-            },
-            {
-              "name": "매일경제",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE10SFhRRktvUUhLLTBVRTcyMFRNOEJEenppVHF0V05JUGhiTUJpaEt5d053WU50ajJXVy1QNEc4NzdUUUpQMWc?oc=5",
-              "published_at": "2026-12-22T10:14:13Z",
-              "headline": "김영찬 골프존 회장, 7년째 '나눔의 버디'"
-            },
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MSEFGaVByNWY3X0RIYXhxcnRlaml0VHptTk1zdkJDRXZjU0hiR2s2Ny1ubUcwd0hNUjFYbTJrQS1ZVUMzc3VKY3dxWE44OXpSYWhtaTVma3dUUQ?oc=5",
-              "published_at": "2026-12-22T09:00:42Z",
-              "headline": "김영찬 골프존 회장, 연탄은행에 기부"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQ0hhRng2cmY4NmlrS0NreTdoQXdPMzlCZEw1cllfRnZtZG1rbnY4ZWRyMGVfbDFzZ180Z0R4eDZuQ01jamJaQUZQYTQxTS1sX2hqdEJyTDlQcll3bHk3aNIBeEFVX3lxTFBIRWV5a0FkZlMzc1VfV2o3N3lSVS1LTWxodGRTVnl3N1FrWlNldjNucTNLWnBEYVFySndnTC1VVW9RekFZUG83d1VsVEJjVVpKdjJJMC1GV25RcFI0MmtDT2tycjRMVENvaDlEajhzN3JaZWhyTFZTbw?oc=5",
-              "published_at": "2026-12-22T07:57:18Z",
-              "headline": "골프존그룹 \"회장, 이웃 사랑 버디 기금 기탁\""
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDZDejktR1V5Z3c5dmw0ZGlnMEl3Z1dPQWppOFhSR0NTcTF1NEZ4RFdkekxRYkQ5RnRMS0owM0F1bU9TMmQxbjNQTmtrWkpZRTdkOWxRdzdlNjBhakxvWG53cEc1YnVLdUF1a3pmMldvdFg0MWVUN2piVFd0T3MxNHJrRQ?oc=5",
-              "published_at": "2026-12-22T07:06:35Z",
-              "headline": "버디 30만원, 홀인원 300만원… 골프존 김영찬 회장 7년째 기부"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3Mzh1aTk4UDBJUnpMNDhBTEpTdG5FM2ZFUGMybko0Nl9oZGNXalM3aXl1eWZGa2toR0IwWTdldHlhOFJFLWNldXlTWWVqZE9HVXpyR1FWVGM4ekHSAWBBVV95cUxNWkw0dVR2QTBOcmlhc3pvTWdpM2EtR3llQVU2LW1yeEFOcW5uTHVjRFI4eHdWRnZlTVl4Z1p4dFBocW1XX3FoNzRzSm1RbDFBckR3VnVJYzMzSHQteDA3dFo?oc=5",
-              "published_at": "2026-12-22T00:53:20Z",
-              "headline": "골프존 김영찬 회장, 이웃사랑 버디 기금 5천800만원 전달"
-            }
-          ]
-        }
-      },
-      "source_groups": 8,
-      "daily_sources": [
-        6,
-        2,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 3
     },
     {
       "topic": {
@@ -360,15 +267,15 @@
       },
       "source_groups": 7,
       "daily_sources": [
-        0,
-        5,
-        3
+        3,
+        4,
+        1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 4
+      "rank": 3
     },
     {
       "topic": {
@@ -450,7 +357,86 @@
         0,
         7
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 4
+    },
+    {
+      "topic": {
+        "id": "4ab61f97475b44d769d1",
+        "category": "스포츠",
+        "title": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입",
+        "summary": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입",
+        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 45시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "MBC 뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VRWVqdklzUVkyNS1ha2FkQjVMQU9UblQ3T283M1U2clBWUXZLQl9EZlJMVWZ3Q09yTGNPVGxiZVRzTWFtQm9KenJQOXBqb3VxbVU2MVI5ZElvaVRoVnhZNmRyWnduZ3QzY05RcEcwakVhWE1UUmNv0gF3QVVfeXFMTTFrNjJrZ1ZZdFBjV3BXb2hudktYbERqUldCa0lpMEV4Vm9qM1dleHFiWlNXbjVhbG0zOHdCX1RJaXVlUnRoU3k2Vi0xd1M4cEV2Ym4zeW9Vc1lkUTk0bUhlYU44YWs3VGh3SUU1em5pdGpqaUZnT0U?oc=5",
+        "published_at": "2026-12-23T02:20:50Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 6,
+          "report_count": 8,
+          "span_hours": 45.7,
+          "first_report_at": "2026-12-23T02:14:18Z",
+          "last_report_at": "2026-12-24T23:54:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvYXNUcVZ4aXFmZksyblgtZ0c1NURNMGZZaDhRSmpJZXNIRmVUQ1hEcDIzUkVVdGxtQjdlbmFIal90MFZSQlJVcmVZbko5eHJlYTMzRGdRN09jLTTSAWBBVV95cUxOaDlwRnpzMWNiN2E4TVhGb0F2Q1d2bEZvbjRGOG1xbGVNbTdqaVJEOHhZU3NLSnBVeWliVElKeUdaNlFGbDhxTVF4dlFubXJTYkxtWEY1c1hreERBZU9QMGw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQm1td05wbzlfYzh0Q1BVUHFETmFJY0UxMG9zMWZ3aEpwMjctMmN0bURkT0hOSnNRQXp0SXFZWWRueV90eHBob0JOQm51SHd3aXNKaA?oc=5",
+          "sources": [
+            {
+              "name": "엑스포츠뉴스",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQm1td05wbzlfYzh0Q1BVUHFETmFJY0UxMG9zMWZ3aEpwMjctMmN0bURkT0hOSnNRQXp0SXFZWWRueV90eHBob0JOQm51SHd3aXNKaA?oc=5",
+              "published_at": "2026-12-24T23:54:00Z",
+              "headline": "美 매체, '한화 새 외인' 페어차일드 영입에 기대감…\"KBO 최고 수준 외야수 될 것, 이글스 반등 가능성 충분\""
+            },
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIVnczd241S3h5S3JOQVM1Z1NhdGVLZ05pV0paTlItRTBnclNPZVFCTlNLYW9vR1BDaDB6ZnllbjRUV3l5a1RkZjdaZHRKYWpTdGFFZkNTMWlIVW50SThnbw?oc=5",
+              "published_at": "2026-12-23T03:45:12Z",
+              "headline": "\"MLB 떠나 KBO리그로\" WBC서 한국 상대 홈런 친 페어차일드 한화행, 일본서도 관심"
+            },
+            {
+              "name": "세계일보",
+              "group": "segye.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43M2I4V1dKT0FZYzdMWHhjZ3FEUHlCWnNpTEdYcWZ1Y2NHelk5UDh1aU55R2VLbGlrWGtVeWNSVndkM0hRS2Y5M2dOSC1Vb2ZQQkZ2Nw?oc=5",
+              "published_at": "2026-12-23T02:46:53Z",
+              "headline": "'WBC 한국 상대 역전 투런' 스튜어트 페어차일드가 KBO리그에? 한화, 중견수 자원으로 페어차일드 80만달러에 영입"
+            },
+            {
+              "name": "SBS 뉴스",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80MTJSYkRhRnNFSVQ2WGFyVkJKVlVTMXpIV0tNVWhVa1VUTU14Z1Y3VEFlbW1QY3JsWElzdWh6NDBQbXFvb1dOMnJrWjMxNi1WQlBsYzN0V0ozUzQxeWJlNXVlZUZtY0NmeFE?oc=5",
+              "published_at": "2026-12-23T02:22:11Z",
+              "headline": "프로야구 한화, WBC 타이완 대표 외야수 페어차일드 영입"
+            },
+            {
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VRWVqdklzUVkyNS1ha2FkQjVMQU9UblQ3T283M1U2clBWUXZLQl9EZlJMVWZ3Q09yTGNPVGxiZVRzTWFtQm9KenJQOXBqb3VxbVU2MVI5ZElvaVRoVnhZNmRyWnduZ3QzY05RcEcwakVhWE1UUmNv0gF3QVVfeXFMTTFrNjJrZ1ZZdFBjV3BXb2hudktYbERqUldCa0lpMEV4Vm9qM1dleHFiWlNXbjVhbG0zOHdCX1RJaXVlUnRoU3k2Vi0xd1M4cEV2Ym4zeW9Vc1lkUTk0bUhlYU44YWs3VGh3SUU1em5pdGpqaUZnT0U?oc=5",
+              "published_at": "2026-12-23T02:20:50Z",
+              "headline": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvYXNUcVZ4aXFmZksyblgtZ0c1NURNMGZZaDhRSmpJZXNIRmVUQ1hEcDIzUkVVdGxtQjdlbmFIal90MFZSQlJVcmVZbko5eHJlYTMzRGdRN09jLTTSAWBBVV95cUxOaDlwRnpzMWNiN2E4TVhGb0F2Q1d2bEZvbjRGOG1xbGVNbTdqaVJEOHhZU3NLSnBVeWliVElKeUdaNlFGbDhxTVF4dlFubXJTYkxtWEY1c1hreERBZU9QMGw?oc=5",
+              "published_at": "2026-12-23T02:14:18Z",
+              "headline": "프로야구 한화, WBC 대만 대표 외야수 페어차일드 영입"
+            }
+          ]
+        }
+      },
+      "source_groups": 6,
+      "daily_sources": [
+        5,
+        0,
+        1
+      ],
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -458,78 +444,78 @@
     },
     {
       "topic": {
-        "id": "3b843f5c1ce1c5debf46",
-        "category": "문화·예술",
-        "title": "'K-스낵' 롯데웰푸드 빼빼로·빈츠, 美 아마존 베스트셀러 올라",
-        "summary": "'K-스낵' 롯데웰푸드 빼빼로·빈츠, 美 아마존 베스트셀러 올라",
-        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 46시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘'K-스낵' 롯데웰푸드 빼빼로·빈츠, 美 아마존 베스트셀러 올라’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
-        "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-        "source": "뉴시스",
-        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ManA5SXoyQklhRnJaMzZUWWhheGJwR3djclp1WG1TZGtySTJIMkFvTVlHZGNfU0hFaTdjejVnRWY2YVlOLTVxbUJ5N2F3V25IRTFHTW9ibUx0anduMjBDbzBZRU5rdDljQzhhNWlRSEVCVlNEOUFkdNIBeEFVX3lxTE9ManA5SXoyQklhRnJaMzZUWWhheGJwR3djclp1WG1TZGtySTJIMkFvTVlHZGNfU0hFaTdjejVnRWY2YVlOLTVxbUJ5N2F3V25IRTFHTW9ibUx0anduMjBDbzBZRU5rdDljQzhhNWlRSEVCVlNEOUFkdA?oc=5",
-        "published_at": "2026-12-22T00:50:32Z",
+        "id": "61813532489b621e1c8d",
+        "category": "기술·과학",
+        "title": "첫 ‘리더급 국가과학기술자’ 17명 선정",
+        "summary": "첫 ‘리더급 국가과학기술자’ 17명 선정",
+        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 20시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘첫 ‘리더급 국가과학기술자’ 17명 선정’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+        "source": "Chosunbiz",
+        "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZTVYdHA4WjlaaWR6Y3Y2bktpeEJqekR2aURDakRGTzJzZmg1X2FPbkVaNHJMUnJ3VEtYWUx3VjVHZldQdU1KUS01NHZucVkyTG81eGZ2R2Y2eEMwVzZpaElsdEQxYzFxNVVtaG9hWUwxWHVaVWQ0bktLckk3cDBPdzZmdGdORUdPdmczdtIBoAFBVV95cUxNWWVRNU82dlhELWFrNWxoX2E1cnBZb3RWOWhsT1NwU2l0bk1Dbjg0LW5IZ2Qtb0lRYjAxM3NaeU9hZXJ1TjBGa2JHZ3BQVjdsQlpYSFl0TnN5RDdlTlQyZ1JaZ2RlaDFJY21pZG80Wl91R1NUdExvWDFZVHM0bTJLVUNyMldLeUFWbl9RNkJXaHI5V09sRFQ4V2ZYRXNGTk15?oc=5",
+        "published_at": "2026-12-24T15:33:00Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 6,
-          "report_count": 9,
-          "span_hours": 46.1,
-          "first_report_at": "2026-12-21T23:55:00Z",
-          "last_report_at": "2026-12-23T22:00:01Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXVWX1piRi15MkJHY3c0UGRJekVpN1RTMEpYQzhkbzNqWm1GSjRnTXc5eWhON1RNeEo1d1luX0hyWG1OV2plOU92NkpZUF9Ba3ZFeV9yc2ZzSFQ0Y2daQzB6ejJVSm1jNGw3VjlRcTVOS3IySlh0MV9TNXhNOUd3bnJKa0VjUdIBmgFBVV95cUxOZFd5clRiZWt3d2RmZHZocmZ0ak5hRHlETXdQSjl4YnVUSEg0MURPbjJrQ1pWYndNS1gyeTNQdWRZMGJaTklaTmZWdzYwYjRUaVpBclJ4UmN0LUxGb0FKMjRrREN5Q3FLMExadnI3NUwyQ09ycDMxMUlvZHItR2NJVVBaWmFKbGdMdnlGTWt5cXB0TjhfaXIxUkN3?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TZXdqLVRJaGRVZGFWR3VHREVnQXozRm5KTnhld2ExVnRTeE9qWUtlVVpoQVhEN1RLQmRVZjI0NmlIZXlmZ1VtVGxDTG1RVW9mNHgwVU5FM283U3ZSdE9rUzRON1JHVnBM?oc=5",
+          "report_count": 8,
+          "span_hours": 20.6,
+          "first_report_at": "2026-12-24T03:00:00Z",
+          "last_report_at": "2026-12-24T23:38:14Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95R2ROZ3BNa1VjZkFfZ3J6MTFLU3lTRGZYQUxJNkdBTnFucU8ya1g1OXNubnhqZUZDT2VpX0hGTHlNeEliUUctY2FqaG5LeENiempWZ3N3?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40NHNlbTUwYWMzd2tmN0xJNmNWOEw1QTJOd2MtaEQwTmtCM19GQUQzMjN6TXRIbmJ2SU50Q1JzYnVIUEw4Mml1VzFVcFJsMFNMbWZhVGNMazJrQWFMZGdIMVVEUTVORUXSAWxBVV95cUxNQk5admNVckxhQXJCeVpLQlZ0UnpyRklJeEZ5OEJUSEIzSGpDeEVPX21YcUVuU3lZNzUxZC1yaXRlS0FYaGlYcWh0c05VZjIzVnhZMDdUNkhVajhuV3FSVUJPMlkwZTdCNG5Sdl8?oc=5",
           "sources": [
-            {
-              "name": "주간동아",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TZXdqLVRJaGRVZGFWR3VHREVnQXozRm5KTnhld2ExVnRTeE9qWUtlVVpoQVhEN1RLQmRVZjI0NmlIZXlmZ1VtVGxDTG1RVW9mNHgwVU5FM283U3ZSdE9rUzRON1JHVnBM?oc=5",
-              "published_at": "2026-12-23T22:00:01Z",
-              "headline": "롯데웰푸드 “빼빼로 등 과자 4종 미국 아마존 베스트셀러 진입”"
-            },
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vU3NCVEhFckZpbGZ1YmFDQzB5U2MwM24zWE1vdDlaUzBoVU54bXFkcE45RFlIQndlYTdHRnNYTDc4b1FjbF9xTklYSDFRdw?oc=5",
-              "published_at": "2026-12-22T01:34:56Z",
-              "headline": "빼빼로, 美 아마존 쿠키 3위…입점 7주 만에 베스트셀러"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ManA5SXoyQklhRnJaMzZUWWhheGJwR3djclp1WG1TZGtySTJIMkFvTVlHZGNfU0hFaTdjejVnRWY2YVlOLTVxbUJ5N2F3V25IRTFHTW9ibUx0anduMjBDbzBZRU5rdDljQzhhNWlRSEVCVlNEOUFkdNIBeEFVX3lxTE9ManA5SXoyQklhRnJaMzZUWWhheGJwR3djclp1WG1TZGtySTJIMkFvTVlHZGNfU0hFaTdjejVnRWY2YVlOLTVxbUJ5N2F3V25IRTFHTW9ibUx0anduMjBDbzBZRU5rdDljQzhhNWlRSEVCVlNEOUFkdA?oc=5",
-              "published_at": "2026-12-22T00:50:32Z",
-              "headline": "'K-스낵' 롯데웰푸드 빼빼로·빈츠, 美 아마존 베스트셀러 올라"
-            },
             {
               "name": "머니투데이",
               "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzRmN1T1J0UGJXVWQtQW9jdnJWampjN0hXalkzbU9hazhlc0JBWTZOc3VHaFRRbkZLMXA3MndiM1ZIdGg4ajRPamdRMU81bjkwLXB0S0ZWYTJ2aWdLa3pRdkVSWHBIaTFFZ0HSAW9BVV95cUxNUHN5ZFJBRWNsZVZqTmtIeDc0MHlXQ0t2Z0JXRVdHd1BUOVZNckQ1MGQzZmU1NXJ6UF82aHhabkZ2b2tsSXAzcTZmSzNnRF9wb0JXSktYdmJNQ0RHcWRxcmRKVTUxV1dBeWtFRk1zRE0?oc=5",
-              "published_at": "2026-12-22T00:08:57Z",
-              "headline": "빼빼로·빈츠·빠다코코낫 등 롯데웰푸드 K스낵...\"美아마존 베스트셀러\""
-            },
-            {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEFBOWlrNF8tXzg3cDlEemV4bld4R0RpczFtWWZLR1ROR2xTV2VsUjlKSDRHYWNjcmhPZ2dDUExjOUxLWHNyQ3kzTXhpMDJna0ZVaFEtaThDT251U0JpS0FHeVl4TFJSU3NPdDhmYVM1dGRWQ3lPMUhCWXBja2N0Sw?oc=5",
-              "published_at": "2026-12-22T00:01:03Z",
-              "headline": "틱톡서 입소문 나더니…美 아마존 베스트셀러 등극한 K과자"
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40NHNlbTUwYWMzd2tmN0xJNmNWOEw1QTJOd2MtaEQwTmtCM19GQUQzMjN6TXRIbmJ2SU50Q1JzYnVIUEw4Mml1VzFVcFJsMFNMbWZhVGNMazJrQWFMZGdIMVVEUTVORUXSAWxBVV95cUxNQk5admNVckxhQXJCeVpLQlZ0UnpyRklJeEZ5OEJUSEIzSGpDeEVPX21YcUVuU3lZNzUxZC1yaXRlS0FYaGlYcWh0c05VZjIzVnhZMDdUNkhVajhuV3FSVUJPMlkwZTdCNG5Sdl8?oc=5",
+              "published_at": "2026-12-24T23:38:14Z",
+              "headline": "장영실 이후 이공계 롤모델 나왔다…리더급 과학기술자 17명 선정"
             },
             {
               "name": "Chosunbiz",
               "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXVWX1piRi15MkJHY3c0UGRJekVpN1RTMEpYQzhkbzNqWm1GSjRnTXc5eWhON1RNeEo1d1luX0hyWG1OV2plOU92NkpZUF9Ba3ZFeV9yc2ZzSFQ0Y2daQzB6ejJVSm1jNGw3VjlRcTVOS3IySlh0MV9TNXhNOUd3bnJKa0VjUdIBmgFBVV95cUxOZFd5clRiZWt3d2RmZHZocmZ0ak5hRHlETXdQSjl4YnVUSEg0MURPbjJrQ1pWYndNS1gyeTNQdWRZMGJaTklaTmZWdzYwYjRUaVpBclJ4UmN0LUxGb0FKMjRrREN5Q3FLMExadnI3NUwyQ09ycDMxMUlvZHItR2NJVVBaWmFKbGdMdnlGTWt5cXB0TjhfaXIxUkN3?oc=5",
-              "published_at": "2026-12-21T23:55:00Z",
-              "headline": "롯데웰푸드, 美 아마존 베스트셀러에 과자 4종 올라… 빼빼로 3위"
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZTVYdHA4WjlaaWR6Y3Y2bktpeEJqekR2aURDakRGTzJzZmg1X2FPbkVaNHJMUnJ3VEtYWUx3VjVHZldQdU1KUS01NHZucVkyTG81eGZ2R2Y2eEMwVzZpaElsdEQxYzFxNVVtaG9hWUwxWHVaVWQ0bktLckk3cDBPdzZmdGdORUdPdmczdtIBoAFBVV95cUxNWWVRNU82dlhELWFrNWxoX2E1cnBZb3RWOWhsT1NwU2l0bk1Dbjg0LW5IZ2Qtb0lRYjAxM3NaeU9hZXJ1TjBGa2JHZ3BQVjdsQlpYSFl0TnN5RDdlTlQyZ1JaZ2RlaDFJY21pZG80Wl91R1NUdExvWDFZVHM0bTJLVUNyMldLeUFWbl9RNkJXaHI5V09sRFQ4V2ZYRXNGTk15?oc=5",
+              "published_at": "2026-12-24T15:33:00Z",
+              "headline": "첫 ‘리더급 국가과학기술자’ 17명 선정"
+            },
+            {
+              "name": "YTN 사이언스",
+              "group": "ytn.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzVUVGeVVuQjJVRXh6N3pITDhqVkJnZ0JkSnQ1aWxSSGJFbjJLV2d1RjM4WV9EeHN0cEFkRzcxNWk2NXFYRDVWSHV6R1NjZTZGQXBKT1VhUVZrX09weW5Ub0NZajllWmtDQ0xydFY3ZkxUckdSaHRNZzNqLXBmQU0?oc=5",
+              "published_at": "2026-12-24T07:04:42Z",
+              "headline": "리더급 국가과학기술자 17명 첫 선정...국가적 예우"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWxONlp0X1FFUlZBeHE1M1QtQWN0blVfOGE1d2dJbXB5eklZQUVnNXB1WFMwMGZrLWd3NmRycEdSZGwxeVB4Uk9majVMR3J6VVJ4LUpTZVlkMnJIbEttakdYWVdOekJMVHRDTndSdkhuOGlzMnFGWTNqTkYxOWd5d3dZQy1mZ1cwUWpETUZVRnY?oc=5",
+              "published_at": "2026-12-24T04:27:00Z",
+              "headline": "연 1억 원씩 최대 5년 지원… '리더급 국가과학기술자' 17명 첫 선정"
+            },
+            {
+              "name": "연합뉴스",
+              "group": "wire:연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTkNZMnJKeGJicUJ4N2FEN0paR3ljNm9ma2RKbVlPZlljTk1XOWJPckUwZEZSRHM4Um8zY3FrZmpWdk16Y3kzNk5vWFRaVVhBWTNnRlk4V0JQMEHSAWBBVV95cUxNTDB3aTZ0YXNmczV5cW13Umg3alFaMkpMUDF5dEUyaENDN0RmUlRaSDEtZDdQMmhTc1ZiNXFLdXFfUjFhdHZ5VDNKVDdQZkZNcGtPaEpBQkNJQ0VDWmhHckQ?oc=5",
+              "published_at": "2026-12-24T03:00:06Z",
+              "headline": "첫 국가과학기술자 17명 선정…내년 초 추가 지정"
+            },
+            {
+              "name": "중앙일보",
+              "group": "joongang.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95R2ROZ3BNa1VjZkFfZ3J6MTFLU3lTRGZYQUxJNkdBTnFucU8ya1g1OXNubnhqZUZDT2VpX0hGTHlNeEliUUctY2FqaG5LeENiempWZ3N3?oc=5",
+              "published_at": "2026-12-24T03:00:00Z",
+              "headline": "과제 대신 사람 키운다… 과기정통부, 국가과학기술자 17명 첫 선정"
             }
           ]
         }
       },
       "source_groups": 6,
       "daily_sources": [
-        6,
-        1,
-        0
+        0,
+        4,
+        3
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -608,7 +594,7 @@
         0,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -616,11 +602,83 @@
     },
     {
       "topic": {
-        "id": "8fa7f0dbf8271dcab789",
+        "id": "b1a5c0553d7907f34245",
+        "category": "스포츠",
+        "title": "김영찬 골프존 회장, ‘버디기금’ 5800만원 기부",
+        "summary": "김영찬 골프존 회장, ‘버디기금’ 5800만원 기부",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 26시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘김영찬 골프존 회장, ‘버디기금’ 5800만원 기부’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "동아일보",
+        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tVVkzaWNFLVJFS2dnZXF1SjFkel9iOFAwWnhUQnhpLVRsS0dhM3F2UG9jRlFUeUEwWElCcXlDcVhmZnJUTDRRVDh4MGI5UFVEQzllNG1sbmlhNklsWVgzUUN5b1RhZ9IBZkFVX3lxTE5tVVkzaWNFLVJFS2dnZXF1SjFkel9iOFAwWnhUQnhpLVRsS0dhM3F2UG9jRlFUeUEwWElCcXlDcVhmZnJUTDRRVDh4MGI5UFVEQzllNG1sbmlhNklsWVgzUUN5b1RhZw?oc=5",
+        "published_at": "2026-12-22T19:30:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 5,
+          "report_count": 5,
+          "span_hours": 26.3,
+          "first_report_at": "2026-12-22T07:06:35Z",
+          "last_report_at": "2026-12-23T09:27:21Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDZDejktR1V5Z3c5dmw0ZGlnMEl3Z1dPQWppOFhSR0NTcTF1NEZ4RFdkekxRYkQ5RnRMS0owM0F1bU9TMmQxbjNQTmtrWkpZRTdkOWxRdzdlNjBhakxvWG53cEc1YnVLdUF1a3pmMldvdFg0MWVUN2piVFd0T3MxNHJrRQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUZHakNTeTNOTVgzSFctaFoyMEx5RW5qcnExMVlaNXB0M2tUbjR2NDVuTTBiWlpKNmQtWHFVY1hOSS01VVVhcVZVVnFPazNTd2xCakVQYkZ0STAtX291SVltLXJXWDB1SkxjYmEwc2lVOHRVd29WeGtXMUJuMy1rVg?oc=5",
+          "sources": [
+            {
+              "name": "www.edaily.co.kr",
+              "group": "edaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUZHakNTeTNOTVgzSFctaFoyMEx5RW5qcnExMVlaNXB0M2tUbjR2NDVuTTBiWlpKNmQtWHFVY1hOSS01VVVhcVZVVnFPazNTd2xCakVQYkZ0STAtX291SVltLXJXWDB1SkxjYmEwc2lVOHRVd29WeGtXMUJuMy1rVg?oc=5",
+              "published_at": "2026-12-23T09:27:21Z",
+              "headline": "김영찬 골프존 회장, 골프로 나눈 온기…7년간 3억6000만원 기부"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "group": "fnnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXS3hWclI0d0FyX1J5WHNWWXNmZmRZNV81VXRHLTVQSmoycGF0Qy1zb2t3Znd0VlBYTVZwT2JGblo5LVVvVTZFbll1RzByUjlnWTNTVG5SSERGQQ?oc=5",
+              "published_at": "2026-12-23T00:06:51Z",
+              "headline": "버디 잡고, 에이지 슈트 찍어 '연탄 5만 8000장'… 골프존 김영찬 회장의 품격 있는 7년"
+            },
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tVVkzaWNFLVJFS2dnZXF1SjFkel9iOFAwWnhUQnhpLVRsS0dhM3F2UG9jRlFUeUEwWElCcXlDcVhmZnJUTDRRVDh4MGI5UFVEQzllNG1sbmlhNklsWVgzUUN5b1RhZ9IBZkFVX3lxTE5tVVkzaWNFLVJFS2dnZXF1SjFkel9iOFAwWnhUQnhpLVRsS0dhM3F2UG9jRlFUeUEwWElCcXlDcVhmZnJUTDRRVDh4MGI5UFVEQzllNG1sbmlhNklsWVgzUUN5b1RhZw?oc=5",
+              "published_at": "2026-12-22T19:30:00Z",
+              "headline": "김영찬 골프존 회장, ‘버디기금’ 5800만원 기부"
+            },
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MSEFGaVByNWY3X0RIYXhxcnRlaml0VHptTk1zdkJDRXZjU0hiR2s2Ny1ubUcwd0hNUjFYbTJrQS1ZVUMzc3VKY3dxWE44OXpSYWhtaTVma3dUUQ?oc=5",
+              "published_at": "2026-12-22T09:00:42Z",
+              "headline": "김영찬 골프존 회장, 연탄은행에 기부"
+            },
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDZDejktR1V5Z3c5dmw0ZGlnMEl3Z1dPQWppOFhSR0NTcTF1NEZ4RFdkekxRYkQ5RnRMS0owM0F1bU9TMmQxbjNQTmtrWkpZRTdkOWxRdzdlNjBhakxvWG53cEc1YnVLdUF1a3pmMldvdFg0MWVUN2piVFd0T3MxNHJrRQ?oc=5",
+              "published_at": "2026-12-22T07:06:35Z",
+              "headline": "버디 30만원, 홀인원 300만원… 골프존 김영찬 회장 7년째 기부"
+            }
+          ]
+        }
+      },
+      "source_groups": 5,
+      "daily_sources": [
+        4,
+        1,
+        0
+      ],
+      "tracking_hours": 7.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 8
+    },
+    {
+      "topic": {
+        "id": "d22319f3bd22dace798e",
         "category": "스포츠",
         "title": "NC 김주원, 10년 310억원 '초대형 계약'…KBO리그 역대 최고액 경신",
         "summary": "NC 김주원, 10년 310억원 '초대형 계약'…KBO리그 역대 최고액 경신",
-        "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 23시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 12개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 23시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘NC 김주원, 10년 310억원 '초대형 계약'…KBO리그 역대 최고액 경신’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "이데일리",
@@ -629,11 +687,11 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 5,
-          "report_count": 11,
+          "report_count": 12,
           "span_hours": 23.6,
           "first_report_at": "2026-12-23T04:41:45Z",
           "last_report_at": "2026-12-24T04:18:49Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0QkZtS0hVWVdHMDQ5bjE2em54WjVLWVJWcVNlY2lCU085ZDdZUWRmUnBEWm1WazRTUHVlNmF4MTl0bWx3OW1ZYjBrQ1FtLUM5eXR4ZElqM3FoYW_SAWBBVV95cUxQcHVGcDBIMkNzcjQteTgxWGpwYnBjbC1wMHIxNmFKNHZiR3V2ZkZFbUQ5bHY2ZjZ0eVl6ejJxMW5xclducEhJTnVucHRLaWJoT3I5QU9qSGt6dEdCWjdoYmE?oc=5",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwdUZwMEgyQ3NyNC15ODFYanBicGNsLXAwcjE2YUo0dmJHdXZmRkVtRDlsdjZmNnR5WXp6MnExbnFyV25wSElOdW5wdEtpYmhPcjlBT2pIa3p0R0JaN2hiYdIBYEFVX3lxTFBwdUZwMEgyQ3NyNC15ODFYanBicGNsLXAwcjE2YUo0dmJHdXZmRkVtRDlsdjZmNnR5WXp6MnExbnFyV25wSElOdW5wdEtpYmhPcjlBT2pIa3p0R0JaN2hiYQ?oc=5",
           "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54RjU5YW5lTEhXRUJjRjhGVTdOYVBTdFNyUElNWWpTRzlRZG5xV200VWY1NVJmeF8zeE5uVGdCUmR6SWZLd2hJTXRzbzZXX2NlSUg1MXhpeEJBMGPSAWBBVV95cUxQUVB0QkMwZGloSnBPemZFTkt4YnR2clI2cUNzVnMwQVc0YnpyR0RQUFVfX3YycmhhWXBQM1Y3RkRVTFFSNkRRLW1palZzU3FoeEtMUkZuU2pmUUtXaFhhTUI?oc=5",
           "sources": [
             {
@@ -676,15 +734,15 @@
       },
       "source_groups": 5,
       "daily_sources": [
-        0,
         5,
-        1
+        1,
+        0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 8
+      "rank": 9
     },
     {
       "topic": {
@@ -748,15 +806,87 @@
       },
       "source_groups": 5,
       "daily_sources": [
-        0,
-        5,
+        2,
+        3,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 9
+      "rank": 10
+    },
+    {
+      "topic": {
+        "id": "6421602ec29ad1c01085",
+        "category": "스포츠",
+        "title": "[오피셜] 손흥민 동상 건설 ‘절대 지지’ 외쳤던 동료 히샬리송 결국 PL 무대 떠난다···“트라브존스포르 이적...",
+        "summary": "[오피셜] 손흥민 동상 건설 ‘절대 지지’ 외쳤던 동료 히샬리송 결국 PL 무대 떠난다···“트라브존스포르 이적...",
+        "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 16시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘[오피셜] 손흥민 동상 건설 ‘절대 지지’ 외쳤던 동료 히샬리송 결국 PL 무대 떠난다···“트라브존스포르 이적...’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "스포츠경향",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TjBMTjU5RzFvUEUySXNfQVVhSjhSdVFLRXgtdHZiYWNHS2hpM0ZLZmRKSjd3WUkzcmJNX1VUZlF4MzdRVkNUcmlVZlVkQk1wRW9KZ05WZktmRy13VXfSAWNBVV95cUxQUUpHdjMzM081b01qYi1wbU1LeDFEYzB5c2lxTF9BeERlSEpGZEZVbFBqNDhXeVRoekthajRGZldreWpRaGlKWVNZajJVTzFvdmNTNllIcjh5ZjU1RGZHNjdxLTQ?oc=5",
+        "published_at": "2026-12-24T12:18:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 5,
+          "report_count": 11,
+          "span_hours": 16.0,
+          "first_report_at": "2026-12-24T12:18:00Z",
+          "last_report_at": "2026-12-25T04:19:44Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TjBMTjU5RzFvUEUySXNfQVVhSjhSdVFLRXgtdHZiYWNHS2hpM0ZLZmRKSjd3WUkzcmJNX1VUZlF4MzdRVkNUcmlVZlVkQk1wRW9KZ05WZktmRy13VXfSAWNBVV95cUxQUUpHdjMzM081b01qYi1wbU1LeDFEYzB5c2lxTF9BeERlSEpGZEZVbFBqNDhXeVRoekthajRGZldreWpRaGlKWVNZajJVTzFvdmNTNllIcjh5ZjU1RGZHNjdxLTQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqeVhFOEFlX2otYmR3UlpVX3A5Mm9PRVF1WFpKSlJpRFZodTgtWjZQeUNwRjBQZ3MzeUltZmZyb3pjREplcjhwbHRoUUN3azA0MGdZcQ?oc=5",
+          "sources": [
+            {
+              "name": "www.xportsnews.com",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqeVhFOEFlX2otYmR3UlpVX3A5Mm9PRVF1WFpKSlJpRFZodTgtWjZQeUNwRjBQZ3MzeUltZmZyb3pjREplcjhwbHRoUUN3azA0MGdZcQ?oc=5",
+              "published_at": "2026-12-25T04:19:44Z",
+              "headline": "[오피셜] 케인→손흥민→존슨→히샬리송…전부 다 떠났다! 토트넘, 시즌별 최다 득점자 모두 이탈"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSLTdUNHJyTlFDX2FyU0wwZ2dkZnFDazhlTW8tOXdYY3FCZWNoUWMzbzZOSWg2aUNrYjFFdzhsRVVRSm1tdmVhUnBiYWxhV0I3OENkaXk1N2NPaDFsc2Q0c1FScEhMZmhQejlaTnh30gFzQVVfeXFMT2FFempldmpuZXhHOVVfRXBaM0VhZ1Jud1pyYWF6czRUdXIxYmhzejREbkpReTQ3dUJ4QnFfQS0yX1pHRl9yaTlSU2FxYzVNakxpTmcxbEFfWnhuNWxReVlOa3V0MmJzRkNUR3NMdW1BM09tRQ?oc=5",
+              "published_at": "2026-12-25T03:57:00Z",
+              "headline": "손흥민 옛 동료 히샤를리송, 튀르키예 트라브존스포르 이적"
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NWmV1VWJrSGlxMENNSU5QZ1RsWDRTeWd4WWFUS2J5bzRtSFRXcXJYWjV0ODg5T3RJVDBxbzlGY09ySElVeTRwS1dFS0x0UUhYNmZxSFdWSW8tRnJtZERiakJDZkVMU2cwc1HSAW9BVV95cUxOdlNrMEs0c0JmV1V2Z25CYi1hT21KM1V4aVM4OWsxY2wycTl6VnRLSC13eU1UQXk2TFNITG04SG4yR2V4cndWQ2ZhTVRmM3I3N1pxcDhDUGhLZjZndmJBTlI1a0MzX2tKMWczMEs4QXc?oc=5",
+              "published_at": "2026-12-24T22:00:06Z",
+              "headline": "[오피셜] 손흥민 떠나자 2군 강등 수모 '그 이후'... '1032억' 히샬리송, 114억 헐값에 튀르키예 생활 시작 '트라브존스포르행'"
+            },
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JR0xoX0V4SVpRSE1VWFpjOUpsTnpFcUpnVnlob09JVGsxUERMMURIQ281dVZ1czZ0WVhZQkpHLTlrWFZhVFZjbjJ6N1c1dXBxMDI1TGM3MGU0WmE0c1pYYnRyeDJ5QmlOV2lfNWxCcWM3N1BYSXZ2SlBVRkNydw?oc=5",
+              "published_at": "2026-12-24T20:34:17Z",
+              "headline": "[오피셜]깜짝 '공식발표', '손흥민 절친' 히샬리송 마침내 토트넘 유니폼 벗는다...트라브존스포르 이적 합의, 2027년 1월 합류 확정"
+            },
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TjBMTjU5RzFvUEUySXNfQVVhSjhSdVFLRXgtdHZiYWNHS2hpM0ZLZmRKSjd3WUkzcmJNX1VUZlF4MzdRVkNUcmlVZlVkQk1wRW9KZ05WZktmRy13VXfSAWNBVV95cUxQUUpHdjMzM081b01qYi1wbU1LeDFEYzB5c2lxTF9BeERlSEpGZEZVbFBqNDhXeVRoekthajRGZldreWpRaGlKWVNZajJVTzFvdmNTNllIcjh5ZjU1RGZHNjdxLTQ?oc=5",
+              "published_at": "2026-12-24T12:18:00Z",
+              "headline": "[오피셜] 손흥민 동상 건설 ‘절대 지지’ 외쳤던 동료 히샬리송 결국 PL 무대 떠난다···“트라브존스포르 이적..."
+            }
+          ]
+        }
+      },
+      "source_groups": 5,
+      "daily_sources": [
+        0,
+        0,
+        5
+      ],
+      "tracking_hours": 7.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 11
     },
     {
       "topic": {
@@ -820,155 +950,11 @@
       },
       "source_groups": 5,
       "daily_sources": [
-        0,
-        5,
+        3,
+        2,
         0
       ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 10
-    },
-    {
-      "topic": {
-        "id": "61813532489b621e1c8d",
-        "category": "기술·과학",
-        "title": "첫 ‘리더급 국가과학기술자’ 17명 선정",
-        "summary": "첫 ‘리더급 국가과학기술자’ 17명 선정",
-        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 12시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘첫 ‘리더급 국가과학기술자’ 17명 선정’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
-        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-        "source": "Chosunbiz",
-        "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZTVYdHA4WjlaaWR6Y3Y2bktpeEJqekR2aURDakRGTzJzZmg1X2FPbkVaNHJMUnJ3VEtYWUx3VjVHZldQdU1KUS01NHZucVkyTG81eGZ2R2Y2eEMwVzZpaElsdEQxYzFxNVVtaG9hWUwxWHVaVWQ0bktLckk3cDBPdzZmdGdORUdPdmczdtIBoAFBVV95cUxNWWVRNU82dlhELWFrNWxoX2E1cnBZb3RWOWhsT1NwU2l0bk1Dbjg0LW5IZ2Qtb0lRYjAxM3NaeU9hZXJ1TjBGa2JHZ3BQVjdsQlpYSFl0TnN5RDdlTlQyZ1JaZ2RlaDFJY21pZG80Wl91R1NUdExvWDFZVHM0bTJLVUNyMldLeUFWbl9RNkJXaHI5V09sRFQ4V2ZYRXNGTk15?oc=5",
-        "published_at": "2026-12-24T15:33:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 7,
-          "span_hours": 12.6,
-          "first_report_at": "2026-12-24T03:00:00Z",
-          "last_report_at": "2026-12-24T15:33:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95R2ROZ3BNa1VjZkFfZ3J6MTFLU3lTRGZYQUxJNkdBTnFucU8ya1g1OXNubnhqZUZDT2VpX0hGTHlNeEliUUctY2FqaG5LeENiempWZ3N3?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZTVYdHA4WjlaaWR6Y3Y2bktpeEJqekR2aURDakRGTzJzZmg1X2FPbkVaNHJMUnJ3VEtYWUx3VjVHZldQdU1KUS01NHZucVkyTG81eGZ2R2Y2eEMwVzZpaElsdEQxYzFxNVVtaG9hWUwxWHVaVWQ0bktLckk3cDBPdzZmdGdORUdPdmczdtIBoAFBVV95cUxNWWVRNU82dlhELWFrNWxoX2E1cnBZb3RWOWhsT1NwU2l0bk1Dbjg0LW5IZ2Qtb0lRYjAxM3NaeU9hZXJ1TjBGa2JHZ3BQVjdsQlpYSFl0TnN5RDdlTlQyZ1JaZ2RlaDFJY21pZG80Wl91R1NUdExvWDFZVHM0bTJLVUNyMldLeUFWbl9RNkJXaHI5V09sRFQ4V2ZYRXNGTk15?oc=5",
-          "sources": [
-            {
-              "name": "Chosunbiz",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZTVYdHA4WjlaaWR6Y3Y2bktpeEJqekR2aURDakRGTzJzZmg1X2FPbkVaNHJMUnJ3VEtYWUx3VjVHZldQdU1KUS01NHZucVkyTG81eGZ2R2Y2eEMwVzZpaElsdEQxYzFxNVVtaG9hWUwxWHVaVWQ0bktLckk3cDBPdzZmdGdORUdPdmczdtIBoAFBVV95cUxNWWVRNU82dlhELWFrNWxoX2E1cnBZb3RWOWhsT1NwU2l0bk1Dbjg0LW5IZ2Qtb0lRYjAxM3NaeU9hZXJ1TjBGa2JHZ3BQVjdsQlpYSFl0TnN5RDdlTlQyZ1JaZ2RlaDFJY21pZG80Wl91R1NUdExvWDFZVHM0bTJLVUNyMldLeUFWbl9RNkJXaHI5V09sRFQ4V2ZYRXNGTk15?oc=5",
-              "published_at": "2026-12-24T15:33:00Z",
-              "headline": "첫 ‘리더급 국가과학기술자’ 17명 선정"
-            },
-            {
-              "name": "YTN 사이언스",
-              "group": "ytn.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzVUVGeVVuQjJVRXh6N3pITDhqVkJnZ0JkSnQ1aWxSSGJFbjJLV2d1RjM4WV9EeHN0cEFkRzcxNWk2NXFYRDVWSHV6R1NjZTZGQXBKT1VhUVZrX09weW5Ub0NZajllWmtDQ0xydFY3ZkxUckdSaHRNZzNqLXBmQU0?oc=5",
-              "published_at": "2026-12-24T07:04:42Z",
-              "headline": "리더급 국가과학기술자 17명 첫 선정...국가적 예우"
-            },
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWxONlp0X1FFUlZBeHE1M1QtQWN0blVfOGE1d2dJbXB5eklZQUVnNXB1WFMwMGZrLWd3NmRycEdSZGwxeVB4Uk9majVMR3J6VVJ4LUpTZVlkMnJIbEttakdYWVdOekJMVHRDTndSdkhuOGlzMnFGWTNqTkYxOWd5d3dZQy1mZ1cwUWpETUZVRnY?oc=5",
-              "published_at": "2026-12-24T04:27:00Z",
-              "headline": "연 1억 원씩 최대 5년 지원… '리더급 국가과학기술자' 17명 첫 선정"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTkNZMnJKeGJicUJ4N2FEN0paR3ljNm9ma2RKbVlPZlljTk1XOWJPckUwZEZSRHM4Um8zY3FrZmpWdk16Y3kzNk5vWFRaVVhBWTNnRlk4V0JQMEHSAWBBVV95cUxNTDB3aTZ0YXNmczV5cW13Umg3alFaMkpMUDF5dEUyaENDN0RmUlRaSDEtZDdQMmhTc1ZiNXFLdXFfUjFhdHZ5VDNKVDdQZkZNcGtPaEpBQkNJQ0VDWmhHckQ?oc=5",
-              "published_at": "2026-12-24T03:00:06Z",
-              "headline": "첫 국가과학기술자 17명 선정…내년 초 추가 지정"
-            },
-            {
-              "name": "중앙일보",
-              "group": "joongang.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95R2ROZ3BNa1VjZkFfZ3J6MTFLU3lTRGZYQUxJNkdBTnFucU8ya1g1OXNubnhqZUZDT2VpX0hGTHlNeEliUUctY2FqaG5LeENiempWZ3N3?oc=5",
-              "published_at": "2026-12-24T03:00:00Z",
-              "headline": "과제 대신 사람 키운다… 과기정통부, 국가과학기술자 17명 첫 선정"
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        0,
-        0,
-        5
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 11
-    },
-    {
-      "topic": {
-        "id": "0e7a65de567108278280",
-        "category": "스포츠",
-        "title": "프로야구 kt, MLB 올스타 경력 통산 57승 우완 투수 로렌젠 영입",
-        "summary": "프로야구 kt, MLB 올스타 경력 통산 57승 우완 투수 로렌젠 영입",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 11시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로야구 kt, MLB 올스타 경력 통산 57승 우완 투수 로렌젠 영입’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "연합뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PN0ZXN1BGQ3RRb1gzcDJoWW9vMTFSVWdyVXR5T2ZSU044d0VkYVRsZmtHdTdvdGZNb3pNSFd1dDZBOW1ialhPWnkwbXdhTXM2ekp2OC1acVAxV1XSAWBBVV95cUxNNG5fVGpxZnktelRjRjNRa2RtVjhVQTkxcWZoTWExTUlLRHBRdXZrRU83bzdXdVNBZlJrVE9Zb1JkTkVKb2NtZ1RIZVZJcjZRUW5OS3BNOHRUMk9NdV92aDk?oc=5",
-        "published_at": "2026-12-22T01:22:01Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 5,
-          "span_hours": 11.5,
-          "first_report_at": "2026-12-22T01:16:04Z",
-          "last_report_at": "2026-12-22T12:47:16Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WQlNER0IzMXlvVDVLQWVzSGZIamF5dFJvbURPbjM1ZG94d2czbFRhR0IzdHlkaDR0b2x1a05mcERHeC1fOGE3TURGbG1VU1BsTkZlUk1scWI?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tamE0UW85WHZFNVMwWVBCejh1SHhkMFVpZFRfZndtVkNVUVdVc2hjYmwwSzlVNlk1OGp6OG4wR3FfWFNuUUM1S2FPRkFWb2UyektZNmp4enA?oc=5",
-          "sources": [
-            {
-              "name": "스포츠서울",
-              "group": "sportsseoul.com",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tamE0UW85WHZFNVMwWVBCejh1SHhkMFVpZFRfZndtVkNVUVdVc2hjYmwwSzlVNlk1OGp6OG4wR3FfWFNuUUM1S2FPRkFWb2UyektZNmp4enA?oc=5",
-              "published_at": "2026-12-22T12:47:16Z",
-              "headline": "[공식] ‘이 선수가 KBO리그에?’ KT, ‘ML 올스타’ 출신 투수 영입…로렌젠과 100만달러에 계약"
-            },
-            {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zVVhPRHQ1R2hGOHl0SGdyQ2xYVGx0U0VJTUlNSXhlOVZZLU50UDdJdmJOTmlkdDNuTXU5Qk5JLTIyaE9jWWpSbXkta0JxTUJZbnZvQjN6MU11LUFZcHhMZFpmY0NxOWEwT2VoMWlTZjNHLVJ1R0E40gF3QVVfeXFMTnkwNWR1OEJ2UHJuQVpZX0tMMkVGTnhnVU9XZ3VtWnF6ak03LVZBcFY5M2F3di1iSTBNTHhEeVhpWFFqZ3JjZ2JjbFFlMGthSjhqU1NDREprR1o2NnRPdk80dzJCeGtiR1NkM0hCZFFJY05CNmtxUHc?oc=5",
-              "published_at": "2026-12-22T02:16:38Z",
-              "headline": "프로야구 kt, MLB 올스타 출신 우완 투수 로렌젠 영입"
-            },
-            {
-              "name": "SBS 뉴스",
-              "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UQ1dKYzA3WTh4cDNqRFAtVlFjanRxdzNJNjYxQ2t3N0lMaWVrXzdqR1VWNWVkVzdTLWU3eGoxWG9TbFo3R1FwQ3h5UDRHV0xFYUU1SVh2NjhQb2dXX0Vyd1BGOEx5V3NiMHc?oc=5",
-              "published_at": "2026-12-22T01:42:12Z",
-              "headline": "프로야구 KT, 'MLB 통산 57승' 우완 투수 로렌젠 영입"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PN0ZXN1BGQ3RRb1gzcDJoWW9vMTFSVWdyVXR5T2ZSU044d0VkYVRsZmtHdTdvdGZNb3pNSFd1dDZBOW1ialhPWnkwbXdhTXM2ekp2OC1acVAxV1XSAWBBVV95cUxNNG5fVGpxZnktelRjRjNRa2RtVjhVQTkxcWZoTWExTUlLRHBRdXZrRU83bzdXdVNBZlJrVE9Zb1JkTkVKb2NtZ1RIZVZJcjZRUW5OS3BNOHRUMk9NdV92aDk?oc=5",
-              "published_at": "2026-12-22T01:22:01Z",
-              "headline": "프로야구 kt, MLB 올스타 경력 통산 57승 우완 투수 로렌젠 영입"
-            },
-            {
-              "name": "세계일보",
-              "group": "segye.com",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WQlNER0IzMXlvVDVLQWVzSGZIamF5dFJvbURPbjM1ZG94d2czbFRhR0IzdHlkaDR0b2x1a05mcERHeC1fOGE3TURGbG1VU1BsTkZlUk1scWI?oc=5",
-              "published_at": "2026-12-22T01:16:04Z",
-              "headline": "[오피셜] “MLB 투타겸업했던 로렌젠이 KBO리그에? 직장폐쇄 덕분인가” KT, MLB 통산 57승의 ‘대어’ 로렌젠 100만달러 들여 영입 성공"
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        5,
-        0,
-        0
-      ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1040,11 +1026,83 @@
         0,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 13
+    },
+    {
+      "topic": {
+        "id": "5be1d86e36f2d2dc055c",
+        "category": "연예",
+        "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+        "summary": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 6시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
+        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
+        "source": "KBS 뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaTNseHVTdUY4akVhNEVZX01TbkhnUXE4V2NNZUFFSTBGQ3NLYlZCWTl4YmZLMEg0ZmhMdVIweUR0aF9jYXM4MWNBY19BOFB5OThQWXRjdVJFS2MtckxOWVFwZm9zQQ?oc=5",
+        "published_at": "2026-12-25T02:15:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 5,
+          "report_count": 7,
+          "span_hours": 6.0,
+          "first_report_at": "2026-12-24T23:39:30Z",
+          "last_report_at": "2026-12-25T05:37:06Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzVjkxRlZNeE4xMFJ2czlMTUFnU1FTRTMxNDJYS2o2M3BFbHZMMGNxR0ZPbDhuZVo4UFVZY2Q5MHpVeU1BVXJ2QTE3eGY3eUNvX3RjRFdMMUNGdl9EaUNrbFpBcm11aXNnWmpHMkFHMXpOWU0?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdDN6WExheVhGU2Fnd1l4MmJ5TlU0VGpxWkNQczNVbUFxTE4wRG1sdnRFVHJQbU9yYjhkVy1sX3d3SnVUX0UwSWFmZkJMSE4y?oc=5",
+          "sources": [
+            {
+              "name": "문화일보",
+              "group": "munhwa.com",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdDN6WExheVhGU2Fnd1l4MmJ5TlU0VGpxWkNQczNVbUFxTE4wRG1sdnRFVHJQbU9yYjhkVy1sX3d3SnVUX0UwSWFmZkJMSE4y?oc=5",
+              "published_at": "2026-12-25T05:37:06Z",
+              "headline": "코르티스, 데뷔 앨범으로 스포티파이 ‘9억 스트리밍’ 달성"
+            },
+            {
+              "name": "YTN",
+              "group": "ytn.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fVzlkeHRmSlpWQUIwV3Q3M1VzWmtDZ0ZaellWQW91VWtoeXdfcURSWHkzeVhRQkN3bk0yZEkzbWdZa3VuRk90cmN1QW4wcHBRUnRnQ1VnWEpsd0N6WlE?oc=5",
+              "published_at": "2026-12-25T04:47:00Z",
+              "headline": "코르티스 데뷔 앨범 9억 스트리밍...'레드레드' 뮤직비디오 1억뷰"
+            },
+            {
+              "name": "SBS 뉴스",
+              "group": "sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NSlBXMXVaM2p0WmR4RnFYdTBPZ1RnbW1nQlJFTlVxV3RCWTBxcjVvQVlCd1cxa1ZDYzczWE9mSGdZYlZuZ0xaNUNHMTQwenExMzNoZnBScWFvekloSXBlNWtualVIN3RfWWc?oc=5",
+              "published_at": "2026-12-25T04:42:53Z",
+              "headline": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억 뷰"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaTNseHVTdUY4akVhNEVZX01TbkhnUXE4V2NNZUFFSTBGQ3NLYlZCWTl4YmZLMEg0ZmhMdVIweUR0aF9jYXM4MWNBY19BOFB5OThQWXRjdVJFS2MtckxOWVFwZm9zQQ?oc=5",
+              "published_at": "2026-12-25T02:15:00Z",
+              "headline": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파"
+            },
+            {
+              "name": "스타뉴스",
+              "group": "starnewskorea.com",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzVjkxRlZNeE4xMFJ2czlMTUFnU1FTRTMxNDJYS2o2M3BFbHZMMGNxR0ZPbDhuZVo4UFVZY2Q5MHpVeU1BVXJ2QTE3eGY3eUNvX3RjRFdMMUNGdl9EaUNrbFpBcm11aXNnWmpHMkFHMXpOWU0?oc=5",
+              "published_at": "2026-12-24T23:39:30Z",
+              "headline": "[공식] '괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍"
+            }
+          ]
+        }
+      },
+      "source_groups": 5,
+      "daily_sources": [
+        0,
+        0,
+        5
+      ],
+      "tracking_hours": 7.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 14
     },
     {
       "topic": {
@@ -1109,82 +1167,10 @@
       "source_groups": 5,
       "daily_sources": [
         0,
-        0,
-        5
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 14
-    },
-    {
-      "topic": {
-        "id": "4ab61f97475b44d769d1",
-        "category": "스포츠",
-        "title": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입",
-        "summary": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입",
-        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "MBC 뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VRWVqdklzUVkyNS1ha2FkQjVMQU9UblQ3T283M1U2clBWUXZLQl9EZlJMVWZ3Q09yTGNPVGxiZVRzTWFtQm9KenJQOXBqb3VxbVU2MVI5ZElvaVRoVnhZNmRyWnduZ3QzY05RcEcwakVhWE1UUmNv0gF3QVVfeXFMTTFrNjJrZ1ZZdFBjV3BXb2hudktYbERqUldCa0lpMEV4Vm9qM1dleHFiWlNXbjVhbG0zOHdCX1RJaXVlUnRoU3k2Vi0xd1M4cEV2Ym4zeW9Vc1lkUTk0bUhlYU44YWs3VGh3SUU1em5pdGpqaUZnT0U?oc=5",
-        "published_at": "2026-12-23T02:20:50Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 5,
-          "report_count": 7,
-          "span_hours": 1.5,
-          "first_report_at": "2026-12-23T02:14:18Z",
-          "last_report_at": "2026-12-23T03:45:12Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvYXNUcVZ4aXFmZksyblgtZ0c1NURNMGZZaDhRSmpJZXNIRmVUQ1hEcDIzUkVVdGxtQjdlbmFIal90MFZSQlJVcmVZbko5eHJlYTMzRGdRN09jLTTSAWBBVV95cUxOaDlwRnpzMWNiN2E4TVhGb0F2Q1d2bEZvbjRGOG1xbGVNbTdqaVJEOHhZU3NLSnBVeWliVElKeUdaNlFGbDhxTVF4dlFubXJTYkxtWEY1c1hreERBZU9QMGw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIVnczd241S3h5S3JOQVM1Z1NhdGVLZ05pV0paTlItRTBnclNPZVFCTlNLYW9vR1BDaDB6ZnllbjRUV3l5a1RkZjdaZHRKYWpTdGFFZkNTMWlIVW50SThnbw?oc=5",
-          "sources": [
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIVnczd241S3h5S3JOQVM1Z1NhdGVLZ05pV0paTlItRTBnclNPZVFCTlNLYW9vR1BDaDB6ZnllbjRUV3l5a1RkZjdaZHRKYWpTdGFFZkNTMWlIVW50SThnbw?oc=5",
-              "published_at": "2026-12-23T03:45:12Z",
-              "headline": "\"MLB 떠나 KBO리그로\" WBC서 한국 상대 홈런 친 페어차일드 한화행, 일본서도 관심"
-            },
-            {
-              "name": "세계일보",
-              "group": "segye.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43M2I4V1dKT0FZYzdMWHhjZ3FEUHlCWnNpTEdYcWZ1Y2NHelk5UDh1aU55R2VLbGlrWGtVeWNSVndkM0hRS2Y5M2dOSC1Vb2ZQQkZ2Nw?oc=5",
-              "published_at": "2026-12-23T02:46:53Z",
-              "headline": "'WBC 한국 상대 역전 투런' 스튜어트 페어차일드가 KBO리그에? 한화, 중견수 자원으로 페어차일드 80만달러에 영입"
-            },
-            {
-              "name": "SBS 뉴스",
-              "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80MTJSYkRhRnNFSVQ2WGFyVkJKVlVTMXpIV0tNVWhVa1VUTU14Z1Y3VEFlbW1QY3JsWElzdWh6NDBQbXFvb1dOMnJrWjMxNi1WQlBsYzN0V0ozUzQxeWJlNXVlZUZtY0NmeFE?oc=5",
-              "published_at": "2026-12-23T02:22:11Z",
-              "headline": "프로야구 한화, WBC 타이완 대표 외야수 페어차일드 영입"
-            },
-            {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VRWVqdklzUVkyNS1ha2FkQjVMQU9UblQ3T283M1U2clBWUXZLQl9EZlJMVWZ3Q09yTGNPVGxiZVRzTWFtQm9KenJQOXBqb3VxbVU2MVI5ZElvaVRoVnhZNmRyWnduZ3QzY05RcEcwakVhWE1UUmNv0gF3QVVfeXFMTTFrNjJrZ1ZZdFBjV3BXb2hudktYbERqUldCa0lpMEV4Vm9qM1dleHFiWlNXbjVhbG0zOHdCX1RJaXVlUnRoU3k2Vi0xd1M4cEV2Ym4zeW9Vc1lkUTk0bUhlYU44YWs3VGh3SUU1em5pdGpqaUZnT0U?oc=5",
-              "published_at": "2026-12-23T02:20:50Z",
-              "headline": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvYXNUcVZ4aXFmZksyblgtZ0c1NURNMGZZaDhRSmpJZXNIRmVUQ1hEcDIzUkVVdGxtQjdlbmFIal90MFZSQlJVcmVZbko5eHJlYTMzRGdRN09jLTTSAWBBVV95cUxOaDlwRnpzMWNiN2E4TVhGb0F2Q1d2bEZvbjRGOG1xbGVNbTdqaVJEOHhZU3NLSnBVeWliVElKeUdaNlFGbDhxTVF4dlFubXJTYkxtWEY1c1hreERBZU9QMGw?oc=5",
-              "published_at": "2026-12-23T02:14:18Z",
-              "headline": "프로야구 한화, WBC 대만 대표 외야수 페어차일드 영입"
-            }
-          ]
-        }
-      },
-      "source_groups": 5,
-      "daily_sources": [
-        0,
         5,
-        0
+        1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1253,10 +1239,10 @@
       "source_groups": 5,
       "daily_sources": [
         0,
-        0,
-        5
+        1,
+        4
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1264,97 +1250,39 @@
     },
     {
       "topic": {
-        "id": "dbd22eb706783e96bcee",
-        "category": "연예",
-        "title": "여에스더, 주지훈 만나려 수천만원 쾌척…쌈디 콘서트 티켓 200장 플렉스",
-        "summary": "여에스더, 주지훈 만나려 수천만원 쾌척…쌈디 콘서트 티켓 200장 플렉스",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 66시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘여에스더, 주지훈 만나려 수천만원 쾌척…쌈디 콘서트 티켓 200장 플렉스’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "매일경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qZ2t0T0tOUVExR3IwZFlKSWYxOHlCaVpHem9EOXZUSGFZU3pFYVdLWnk0bHB4WTlYOGEtbVgzTUVvaDJzT2c?oc=5",
-        "published_at": "2026-12-24T02:17:06Z",
+        "id": "cb713d059971fe27a62c",
+        "category": "스포츠",
+        "title": "'손흥민 절친' 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
+        "summary": "'손흥민 절친' 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 53시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘'손흥민 절친' 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "뉴시스",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ec2t3RkhXbUtzRU1wMm5FS0E1UVM0SFNMNmlKek5EWjhXZlNLdDRHcTZTcHE0bVBiUDlLSmxjUlNqT0YwaEptZWRJS1ZYUzVDZ1poaFcwZFBvRHVPSTZwcNIBeEFVX3lxTE9ZZzl2ZmhDcU9wZVdNLXVXazh4bHo1QWdVRGZXU21rR01xRkxndzN4OEdadDZDMlBlelF5RW1zNzVJdVhNSXp1RFp0d2JFWFM4MllpNWtWeEJTSFpwYm1uZDE2NTNvQkVKNFlsV2E3NjdsZUZWbDhQQg?oc=5",
+        "published_at": "2026-12-25T00:49:05Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 5,
-          "span_hours": 66.0,
-          "first_report_at": "2026-12-21T23:11:35Z",
-          "last_report_at": "2026-12-24T17:11:32Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aMmZIZHFEa1ZRQUhTNHdSbVFiZHlQS1lXSXdWRFU1NHpWSXM2b3gyM1FRY2NYYmVEaTVhMkZscjk5enhjdXZKRHFQUUVkV2kzS3dZSlRVOE5TOHZLLVFBeHZzTnFsd3dqLU5xeWdB?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41ZUlpdjdSUzJEWHYxUjJOemRPd3U1b3hfWmh1ZnU0c1pvMjVhWWtOVmxhTG9xaUJ6RlBrNXYtZjFPRUp3Vm5YRFpHaFY0dXhEZGxvUnJVNzI0Z3NBNFdiQzU1YWctVEtFOG84cU9INEowTGvSAXhBVV95cUxNbjZzRmpjX0hxNFhHSzdVVmlXTlBiZldLV3VBbkZIQnJHbW5KOTEwb0JzbGx5YUFpdVhzemNZVDlMVGZtS05CQlRVeUlvR2JmLTNnY0lYbDU0aW1nTllXN0hGXzFmRndlQmdQVlZ4SzZocjBOWXdUZVg?oc=5",
+          "report_count": 4,
+          "span_hours": 53.8,
+          "first_report_at": "2026-12-22T19:04:00Z",
+          "last_report_at": "2026-12-25T00:49:05Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JT0hqWHUtUGVBcl9KSzl3MVprWUZkNGhyZ1FBeGI4TE5ZZjROdUZzVkxlSHAwSmNhN2FjWHM1LVQ4RWNNN1RJdTNpckxUZkNFTnVkR0FDUVBEYl93ZHfSAWNBVV95cUxPaDRiU3pXTkFMMTNjYnhzQWF5UHB5aDhaNHZOUVkwMlByRGU1bVNxR1VtcE5lWTIzZTBYWnNCaC16UDBvM3lNRmx1dk1UUU1fdzhnLWVPRVJIcG8yZjNsZldhZmc?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ec2t3RkhXbUtzRU1wMm5FS0E1UVM0SFNMNmlKek5EWjhXZlNLdDRHcTZTcHE0bVBiUDlLSmxjUlNqT0YwaEptZWRJS1ZYUzVDZ1poaFcwZFBvRHVPSTZwcNIBeEFVX3lxTE9ZZzl2ZmhDcU9wZVdNLXVXazh4bHo1QWdVRGZXU21rR01xRkxndzN4OEdadDZDMlBlelF5RW1zNzVJdVhNSXp1RFp0d2JFWFM4MllpNWtWeEJTSFpwYm1uZDE2NTNvQkVKNFlsV2E3NjdsZUZWbDhQQg?oc=5",
           "sources": [
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ec2t3RkhXbUtzRU1wMm5FS0E1UVM0SFNMNmlKek5EWjhXZlNLdDRHcTZTcHE0bVBiUDlLSmxjUlNqT0YwaEptZWRJS1ZYUzVDZ1poaFcwZFBvRHVPSTZwcNIBeEFVX3lxTE9ZZzl2ZmhDcU9wZVdNLXVXazh4bHo1QWdVRGZXU21rR01xRkxndzN4OEdadDZDMlBlelF5RW1zNzVJdVhNSXp1RFp0d2JFWFM4MllpNWtWeEJTSFpwYm1uZDE2NTNvQkVKNFlsV2E3NjdsZUZWbDhQQg?oc=5",
+              "published_at": "2026-12-25T00:49:05Z",
+              "headline": "'손흥민 절친' 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행"
+            },
             {
               "name": "머니투데이",
               "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41ZUlpdjdSUzJEWHYxUjJOemRPd3U1b3hfWmh1ZnU0c1pvMjVhWWtOVmxhTG9xaUJ6RlBrNXYtZjFPRUp3Vm5YRFpHaFY0dXhEZGxvUnJVNzI0Z3NBNFdiQzU1YWctVEtFOG84cU9INEowTGvSAXhBVV95cUxNbjZzRmpjX0hxNFhHSzdVVmlXTlBiZldLV3VBbkZIQnJHbW5KOTEwb0JzbGx5YUFpdVhzemNZVDlMVGZtS05CQlRVeUlvR2JmLTNnY0lYbDU0aW1nTllXN0hGXzFmRndlQmdQVlZ4SzZocjBOWXdUZVg?oc=5",
-              "published_at": "2026-12-24T17:11:32Z",
-              "headline": "\"주지훈 옆에 앉혀줘\" 여에스더, 쌈디 콘서트 티켓 200장 구매 선언"
-            },
-            {
-              "name": "매일경제",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qZ2t0T0tOUVExR3IwZFlKSWYxOHlCaVpHem9EOXZUSGFZU3pFYVdLWnk0bHB4WTlYOGEtbVgzTUVvaDJzT2c?oc=5",
-              "published_at": "2026-12-24T02:17:06Z",
-              "headline": "여에스더, 주지훈 만나려 수천만원 쾌척…쌈디 콘서트 티켓 200장 플렉스"
-            },
-            {
-              "name": "스포츠조선",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk1zWF9jeWpTVTloUnJRRjN0V25mQ2Q0RVJicmQyb09pUTk0SXF6Y0g2OVR6RkZCeG1HWlBsX3FsUDEzMVo3NEJhdkxOU05IcjFhanl3ZkdCQmZGNjFYZzRmUDd2eDNnWTJZV213bzljbVBrbzc0Vl95OXBPUVcxbklGY3U?oc=5",
-              "published_at": "2026-12-22T00:02:01Z",
-              "headline": "여에스더, 콘서트 티켓 걱정하는 쌈디에 통 큰 지원..4000억 CEO의 플렉스"
-            },
-            {
-              "name": "스포츠동아",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83ekZJQzhZZmU4Unp3QW5aWDk1MHZWbzBVUXpPRUpmVWNLREJDVGY1SzZkNlR6TE5IWEZRUHdSVUxBdnFIdjdad2VVcHNXTVp5d0dFSmkzaFFVX01PUFNKLVQ3R1ZyazM4SmRsSWhn?oc=5",
-              "published_at": "2026-12-21T23:23:08Z",
-              "headline": "여에스더, 4000억 CEO는 역시 다르네…쌈디 콘서트 통 큰 지원 (라스)"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        2,
-        0,
-        2
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 17
-    },
-    {
-      "topic": {
-        "id": "12b4e150b485e9ebbae2",
-        "category": "스포츠",
-        "title": "韓 축구 좌절시킨 손흥민 절친, 토트넘 떠난다",
-        "summary": "韓 축구 좌절시킨 손흥민 절친, 토트넘 떠난다",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 61시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘韓 축구 좌절시킨 손흥민 절친, 토트넘 떠난다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "일간스포츠",
-        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMDVnT1BTZHhfVlZqZWpyemd5cmRqMC1JNy1qemxTUmpUVHI2TmhkeFVjRkdZak5DNy1lTXMzY2JjQWVpWllVYWFYRFQ1YzFhLThFRm1nWjQ2aEk?oc=5",
-        "published_at": "2026-12-22T00:06:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 5,
-          "span_hours": 61.4,
-          "first_report_at": "2026-12-22T00:06:00Z",
-          "last_report_at": "2026-12-24T13:30:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMDVnT1BTZHhfVlZqZWpyemd5cmRqMC1JNy1qemxTUmpUVHI2TmhkeFVjRkdZak5DNy1lTXMzY2JjQWVpWllVYWFYRFQ1YzFhLThFRm1nWjQ2aEk?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PUnA5MTB0X3FjdWhsN00zZHhjT05PekJ6U3lEM2dvNmFWTHA2bW5CZ0lFNkg2VGY1Q3Vick5BWVdQNmRWUEpKbHNhREtJRURfVFAxajhNTWVaaUFXMThQQWRTLVJiQQ?oc=5",
-          "sources": [
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FV0JOVGhwQU1QT3hJb241Zmk4SnF4TjU4V284aDNmeVRlclZVMTNKb19mcGU1ZnptU24wM0M4bmZjNW1IbE1mMDV1OWJ4bUdfWl9HX01zbFIzM3JUdDB6OQ?oc=5",
-              "published_at": "2026-12-24T13:30:00Z",
-              "headline": "`손흥민 절친, 토트넘에서 점점 사라진다`…`토트넘 유니폼 다시 입기 어렵다` 충격 평가"
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zTTZ1S28yc09mZlplYU52Z015czVMTktmTzJNNUVJbHRya1FzcmV0cTJ4LVlHME1hUFptVkpYSGZUMEhxY0YtWmlaR1h2SHVCUDltNTU5T2dwZGFsbmJJaXFQTnA1R2ZvaHfSAW9BVV95cUxPNjB2X2dZX3BIcndBMFJSdHRPdVFsRVVrVWloTGVUSVR5anJUWlV1NUg3MGVrM1ZyMW9CNUE1LXMxcUdjQm9aU0FoX0QzemJNQ1Q4azliRkI0MXdvZXlOR1RMZzlxcjhUVnhLRW9MczA?oc=5",
+              "published_at": "2026-12-23T03:11:57Z",
+              "headline": "'손흥민 절친도 결국 토트넘 떠난다!' 천억 먹튀로 전락한 히샬리송, 튀르키예 트라브존스포르 전격 이적 성사"
             },
             {
               "name": "OSEN",
@@ -1369,13 +1297,6 @@
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JT0hqWHUtUGVBcl9KSzl3MVprWUZkNGhyZ1FBeGI4TE5ZZjROdUZzVkxlSHAwSmNhN2FjWHM1LVQ4RWNNN1RJdTNpckxUZkNFTnVkR0FDUVBEYl93ZHfSAWNBVV95cUxPaDRiU3pXTkFMMTNjYnhzQWF5UHB5aDhaNHZOUVkwMlByRGU1bVNxR1VtcE5lWTIzZTBYWnNCaC16UDBvM3lNRmx1dk1UUU1fdzhnLWVPRVJIcG8yZjNsZldhZmc?oc=5",
               "published_at": "2026-12-22T19:04:00Z",
               "headline": "“맨유 제안 거절” 손흥민 친정팀, 토트넘 홋스퍼 손 잡는다!→“아우질리오 스포츠 디렉터, 스퍼스 부임 준비”"
-            },
-            {
-              "name": "일간스포츠",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMDVnT1BTZHhfVlZqZWpyemd5cmRqMC1JNy1qemxTUmpUVHI2TmhkeFVjRkdZak5DNy1lTXMzY2JjQWVpWllVYWFYRFQ1YzFhLThFRm1nWjQ2aEk?oc=5",
-              "published_at": "2026-12-22T00:06:00Z",
-              "headline": "韓 축구 좌절시킨 손흥민 절친, 토트넘 떠난다"
             }
           ]
         }
@@ -1386,76 +1307,11 @@
         0,
         1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 18
-    },
-    {
-      "topic": {
-        "id": "a0c27c7a8b9c06fd66e3",
-        "category": "스포츠",
-        "title": "프로야구 역대 FA 최고액 경신…사상 첫 '1000억 시대' 눈앞",
-        "summary": "프로야구 역대 FA 최고액 경신…사상 첫 '1000억 시대' 눈앞",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 49시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로야구 역대 FA 최고액 경신…사상 첫 '1000억 시대' 눈앞’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "뉴스1",
-        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQY1NtLUZJT3FNTUpFdXl2THlfZWRDSWdEU3FtVW5aTk9yQlljRExaVlNodkU4S3M3VGVZNFZjb2M0MmY4UVV6cDF0ai1sUVpvbmNuRGF1WQ?oc=5",
-        "published_at": "2026-12-22T04:36:05Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 49.0,
-          "first_report_at": "2026-12-22T04:36:05Z",
-          "last_report_at": "2026-12-24T05:33:33Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQY1NtLUZJT3FNTUpFdXl2THlfZWRDSWdEU3FtVW5aTk9yQlljRExaVlNodkU4S3M3VGVZNFZjb2M0MmY4UVV6cDF0ai1sUVpvbmNuRGF1WQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iYzRNZldRSFF6ck1GYzlEYUlBc2wyMzZ3WVgzeXZkN2kwdE9NdXItN1lUaDEtTGNXZ0pFQ1hDVmlZNWhtcUZiV2tpUHdQVDV4WTkzWTA1V3BXNC1vc09YU0FxM2JSUnlEQmNLcDB3WFdrYlF5U1VZ0gF3QVVfeXFMUDg4RnhNMWdnQnNoR0pFTGRzT094d0xWcVZxVE1hUG9oS3ZldTV0UFFPclRtU1NIZTdCVVBDSWlkcEYyZHZxSHR3S3ZFVWNxRnF3UVRKWGtsQXFVRUQxV3JGRklvN1BtWko2RWtldzFFVU1xMHdYYlk?oc=5",
-          "sources": [
-            {
-              "name": "MBC 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iYzRNZldRSFF6ck1GYzlEYUlBc2wyMzZ3WVgzeXZkN2kwdE9NdXItN1lUaDEtTGNXZ0pFQ1hDVmlZNWhtcUZiV2tpUHdQVDV4WTkzWTA1V3BXNC1vc09YU0FxM2JSUnlEQmNLcDB3WFdrYlF5U1VZ0gF3QVVfeXFMUDg4RnhNMWdnQnNoR0pFTGRzT094d0xWcVZxVE1hUG9oS3ZldTV0UFFPclRtU1NIZTdCVVBDSWlkcEYyZHZxSHR3S3ZFVWNxRnF3UVRKWGtsQXFVRUQxV3JGRklvN1BtWko2RWtldzFFVU1xMHdYYlk?oc=5",
-              "published_at": "2026-12-24T05:33:33Z",
-              "headline": "프로야구 두산, 곽빈 연봉 10억 원에 계약‥구단 비FA 역대 최고액"
-            },
-            {
-              "name": "Chosunbiz",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS3dPcDlVZkd6YTQ0MGZISXVicGd2YkRGSXE4UU54UnU3T1kxM0h5dWZYelZHLUVFVk1abTg3aUJ1bTdVRHJkVUs3anZXRjRUanliQUo3UFZZZXV1WDNvVTg2U2pNY0UtM1hVa1pZX1RWNURhcnBqUlNSdTEzNVNpQTNTTVo4Sml0eTlJ0gGfAUFVX3lxTFBHbWVMUDVoejljSGNxdnZPVnAxb2dkcHpial9KaDZocTNwTGVhdjJvZXFFaHlUXzU3M21QVG0tcnpSWFUzUTFWdjZyQmJMb2V5dEZfUk5aLVNJemRfZTZhRkpqVDRZN2RZTk9WRWVMX1ZOUUt4S0MtR2E3SzNfcTlzTWpLTUpIRDcwQW1JTEFxYXgyM0E2a1NmbFFzRlpsRQ?oc=5",
-              "published_at": "2026-12-23T08:28:00Z",
-              "headline": "구자욱 308억원·원태인 195억원… 프로야구 FA 시장 사상 첫 1000억원 눈앞"
-            },
-            {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SeUxiVml4eUFrdWI4c1REeHpCeC1TdXNzbEtnYUo5ZVpSZmFRbDdqV3Y1cUl3bk4tUXozczBSMkY1M2g3UzBtdlpEUngydmZYek85U0hCX0tocTZqV2V0bNIBeEFVX3lxTE9EaFpGblEzUUZ5RWxyVi0tRFg4UEJZRmZNX1JvdlhtRjRodDRGSm9iRDJBeUY0M1pSb1k3TXhGd2hnRDJCUHh5QWd3M2RyR2tPX2tWM3hTYVppdzlkXy1CMWs4THpTN3pjMGxNalV5MVQwQmlxYmUwSA?oc=5",
-              "published_at": "2026-12-22T21:00:00Z",
-              "headline": "프로야구 FA 총액 998억원 '신기록'…사상 첫 1000억원 돌파 눈앞"
-            },
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQY1NtLUZJT3FNTUpFdXl2THlfZWRDSWdEU3FtVW5aTk9yQlljRExaVlNodkU4S3M3VGVZNFZjb2M0MmY4UVV6cDF0ai1sUVpvbmNuRGF1WQ?oc=5",
-              "published_at": "2026-12-22T04:36:05Z",
-              "headline": "프로야구 역대 FA 최고액 경신…사상 첫 '1000억 시대' 눈앞"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        2,
-        1,
-        1
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 19
+      "rank": 17
     },
     {
       "topic": {
@@ -1512,15 +1368,15 @@
       },
       "source_groups": 4,
       "daily_sources": [
-        0,
-        3,
+        2,
+        1,
         1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 20
+      "rank": 18
     },
     {
       "topic": {
@@ -1577,15 +1433,15 @@
       },
       "source_groups": 4,
       "daily_sources": [
-        0,
-        4,
+        2,
+        2,
         1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 21
+      "rank": 19
     },
     {
       "topic": {
@@ -1643,79 +1499,79 @@
       "source_groups": 4,
       "daily_sources": [
         0,
-        1,
-        4
+        4,
+        1
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 22
+      "rank": 20
     },
     {
       "topic": {
-        "id": "e823afcf836adc962c55",
-        "category": "기술·과학",
-        "title": "스페이스X, 1단 로켓 회수 성공…인류 첫 ‘더블 캐치’ 눈앞",
-        "summary": "스페이스X, 1단 로켓 회수 성공…인류 첫 ‘더블 캐치’ 눈앞",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 26시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘스페이스X, 1단 로켓 회수 성공…인류 첫 ‘더블 캐치’ 눈앞’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
-        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-        "source": "조선일보",
-        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2V6NjRFaE5oQ3U3dE5DdUlkRTNNV0h3d3lyZEQwUnpaMEc2ZV9RMkFjaFhtN3B4bWRVVEUzWTdFNnpfSmRjQjdCNFN5MHlSaUd6cWJKcHBmcFpHU0RFdnpHalhOS0dUMk8xNnJyMHYyM0xMM1M0MDA3VWVtbDhfZjdUaw?oc=5",
-        "published_at": "2026-12-22T05:31:30Z",
+        "id": "b77fbad59b73b5e0b05f",
+        "category": "스포츠",
+        "title": "골프존그룹 \"회장, 이웃 사랑 버디 기금 기탁\"",
+        "summary": "골프존그룹 \"회장, 이웃 사랑 버디 기금 기탁\"",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 24시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘골프존그룹 \"회장, 이웃 사랑 버디 기금 기탁\"’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "뉴시스",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQ0hhRng2cmY4NmlrS0NreTdoQXdPMzlCZEw1cllfRnZtZG1rbnY4ZWRyMGVfbDFzZ180Z0R4eDZuQ01jamJaQUZQYTQxTS1sX2hqdEJyTDlQcll3bHk3aNIBeEFVX3lxTFBIRWV5a0FkZlMzc1VfV2o3N3lSVS1LTWxodGRTVnl3N1FrWlNldjNucTNLWnBEYVFySndnTC1VVW9RekFZUG83d1VsVEJjVVpKdjJJMC1GV25RcFI0MmtDT2tycjRMVENvaDlEajhzN3JaZWhyTFZTbw?oc=5",
+        "published_at": "2026-12-22T07:57:18Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
           "report_count": 4,
-          "span_hours": 26.4,
-          "first_report_at": "2026-12-22T05:31:30Z",
-          "last_report_at": "2026-12-23T07:58:17Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2V6NjRFaE5oQ3U3dE5DdUlkRTNNV0h3d3lyZEQwUnpaMEc2ZV9RMkFjaFhtN3B4bWRVVEUzWTdFNnpfSmRjQjdCNFN5MHlSaUd6cWJKcHBmcFpHU0RFdnpHalhOS0dUMk8xNnJyMHYyM0xMM1M0MDA3VWVtbDhfZjdUaw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EQW9Uc0lIMlAwODFnZWE4TEJtbVZfVnh4RVN1blBQY2M1LWxPZlliQXdaOXhQWFNOTEFqYWdHZUNXb2t0NHZvR2liekR0eU9leHc?oc=5",
+          "span_hours": 24.6,
+          "first_report_at": "2026-12-22T07:57:18Z",
+          "last_report_at": "2026-12-23T08:33:45Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQ0hhRng2cmY4NmlrS0NreTdoQXdPMzlCZEw1cllfRnZtZG1rbnY4ZWRyMGVfbDFzZ180Z0R4eDZuQ01jamJaQUZQYTQxTS1sX2hqdEJyTDlQcll3bHk3aNIBeEFVX3lxTFBIRWV5a0FkZlMzc1VfV2o3N3lSVS1LTWxodGRTVnl3N1FrWlNldjNucTNLWnBEYVFySndnTC1VVW9RekFZUG83d1VsVEJjVVpKdjJJMC1GV25RcFI0MmtDT2tycjRMVENvaDlEajhzN3JaZWhyTFZTbw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56TEY2M1FvMnUzUC00Y0NnM241bVdZNk1lWkhRNkEtRHFjWWRKVU9CQzV4SU9iM2h4QmZpcnNvSnZIRmN3T3R6Z1ozU2N5dk9YOG90VXhuZFl5Z2_SAWBBVV95cUxNWTM1a2ZLUWlpRGJmZmlrdF9yRUQtRzVwRG1KSGxlNkRwWk0tU0pjNW5tWXd3bTRGX0dSRDFsT2FIZFk3VDdWU1hUa2tNMloyN1FZbGM5aEZicDNpUmpzRXA?oc=5",
           "sources": [
-            {
-              "name": "매일경제 마켓",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EQW9Uc0lIMlAwODFnZWE4TEJtbVZfVnh4RVN1blBQY2M1LWxPZlliQXdaOXhQWFNOTEFqYWdHZUNXb2t0NHZvR2liekR0eU9leHc?oc=5",
-              "published_at": "2026-12-23T07:58:17Z",
-              "headline": "스페이스X, 사상 첫 '더블 캐치'…우주산업 판도 바뀐다"
-            },
             {
               "name": "연합뉴스",
               "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Pa0R0d0VDcHd5U09hQW1oR20tbzhYSS1mME96djVqOHhPbUZRRDJINDZoTlJ3MFV5R3RKVUdORE5KaXZldGFNaklUQk1lNlNyTU5qYkJmREJSN1HSAWBBVV95cUxPLTlkV2dFdjlpUFdEVGM5SG1QSUNDY0Fta0Z3a0xPTVZyUUprc1A3c0gyUmpUSW0yaG9lSms4Yk05RzN4dHNXd3I0bGVGRkYtbWdnNWlCWWhjYjFSWEVtcmQ?oc=5",
-              "published_at": "2026-12-23T05:21:36Z",
-              "headline": "[영상] 발사대 로봇팔에 '착착'…스페이스X, 사상 첫 '더블 캐치' 성공"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56TEY2M1FvMnUzUC00Y0NnM241bVdZNk1lWkhRNkEtRHFjWWRKVU9CQzV4SU9iM2h4QmZpcnNvSnZIRmN3T3R6Z1ozU2N5dk9YOG90VXhuZFl5Z2_SAWBBVV95cUxNWTM1a2ZLUWlpRGJmZmlrdF9yRUQtRzVwRG1KSGxlNkRwWk0tU0pjNW5tWXd3bTRGX0dSRDFsT2FIZFk3VDdWU1hUa2tNMloyN1FZbGM5aEZicDNpUmpzRXA?oc=5",
+              "published_at": "2026-12-23T08:33:45Z",
+              "headline": "올데이골프그룹, 지역사회에 사랑의 김치 250박스 기탁"
             },
             {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Um5VV1R4UG9GN2NvWFU0YTh5UE8xaDNjRG04RTlIRXJTUlZ1b1NwaWQ2MDlSeEVWWVJ0am43b3h0eFJERHV6dmx4aUZkVjRab2hCbGZrR19IaWF4dHViQ1RqakZGclNM0gFuQVVfeXFMTUppaWRUOXgxaUxrQmJrVUNRd0tCMDA1eXcyZmk3YVhBckZRUnhHa3pTbkdsa0lkSENuV2lZQWtYSnhJR01SU2EwbktPWnpjOUotRDhhWlJseFJhSmEwWWxWLWFwSVRXUnVLUnpJbHc?oc=5",
-              "published_at": "2026-12-22T21:54:30Z",
-              "headline": "스페이스X, 세계 최초 우주 로켓 1·2단부 완전 회수…더블캐치 성공"
+              "name": "서울신문",
+              "group": "seoul.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fRTlMbzhrWTBHakh3RVRSbXVyMldjQzkxbFVfbGJpSkd5VDNJWlV2RmxETFp5TlZzTkIyaEllcmpCMlJCTFFFaVZtSGg2a1h0TnBqdklkbUlVV0lFUy1qazd0MFJPT2Z5bnRVc0k0dw?oc=5",
+              "published_at": "2026-12-22T13:48:25Z",
+              "headline": "김영찬 골프존 회장, 버디 기금 5800만원 기부"
             },
             {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2V6NjRFaE5oQ3U3dE5DdUlkRTNNV0h3d3lyZEQwUnpaMEc2ZV9RMkFjaFhtN3B4bWRVVEUzWTdFNnpfSmRjQjdCNFN5MHlSaUd6cWJKcHBmcFpHU0RFdnpHalhOS0dUMk8xNnJyMHYyM0xMM1M0MDA3VWVtbDhfZjdUaw?oc=5",
-              "published_at": "2026-12-22T05:31:30Z",
-              "headline": "스페이스X, 1단 로켓 회수 성공…인류 첫 ‘더블 캐치’ 눈앞"
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE10SFhRRktvUUhLLTBVRTcyMFRNOEJEenppVHF0V05JUGhiTUJpaEt5d053WU50ajJXVy1QNEc4NzdUUUpQMWc?oc=5",
+              "published_at": "2026-12-22T10:14:13Z",
+              "headline": "김영찬 골프존 회장, 7년째 '나눔의 버디'"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQ0hhRng2cmY4NmlrS0NreTdoQXdPMzlCZEw1cllfRnZtZG1rbnY4ZWRyMGVfbDFzZ180Z0R4eDZuQ01jamJaQUZQYTQxTS1sX2hqdEJyTDlQcll3bHk3aNIBeEFVX3lxTFBIRWV5a0FkZlMzc1VfV2o3N3lSVS1LTWxodGRTVnl3N1FrWlNldjNucTNLWnBEYVFySndnTC1VVW9RekFZUG83d1VsVEJjVVpKdjJJMC1GV25RcFI0MmtDT2tycjRMVENvaDlEajhzN3JaZWhyTFZTbw?oc=5",
+              "published_at": "2026-12-22T07:57:18Z",
+              "headline": "골프존그룹 \"회장, 이웃 사랑 버디 기금 기탁\""
             }
           ]
         }
       },
       "source_groups": 4,
       "daily_sources": [
-        2,
-        2,
+        3,
+        1,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 23
+      "rank": 21
     },
     {
       "topic": {
@@ -1776,11 +1632,11 @@
         3,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 24
+      "rank": 22
     },
     {
       "topic": {
@@ -1838,64 +1694,64 @@
       "source_groups": 4,
       "daily_sources": [
         0,
-        1,
-        4
+        3,
+        2
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 25
+      "rank": 23
     },
     {
       "topic": {
-        "id": "4a670277a1774143ab3e",
+        "id": "1fc8ac4733b615a1523a",
         "category": "스포츠",
-        "title": "올데이골프그룹, 연말 맞아 지역사회에 김치 1.25톤 기부",
-        "summary": "올데이골프그룹, 연말 맞아 지역사회에 김치 1.25톤 기부",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 18시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘올데이골프그룹, 연말 맞아 지역사회에 김치 1.25톤 기부’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "[공식발표] 손흥민 '미국 첫 우승' 정조준! '55만 달러 투입' LAFC, 외국인 등록권 2장 더 샀다...전력 보강 본격 시동",
+        "summary": "[공식발표] 손흥민 '미국 첫 우승' 정조준! '55만 달러 투입' LAFC, 외국인 등록권 2장 더 샀다...전력 보강 본격 시동",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 20시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘[공식발표] 손흥민 '미국 첫 우승' 정조준! '55만 달러 투입' LAFC, 외국인 등록권 2장 더 샀다...전력 보강 본격 시동’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "이데일리",
-        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2tTdzJZbHByYnFGTWE5Y2xJUmJJOU15MmJVa2xmdE1ieHYwSkhMRlB1Y0QzeExnUWowMG5mQ2RNeFNXZWFwTU5WUHE5VDdmQkRXOVVhOHZpR21xY3YxUG5DZWJmeXRNSEdwT3htQUk4YVllWHQtbEY0RmJTdDVCaw?oc=5",
-        "published_at": "2026-12-23T23:08:24Z",
+        "source": "머니투데이",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pYmpsaGRXZTVTNHdwZ25YZ2pJRTRISjJCVkRkc21vYnQxNFBQZTlwZjVMMnNCMmpSMFpyQVAwZzFXeDNncFJlYUNuNU0wWjBuMzlPSjNGOEQ3VEs1ZHl6MDdmMjZtTWIzekHSAW9BVV95cUxPTkRPcXVDcWFZcW5yVmt1Ul9yb2wxNHdiajFkbFU3WU92NVhnZFZ3WmFreFJhQ3FFQkFSSWtFQUpFVHp4SFJ2dDRRank4azVLLUF4ME90Y05OYjlGdFNMcHZreTdGeXRYY3hPOHhsOU0?oc=5",
+        "published_at": "2026-12-24T12:31:00Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 18.4,
-          "first_report_at": "2026-12-23T08:33:45Z",
-          "last_report_at": "2026-12-24T03:00:07Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56TEY2M1FvMnUzUC00Y0NnM241bVdZNk1lWkhRNkEtRHFjWWRKVU9CQzV4SU9iM2h4QmZpcnNvSnZIRmN3T3R6Z1ozU2N5dk9YOG90VXhuZFl5Z2_SAWBBVV95cUxNWTM1a2ZLUWlpRGJmZmlrdF9yRUQtRzVwRG1KSGxlNkRwWk0tU0pjNW5tWXd3bTRGX0dSRDFsT2FIZFk3VDdWU1hUa2tNMloyN1FZbGM5aEZicDNpUmpzRXA?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81X0dHTF9CdUZZdjFaZjF3QnhJMWFUeTRwT0RCRDhrTG94d1o0bzJaWU5YNmRwdThCUkpnY19lR1llcGVvaWRhQUFMLS1KUWFB?oc=5",
+          "report_count": 6,
+          "span_hours": 20.4,
+          "first_report_at": "2026-12-24T09:02:09Z",
+          "last_report_at": "2026-12-25T05:24:29Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GM0lqQjNEdWlUVDlMNVJPMld4TVZ0c0ZsVWtSRmZGLTF3ZmI5cFhWM0ZTWkdQYjZ6SnlVanhKMjhFLUU4UmxBdzY4VG1RX3JOX1lWcw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40NlZuNjJoLTFCcnN6bXdtdjljcUY3bER2WVNHZkNRSm5rYlJUQXVacUstdUxuTUlhcS1TWkUybDhia1Fad2lIMWtmYWRScVpkSm1RVmJlYkZlVWFtVXBRcEVnRFRadjhGMm5OTVlHRlF5STNKajZOV1FmUVYwZw?oc=5",
           "sources": [
             {
-              "name": "문화일보",
-              "group": "munhwa.com",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81X0dHTF9CdUZZdjFaZjF3QnhJMWFUeTRwT0RCRDhrTG94d1o0bzJaWU5YNmRwdThCUkpnY19lR1llcGVvaWRhQUFMLS1KUWFB?oc=5",
-              "published_at": "2026-12-24T03:00:07Z",
-              "headline": "올데이골프그룹, 사업장 소재지서 김치로 사랑 나눔"
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40NlZuNjJoLTFCcnN6bXdtdjljcUY3bER2WVNHZkNRSm5rYlJUQXVacUstdUxuTUlhcS1TWkUybDhia1Fad2lIMWtmYWRScVpkSm1RVmJlYkZlVWFtVXBRcEVnRFRadjhGMm5OTVlHRlF5STNKajZOV1FmUVYwZw?oc=5",
+              "published_at": "2026-12-25T05:24:29Z",
+              "headline": "손흥민 날벼락, 두 시즌 우승 도전 대실패→LAFC 슈퍼스타 듀오까지 와해 조짐...'흥부듀오' 부앙가 이적 시그널, 멕시코 명문 영입 관심"
             },
             {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2tTdzJZbHByYnFGTWE5Y2xJUmJJOU15MmJVa2xmdE1ieHYwSkhMRlB1Y0QzeExnUWowMG5mQ2RNeFNXZWFwTU5WUHE5VDdmQkRXOVVhOHZpR21xY3YxUG5DZWJmeXRNSEdwT3htQUk4YVllWHQtbEY0RmJTdDVCaw?oc=5",
-              "published_at": "2026-12-23T23:08:24Z",
-              "headline": "올데이골프그룹, 연말 맞아 지역사회에 김치 1.25톤 기부"
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VdXdRQUZxWnlNcEtJZUtGN0JUWnVoUF9OckdjSFhISEZZVHVwdS1yOHhhV3F2ZHZxdkNfcEJodExvWDluMVVrVTRiLVdQTnRVTkExZjRiLTRqSnpNd3pLSg?oc=5",
+              "published_at": "2026-12-24T12:34:00Z",
+              "headline": "이럴 수가! 손흥민·부앙가 '흥부 듀오' 해체되나! 멕시코 3개 구단 관심!…LAFC도 매각 가능성 열어뒀나"
             },
             {
-              "name": "서울신문",
-              "group": "seoul.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2NnNYT3VCV3kzWHg2eFJMak1wLUhDZHJjYzBQTnFFSVpfdVE0RTNsRjhOeVdIRDdIc2tIUUItTzhKelZPNE82VGlXWk1HT3IwdFgyYk1rV2pOZ09jLUx5QmtORlNoSTZPQXFBX3FqRU5vRG8?oc=5",
-              "published_at": "2026-12-23T08:36:43Z",
-              "headline": "올데이골프그룹 계열 5개 골프장, 지역 사회 취약계층에 김치 1.25톤 기부"
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pYmpsaGRXZTVTNHdwZ25YZ2pJRTRISjJCVkRkc21vYnQxNFBQZTlwZjVMMnNCMmpSMFpyQVAwZzFXeDNncFJlYUNuNU0wWjBuMzlPSjNGOEQ3VEs1ZHl6MDdmMjZtTWIzekHSAW9BVV95cUxPTkRPcXVDcWFZcW5yVmt1Ul9yb2wxNHdiajFkbFU3WU92NVhnZFZ3WmFreFJhQ3FFQkFSSWtFQUpFVHp4SFJ2dDRRank4azVLLUF4ME90Y05OYjlGdFNMcHZreTdGeXRYY3hPOHhsOU0?oc=5",
+              "published_at": "2026-12-24T12:31:00Z",
+              "headline": "[공식발표] 손흥민 '미국 첫 우승' 정조준! '55만 달러 투입' LAFC, 외국인 등록권 2장 더 샀다...전력 보강 본격 시동"
             },
             {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56TEY2M1FvMnUzUC00Y0NnM241bVdZNk1lWkhRNkEtRHFjWWRKVU9CQzV4SU9iM2h4QmZpcnNvSnZIRmN3T3R6Z1ozU2N5dk9YOG90VXhuZFl5Z2_SAWBBVV95cUxNWTM1a2ZLUWlpRGJmZmlrdF9yRUQtRzVwRG1KSGxlNkRwWk0tU0pjNW5tWXd3bTRGX0dSRDFsT2FIZFk3VDdWU1hUa2tNMloyN1FZbGM5aEZicDNpUmpzRXA?oc=5",
-              "published_at": "2026-12-23T08:33:45Z",
-              "headline": "올데이골프그룹, 지역사회에 사랑의 김치 250박스 기탁"
+              "name": "www.xportsnews.com",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GM0lqQjNEdWlUVDlMNVJPMld4TVZ0c0ZsVWtSRmZGLTF3ZmI5cFhWM0ZTWkdQYjZ6SnlVanhKMjhFLUU4UmxBdzY4VG1RX3JOX1lWcw?oc=5",
+              "published_at": "2026-12-24T09:02:09Z",
+              "headline": "\"손흥민 존경해\" 요리스 후계자는 日 U-19 대표?…2027년 LAFC 골키퍼 단 2명→일본 매체 선발 경쟁 기대"
             }
           ]
         }
@@ -1903,14 +1759,79 @@
       "source_groups": 4,
       "daily_sources": [
         0,
-        2,
-        2
+        0,
+        4
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 26
+      "rank": 24
+    },
+    {
+      "topic": {
+        "id": "cf51cc12bd343597408f",
+        "category": "기술·과학",
+        "title": "네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가”",
+        "summary": "네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가”",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 14시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가”’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+        "source": "KBS 뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiR0F4bDJsUDNNUWZRZ0g3cVQ2QmF1ZWhvbTloV1ZxRkFpT1FwRnAyWk5EVEtERHpUVW56dUotUHZVRmFiS1pTSEJQcm1QZk9wRnE2T3kzaHFiakk?oc=5",
+        "published_at": "2026-12-24T21:21:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 6,
+          "span_hours": 14.1,
+          "first_report_at": "2026-12-24T12:29:00Z",
+          "last_report_at": "2026-12-25T02:32:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xbUp6YkRvdmFHZkZHRERFNi11TDhSbXg4YzQ4cExmVGZBM0gxSmlqUmRWcDkzZWFtSWw1cXZFbjdCZFY1X2NVZHc3ekIzbzlLZi1Nbg?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tdHV2Y3Mya1FfNjh6V1ltOXVyMFZwWmR1d1Q4MjVTbHRiM3Rzekl5NzZrUGVXcEhHLUpNMVNEdFVrSlpvdWlVVmRjdVdudw?oc=5",
+          "sources": [
+            {
+              "name": "전자신문",
+              "group": "etnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tdHV2Y3Mya1FfNjh6V1ltOXVyMFZwWmR1d1Q4MjVTbHRiM3Rzekl5NzZrUGVXcEhHLUpNMVNEdFVrSlpvdWlVVmRjdVdudw?oc=5",
+              "published_at": "2026-12-25T02:32:00Z",
+              "headline": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”"
+            },
+            {
+              "name": "MBC 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwc240eGI1OC1wZktMaXB2a2xpT250NEdablJpb2lqWkwwWXh4a3JELTNfbUZMSlBXa25Qc2xRbVMwT1NoMUNfVmg5QXJuSmFpUWFDZ3JMVE1LejdOZ1pxVFlnb3VFTWF0ajBOM3M2ZlBkZTFkblHSAXZBVV95cUxOUHhUckhkZDBDSDl1dzZuY0pBZjJzQzFBVGNtN1VFeHk3c2FzVUw3bExnQ3ZyeWJwNTJpMzFOQ1R4UDkwWjFCOGh5LTZoRFVkc3ZKQ0RGLTlaMU1rNFJWTGp1ZjFncWloTXphamgtckZDd1VPbnV3?oc=5",
+              "published_at": "2026-12-24T23:03:22Z",
+              "headline": "메타 AI안경 네덜란드서 판매 중단 명령‥\"사생활 침해 우려\""
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiR0F4bDJsUDNNUWZRZ0g3cVQ2QmF1ZWhvbTloV1ZxRkFpT1FwRnAyWk5EVEtERHpUVW56dUotUHZVRmFiS1pTSEJQcm1QZk9wRnE2T3kzaHFiakk?oc=5",
+              "published_at": "2026-12-24T21:21:00Z",
+              "headline": "네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가”"
+            },
+            {
+              "name": "JTBC",
+              "group": "jtbc.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xbUp6YkRvdmFHZkZHRERFNi11TDhSbXg4YzQ4cExmVGZBM0gxSmlqUmRWcDkzZWFtSWw1cXZFbjdCZFY1X2NVZHc3ekIzbzlLZi1Nbg?oc=5",
+              "published_at": "2026-12-24T12:29:00Z",
+              "headline": "메타 AI 안경 판매 중지 명령…네덜란드 법원 \"사생활 침해\""
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        0,
+        0,
+        4
+      ],
+      "tracking_hours": 7.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 25
     },
     {
       "topic": {
@@ -1967,145 +1888,15 @@
       },
       "source_groups": 4,
       "daily_sources": [
-        0,
-        4,
+        3,
+        1,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 27
-    },
-    {
-      "topic": {
-        "id": "850499e411161c9c10d8",
-        "category": "스포츠",
-        "title": "IBK기업은행 최정민, 프로배구 올스타전 최다 득표 영광",
-        "summary": "IBK기업은행 최정민, 프로배구 올스타전 최다 득표 영광",
-        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 11시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘IBK기업은행 최정민, 프로배구 올스타전 최다 득표 영광’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "중앙일보",
-        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdzh5VnJvTERSaVk2bDREa1ZvY1ZKTlRDcEc2UFJ2YUtMM3M1RXhYbUg1LTFwdVM5X1M4aVF0WTVqdEpJV21GQnVvcHlzVC1jTjZ1ODNB?oc=5",
-        "published_at": "2026-12-22T07:00:12Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 7,
-          "span_hours": 11.0,
-          "first_report_at": "2026-12-22T05:11:00Z",
-          "last_report_at": "2026-12-22T16:13:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kR1ZIalFYZDdqcE8xMGFYQnVZcmhLdk0zX3NvbXJwNFI2cHVjUE1jczJFR3NKM3BkcW9vc21IakN1S2pvRUdkSThLcHBIbnE5dXh3Wm5GdjE0d0F2MGhUNW5EOXJBdw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVhoMjFOS3lDWEtNbXlqbE9GRlhNRGhaMGhXZkRqS2VTNVNLdkpzWUh0WVBhVW0xQXlKdEMzUGl2TjFyMThwbW9aVzhRLWJILXJvMjA3SmZNVzVDb2pHMFFpWnMtcThRWjFVVWFJUTFHbjFFbHl6LVRnZ0RLR1U4NHY2T2FzQQ?oc=5",
-          "sources": [
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVhoMjFOS3lDWEtNbXlqbE9GRlhNRGhaMGhXZkRqS2VTNVNLdkpzWUh0WVBhVW0xQXlKdEMzUGl2TjFyMThwbW9aVzhRLWJILXJvMjA3SmZNVzVDb2pHMFFpWnMtcThRWjFVVWFJUTFHbjFFbHl6LVRnZ0RLR1U4NHY2T2FzQQ?oc=5",
-              "published_at": "2026-12-22T16:13:00Z",
-              "headline": "최정민 배구 1등 인기녀 등극! → 올스타전 실바 vs 타나차 내전도 성사"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3T3JYMGhXcnFxWGdlUXBXazNTTlhRcHpKOHNEX3VBcmJVZEVxVTNuLXBmbXlPZXg1TXNtTmtsQ2tVY2hTLVV0VUVybjNQX0dwYnF1d25IRFhNNUnSAWBBVV95cUxNTFRRclp5cUp5WDliMW1jenJfTDVlUTlpeTVycDNmYVZmN1FEOEprNEwxWkF2R3RaRXhSYzBLMXBIR2V3dlhMWnJXWmNpVzJEaG1lOW56d0NXOXhBTExsNTM?oc=5",
-              "published_at": "2026-12-22T14:36:37Z",
-              "headline": "페이즈·최정민, 프로배구 올스타 남녀 1위"
-            },
-            {
-              "name": "중앙일보",
-              "group": "joongang.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdzh5VnJvTERSaVk2bDREa1ZvY1ZKTlRDcEc2UFJ2YUtMM3M1RXhYbUg1LTFwdVM5X1M4aVF0WTVqdEpJV21GQnVvcHlzVC1jTjZ1ODNB?oc=5",
-              "published_at": "2026-12-22T07:00:12Z",
-              "headline": "IBK기업은행 최정민, 프로배구 올스타전 최다 득표 영광"
-            },
-            {
-              "name": "KBS 뉴스",
-              "group": "kbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kR1ZIalFYZDdqcE8xMGFYQnVZcmhLdk0zX3NvbXJwNFI2cHVjUE1jczJFR3NKM3BkcW9vc21IakN1S2pvRUdkSThLcHBIbnE5dXh3Wm5GdjE0d0F2MGhUNW5EOXJBdw?oc=5",
-              "published_at": "2026-12-22T05:11:00Z",
-              "headline": "기업은행 최정민·OK저축은행 페이즈, 프로배구 올스타전 팬 투표 1위"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        4,
-        0,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 28
-    },
-    {
-      "topic": {
-        "id": "1d74e92eaff9ece43440",
-        "category": "연예",
-        "title": "삼성전자, 반도체 협력사 임직원·가족 6만명에 영화 관람 지원",
-        "summary": "삼성전자, 반도체 협력사 임직원·가족 6만명에 영화 관람 지원",
-        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 6시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘삼성전자, 반도체 협력사 임직원·가족 6만명에 영화 관람 지원’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "이데일리",
-        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFJIR0RZN0FTeTlvWVExcTBJVm9kNXdENXcxX3IzZ0pRR0tiLS01dVB0M01ONkJmdUJQamVqM2c5SnlCbWFIdklycGtTWmNNaC1lYUlBNmFMR3NMdnFZZDZFRFRudkNaWmtTWGR0T2IwbVNpSjFmeTRwVVM2aU5JMg?oc=5",
-        "published_at": "2026-12-22T00:11:39Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 4,
-          "span_hours": 6.1,
-          "first_report_at": "2026-12-21T23:53:59Z",
-          "last_report_at": "2026-12-22T05:58:25Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sN2k1OGtyWVJ4MFF2N21ScTZ2VTJLY3lRM2Z6aHFQNlRFWXc2QmFFSkNUTllJMjlJWnU5NldoY1dPY2FQNFJzaEoyX3lONlc0SGctcFR0NlZ2YzVVU2xSZnFhWm8?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Y291UV9VX1B4WnpmY25hZldqeWZfVTVIRnc3TGN0LVNEazRNVlBLQi1tQzQ2NmJkNlQtQjdYWGVkbDFUVEx3SS1uYUphUQ?oc=5",
-          "sources": [
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Y291UV9VX1B4WnpmY25hZldqeWZfVTVIRnc3TGN0LVNEazRNVlBLQi1tQzQ2NmJkNlQtQjdYWGVkbDFUVEx3SS1uYUphUQ?oc=5",
-              "published_at": "2026-12-22T05:58:25Z",
-              "headline": "삼성전자, 반도체 협력사 임직원·가족 영화 관람 초청"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "wire:연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMEwzYXhiQzVzQkVxRlRlRENuazBsWWVYVUx1R0luX0VITFQtNDZrMnV4ZTJRNWFBdTZMcGJ5V1ZXcEN2M2xqLXl2dkJxN1BJdkF4VzM4OFVmVzjSAWBBVV95cUxOT1M4OGFuX3pYa01SVW9hZTZ5V2ZSeFpGbHVzUVp5Wjk5cTVaZl9odTJoS2RBc0ZuVGFzTUNYcEx1YlZFNG0wTW1hRFVBZVFKU3MxRm01SVNfUUl3aE1OZ1M?oc=5",
-              "published_at": "2026-12-22T00:36:16Z",
-              "headline": "[게시판] 삼성전자 반도체, 협력사 임직원·가족 초청 영화관람 행사"
-            },
-            {
-              "name": "이데일리",
-              "group": "edaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFJIR0RZN0FTeTlvWVExcTBJVm9kNXdENXcxX3IzZ0pRR0tiLS01dVB0M01ONkJmdUJQamVqM2c5SnlCbWFIdklycGtTWmNNaC1lYUlBNmFMR3NMdnFZZDZFRFRudkNaWmtTWGR0T2IwbVNpSjFmeTRwVVM2aU5JMg?oc=5",
-              "published_at": "2026-12-22T00:11:39Z",
-              "headline": "삼성전자, 반도체 협력사 임직원·가족 6만명에 영화 관람 지원"
-            },
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sN2k1OGtyWVJ4MFF2N21ScTZ2VTJLY3lRM2Z6aHFQNlRFWXc2QmFFSkNUTllJMjlJWnU5NldoY1dPY2FQNFJzaEoyX3lONlc0SGctcFR0NlZ2YzVVU2xSZnFhWm8?oc=5",
-              "published_at": "2026-12-21T23:53:59Z",
-              "headline": "삼성전자, 반도체 협력사 임직원·가족 6만명에 영화 선물"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        4,
-        0,
-        0
-      ],
-      "tracking_hours": 0.0,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 29
+      "rank": 26
     },
     {
       "topic": {
@@ -2166,7 +1957,188 @@
         4,
         0
       ],
-      "tracking_hours": 0.0,
+      "tracking_hours": 7.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 27
+    },
+    {
+      "topic": {
+        "id": "e1b6684d699d027fe0d9",
+        "category": "기술·과학",
+        "title": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼",
+        "summary": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+        "source": "매일경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92THVOUTZqOFhsa0t0U2p0dFFvRVNxeWpYMkFfQ0xpUzJyTzZ0OU5ycHFGY0xhbi1QcllyR2FLVm5lWGg4cFlCWEtDZUpHZw?oc=5",
+        "published_at": "2026-12-22T21:59:18Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 4,
+          "report_count": 4,
+          "span_hours": 1.7,
+          "first_report_at": "2026-12-22T21:54:30Z",
+          "last_report_at": "2026-12-22T23:37:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Um5VV1R4UG9GN2NvWFU0YTh5UE8xaDNjRG04RTlIRXJTUlZ1b1NwaWQ2MDlSeEVWWVJ0am43b3h0eFJERHV6dmx4aUZkVjRab2hCbGZrR19IaWF4dHViQ1RqakZGclNM0gFuQVVfeXFMTUppaWRUOXgxaUxrQmJrVUNRd0tCMDA1eXcyZmk3YVhBckZRUnhHa3pTbkdsa0lkSENuV2lZQWtYSnhJR01SU2EwbktPWnpjOUotRDhhWlJseFJhSmEwWWxWLWFwSVRXUnVLUnpJbHc?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFJJRXU5WjZhaGlBTlJjX3JESmlWOFI0STNZRTBHdkpTaF9lZXhMZWVyMGlwWHR0eVJEdnVsM0o1RUpYeGZVdGZyX3FMeHZ4OUdNLWpncmp3RDRMYTI0X0g3UWNWdjZsLWpEa1Z5Z2s0dnBkdEtLYnhQNVU0RFd0SEhVUQ?oc=5",
+          "sources": [
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFJJRXU5WjZhaGlBTlJjX3JESmlWOFI0STNZRTBHdkpTaF9lZXhMZWVyMGlwWHR0eVJEdnVsM0o1RUpYeGZVdGZyX3FMeHZ4OUdNLWpncmp3RDRMYTI0X0g3UWNWdjZsLWpEa1Z5Z2s0dnBkdEtLYnhQNVU0RFd0SEhVUQ?oc=5",
+              "published_at": "2026-12-22T23:37:00Z",
+              "headline": "스페이스X, 사상 첫 1·2단 로켓 ‘더블 캐치’ 성공…완전 재사용 시대 성큼"
+            },
+            {
+              "name": "전자신문",
+              "group": "etnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tdzZOZHhFRDhmN1oyYjU1Q0dfOUJRMDBkVmZoY3IzblhOZGhqQ05LZG50bF90anJ6NnJ3b2dadmZOaVlWUkI2bXMwdS03QQ?oc=5",
+              "published_at": "2026-12-22T22:18:28Z",
+              "headline": "[포토] 스페이스X, 로켓 1·2단 동시 회수…재사용 우주 시대 열었다"
+            },
+            {
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92THVOUTZqOFhsa0t0U2p0dFFvRVNxeWpYMkFfQ0xpUzJyTzZ0OU5ycHFGY0xhbi1QcllyR2FLVm5lWGg4cFlCWEtDZUpHZw?oc=5",
+              "published_at": "2026-12-22T21:59:18Z",
+              "headline": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼"
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Um5VV1R4UG9GN2NvWFU0YTh5UE8xaDNjRG04RTlIRXJTUlZ1b1NwaWQ2MDlSeEVWWVJ0am43b3h0eFJERHV6dmx4aUZkVjRab2hCbGZrR19IaWF4dHViQ1RqakZGclNM0gFuQVVfeXFMTUppaWRUOXgxaUxrQmJrVUNRd0tCMDA1eXcyZmk3YVhBckZRUnhHa3pTbkdsa0lkSENuV2lZQWtYSnhJR01SU2EwbktPWnpjOUotRDhhWlJseFJhSmEwWWxWLWFwSVRXUnVLUnpJbHc?oc=5",
+              "published_at": "2026-12-22T21:54:30Z",
+              "headline": "스페이스X, 세계 최초 우주 로켓 1·2단부 완전 회수…더블캐치 성공"
+            }
+          ]
+        }
+      },
+      "source_groups": 4,
+      "daily_sources": [
+        4,
+        0,
+        0
+      ],
+      "tracking_hours": 7.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 28
+    },
+    {
+      "topic": {
+        "id": "0f08ce6e6bb026e6c43f",
+        "category": "연예",
+        "title": "[SC현장]야구 드라마 삼파전 열린다…한효주♥공명 '너의 그라운드', 로맨스로 승부수(종합)",
+        "summary": "[SC현장]야구 드라마 삼파전 열린다…한효주♥공명 '너의 그라운드', 로맨스로 승부수(종합)",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 63시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘[SC현장]야구 드라마 삼파전 열린다…한효주♥공명 '너의 그라운드', 로맨스로 승부수(종합)’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
+        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
+        "source": "조선일보",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2ZGZTNOa1Y1ZEZBdTl5eWdhYlJpZUt5dnZSOUkzN3hVMVlteEQyc2t0NVJUa29jTU53aS1KcURETkh4ZmNqQUowaV9TQnhhT0JEdzVVX1FYMFVMNmJDaTFicnBWWFBOa0hvOFpZV3F2NjVOd1JhbVR4SHlxdlh2VkxYTGdVaWdkOEZROUt0bw?oc=5",
+        "published_at": "2026-12-22T07:38:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 63.4,
+          "first_report_at": "2026-12-22T07:38:00Z",
+          "last_report_at": "2026-12-24T23:00:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2ZGZTNOa1Y1ZEZBdTl5eWdhYlJpZUt5dnZSOUkzN3hVMVlteEQyc2t0NVJUa29jTU53aS1KcURETkh4ZmNqQUowaV9TQnhhT0JEdzVVX1FYMFVMNmJDaTFicnBWWFBOa0hvOFpZV3F2NjVOd1JhbVR4SHlxdlh2VkxYTGdVaWdkOEZROUt0bw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZN0g3Q3ZBQWwwd2Jxc3dKdVRUQjhKaHBjcUkzeXpHeDhCODNPRUdjWUR2VHVQME45Z2h0SjFLcXZrVHVSellCbjJmY3ZBZEVGZzBFeHRRbHdhakt0MVdaaldzd3ItQQ?oc=5",
+          "sources": [
+            {
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZN0g3Q3ZBQWwwd2Jxc3dKdVRUQjhKaHBjcUkzeXpHeDhCODNPRUdjWUR2VHVQME45Z2h0SjFLcXZrVHVSellCbjJmY3ZBZEVGZzBFeHRRbHdhakt0MVdaaldzd3ItQQ?oc=5",
+              "published_at": "2026-12-24T23:00:00Z",
+              "headline": "김우빈 ‘기프트’와 야구 드라마 맞대결…한효주·공명 ‘너의 그라운드’ 오늘(25일) 첫방 [돌파구]"
+            },
+            {
+              "name": "뉴시스",
+              "group": "wire:뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lczdPSld5V2VTRWl0cTBlSEhrckFHUXRkYWFzbGtOM0dHTmJrVWtoUEtFb0s5MjZDak9vTG1FMjZqRnJya3E2b2pfcXVJLUxTNjYteHdOVzRQb0ZwQW5hTW5XbGh5N2QwQ2tVNTFzVXMxa2NKOURYUtIBeEFVX3lxTE5lczdPSld5V2VTRWl0cTBlSEhrckFHUXRkYWFzbGtOM0dHTmJrVWtoUEtFb0s5MjZDak9vTG1FMjZqRnJya3E2b2pfcXVJLUxTNjYteHdOVzRQb0ZwQW5hTW5XbGh5N2QwQ2tVNTFzVXMxa2NKOURYUg?oc=5",
+              "published_at": "2026-12-22T08:11:22Z",
+              "headline": "한효주·공명의 로맨스 '너의 그라운드'…야구 드라마 대전 속 출사표"
+            },
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2ZGZTNOa1Y1ZEZBdTl5eWdhYlJpZUt5dnZSOUkzN3hVMVlteEQyc2t0NVJUa29jTU53aS1KcURETkh4ZmNqQUowaV9TQnhhT0JEdzVVX1FYMFVMNmJDaTFicnBWWFBOa0hvOFpZV3F2NjVOd1JhbVR4SHlxdlh2VkxYTGdVaWdkOEZROUt0bw?oc=5",
+              "published_at": "2026-12-22T07:38:00Z",
+              "headline": "[SC현장]야구 드라마 삼파전 열린다…한효주♥공명 '너의 그라운드', 로맨스로 승부수(종합)"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        2,
+        0,
+        1
+      ],
+      "tracking_hours": 7.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 29
+    },
+    {
+      "topic": {
+        "id": "221fc59bcde8842758d9",
+        "category": "스포츠",
+        "title": "이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기",
+        "summary": "이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기",
+        "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 53시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "스포츠경향",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44M2R1RUZybGVac2F0NGw1VFdBaVdiZGZtbFZpNkxYMFZiRkFSX3liYl9iTUZBT25LeHRCTGhVSGFpV1RNajFjNm1mXzVhOTlLeUVTWWRZVDJETUpKb3fSAWNBVV95cUxPQkQwZWxaeTFqalVGelF3NGlyTGVNZm9YUlpnZXRzSjZLQVJ4WVBreDJYT3B2ZTFhcGRKZnpLbXJVMThXNXIzMnI5QzlUVm1mU1Zxa3IzZnJCTEs1d1JLajNUamM?oc=5",
+        "published_at": "2026-12-25T00:12:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 7,
+          "span_hours": 53.0,
+          "first_report_at": "2026-12-22T19:10:00Z",
+          "last_report_at": "2026-12-25T00:12:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rS09nMm8yVW02ekNWdUxvX1JqdnlFdi1IdV9xeWg3RU9OdERjMVUyTVc4SUMzQkNaaktweHlSNFNNSUJTaFFWdjU3WTVaVmpIMjAwUm5QVWRlX0NqS0xfRg?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44M2R1RUZybGVac2F0NGw1VFdBaVdiZGZtbFZpNkxYMFZiRkFSX3liYl9iTUZBT25LeHRCTGhVSGFpV1RNajFjNm1mXzVhOTlLeUVTWWRZVDJETUpKb3fSAWNBVV95cUxPQkQwZWxaeTFqalVGelF3NGlyTGVNZm9YUlpnZXRzSjZLQVJ4WVBreDJYT3B2ZTFhcGRKZnpLbXJVMThXNXIzMnI5QzlUVm1mU1Zxa3IzZnJCTEs1d1JLajNUamM?oc=5",
+          "sources": [
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44M2R1RUZybGVac2F0NGw1VFdBaVdiZGZtbFZpNkxYMFZiRkFSX3liYl9iTUZBT25LeHRCTGhVSGFpV1RNajFjNm1mXzVhOTlLeUVTWWRZVDJETUpKb3fSAWNBVV95cUxPQkQwZWxaeTFqalVGelF3NGlyTGVNZm9YUlpnZXRzSjZLQVJ4WVBreDJYT3B2ZTFhcGRKZnpLbXJVMThXNXIzMnI5QzlUVm1mU1Zxa3IzZnJCTEs1d1JLajNUamM?oc=5",
+              "published_at": "2026-12-25T00:12:00Z",
+              "headline": "이강인의 아틀레티코, 15년 만에 사령탑 바뀌나…347승 시메오네의 위기"
+            },
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTU5tOWFKMWtnTW9rMVBsOG4tMWJUbWEzSy1aRWtXeVV1LVZULVpZYzlFMlFZRDZlQ0dHYnZMVHZCUzFib3NIN3lWTGZMOHg3X2x2WG5QbVJaclp2T3ZId1FFTy1aR0hKa2c4WUI1bE1YSkthZXBTM2pkRDZmNllYR0ZiaVlYMFVQT1pr?oc=5",
+              "published_at": "2026-12-23T17:57:00Z",
+              "headline": "\"초대박!\" '이강인 스승' 아틀레티코 마드리드 지휘 15주년…'스페인 축구계에서 가장 중요한 인물'"
+            },
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ySW1uR2MyRlJqaUNRcnZRc1o0WVZ2c2pGdWlzNGpjQnJiVUpsUlppUGdfekI0Q1UxeVVlTW1IVzhLNmFwdFpzWmVwNW5VNmRjQTZRLUo3TnZXVHdrRmRFMw?oc=5",
+              "published_at": "2026-12-23T10:00:00Z",
+              "headline": "`다재다능한 이강인이 해결책`…아틀레티코 공격진 줄부상, 복귀 시기 불투명"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        1,
+        2,
+        1
+      ],
+      "tracking_hours": 7.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
