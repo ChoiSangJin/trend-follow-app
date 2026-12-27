@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "region": "KR",
-  "updated_at": "2026-12-27T13:09:14.133415Z",
-  "tracking_started_at": "2026-12-24T13:46:57.513167Z",
+  "updated_at": "2026-12-27T22:13:00.022954Z",
+  "tracking_started_at": "2026-12-24T22:50:16.945246Z",
   "snapshot_count": 10,
   "cards": [
     {
@@ -90,13 +90,99 @@
       "daily_sources": [
         0,
         7,
-        2
+        1
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 1
+    },
+    {
+      "topic": {
+        "id": "43e02bc4cd4142d1dc85",
+        "category": "스포츠",
+        "title": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
+        "summary": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
+        "why_now": "수집 범위에서 관련 보도 12개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 43시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "동아일보",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PbXlveVZrbFktd2t3OUw4TTRLWm5vMkJZTmY4WENsekdGNUhFby14cjdQOXpGS1kyYmtaSVFTX0lnSjNsRW5TVjJyNDZGTHpEUzNGLTlpYTlSbFpnQ21wSDg5QUtocnhpaktCbXpXMzBLVmxW0gFmQVVfeXFMTTZkQnFZZW0tU3lYdXhqRUJxSzhEZTd4WHlMTzBMOUhVTnZMejZoU1I0Ykltdm9oVkNNVkNZNjlWT1o5WDNfdm5VUzM1NFNoV1ZGUko1V1JFQU5zQlZ6Q1c0SjhlamZn?oc=5",
+        "published_at": "2026-12-25T01:16:07Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 7,
+          "report_count": 12,
+          "span_hours": 43.7,
+          "first_report_at": "2026-12-25T00:21:43Z",
+          "last_report_at": "2026-12-26T20:05:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MX3lBbWdGd1dmd2NkTEFLaGlXdk5wS2hMZ2lTS3dVRXYtWTlKM0pxci05dXJNZFFyMF9yTkY4WkhMbE84ZGpCR1dFaGlwRmlDSjZCVA?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ySFlfUWw0c1dvRTVSVDA1anh2VVdrWk9VOVlzRlVpVGo1M3dIa0p6OWpPeFZfRk9xdVBmbWhfMDhPVGpaNkYtdUV1elRsVFpuXzFpNjFtLS14UlczRUHSAWNBVV95cUxPWnlHVGc1a29KaHB2bG5aSmMwdWxvOVR2TTNxU2p3UnBzZ3FoYmVaczJRd2QzMDUyU09sZTNuUHhMWXB3YmdyRkM3YkF6c0h4Sm1tM0x1dU90M3BZTjZHa1pDSTQ?oc=5",
+          "sources": [
+            {
+              "name": "스포츠경향",
+              "group": "khan.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ySFlfUWw0c1dvRTVSVDA1anh2VVdrWk9VOVlzRlVpVGo1M3dIa0p6OWpPeFZfRk9xdVBmbWhfMDhPVGpaNkYtdUV1elRsVFpuXzFpNjFtLS14UlczRUHSAWNBVV95cUxPWnlHVGc1a29KaHB2bG5aSmMwdWxvOVR2TTNxU2p3UnBzZ3FoYmVaczJRd2QzMDUyU09sZTNuUHhMWXB3YmdyRkM3YkF6c0h4Sm1tM0x1dU90M3BZTjZHa1pDSTQ?oc=5",
+              "published_at": "2026-12-26T20:05:00Z",
+              "headline": "‘손흥민 시절도 못 했다!’ 토트넘, 두 마리 토끼 모두 잡았다, 본머스전 1-0→‘3년 만에 맞대결 승+4G ..."
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NWmV1VWJrSGlxMENNSU5QZ1RsWDRTeWd4WWFUS2J5bzRtSFRXcXJYWjV0ODg5T3RJVDBxbzlGY09ySElVeTRwS1dFS0x0UUhYNmZxSFdWSW8tRnJtZERiakJDZkVMU2cwc1HSAW9BVV95cUxOdlNrMEs0c0JmV1V2Z25CYi1hT21KM1V4aVM4OWsxY2wycTl6VnRLSC13eU1UQXk2TFNITG04SG4yR2V4cndWQ2ZhTVRmM3I3N1pxcDhDUGhLZjZndmJBTlI1a0MzX2tKMWczMEs4QXc?oc=5",
+              "published_at": "2026-12-25T20:55:15Z",
+              "headline": "[오피셜] 손흥민 떠나자 2군 강등 수모 '그 이후'... '1032억' 히샬리송, 114억 헐값에 튀르키예 생활 시작 '트라브존스포르행'"
+            },
+            {
+              "name": "SPOTV NEWS",
+              "group": "spotvnews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfWVlmZWJqWlVWV3B3MzBWcU1YYmZ6LTBxOWYwSXdUXzM5b2VqNVlWWmt0dEZhQ0dycHZkX2Vld05DcXMtVjN0WDh2T053bDZBSjZCSzV0SkkyZW1lMURtWnp1clMyMklPbmNocEFUVEQ?oc=5",
+              "published_at": "2026-12-25T19:28:00Z",
+              "headline": "'경악' 케인 32골→손흥민 17골→존슨 18골→히샬리송 12골…토트넘, 최근 팀 득점 1위들만 줄줄이 이탈"
+            },
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jY0hxcXVjZnpTRk1ycVZXdGtOMnFVMDRydW9FVVpYMGhBaWN5MDY3Rk9yM1owekxDVHlIemdIN0YtTjl1XzVZd213ZXYzUXJuSk5BbnRJSDN5MmlvVUdjWA?oc=5",
+              "published_at": "2026-12-25T05:01:00Z",
+              "headline": "맙소사! '케인→손흥민→존슨→히샬리송' 토트넘 최다 득점자 징크스 생기나…최근 4시즌 최다 득점자 모두 이적"
+            },
+            {
+              "name": "www.xportsnews.com",
+              "group": "xportsnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqeVhFOEFlX2otYmR3UlpVX3A5Mm9PRVF1WFpKSlJpRFZodTgtWjZQeUNwRjBQZ3MzeUltZmZyb3pjREplcjhwbHRoUUN3azA0MGdZcQ?oc=5",
+              "published_at": "2026-12-25T04:19:44Z",
+              "headline": "[오피셜] 케인→손흥민→존슨→히샬리송…전부 다 떠났다! 토트넘, 시즌별 최다 득점자 모두 이탈"
+            },
+            {
+              "name": "한국일보",
+              "group": "hankookilbo.com",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSLTdUNHJyTlFDX2FyU0wwZ2dkZnFDazhlTW8tOXdYY3FCZWNoUWMzbzZOSWg2aUNrYjFFdzhsRVVRSm1tdmVhUnBiYWxhV0I3OENkaXk1N2NPaDFsc2Q0c1FScEhMZmhQejlaTnh30gFzQVVfeXFMT2FFempldmpuZXhHOVVfRXBaM0VhZ1Jud1pyYWF6czRUdXIxYmhzejREbkpReTQ3dUJ4QnFfQS0yX1pHRl9yaTlSU2FxYzVNakxpTmcxbEFfWnhuNWxReVlOa3V0MmJzRkNUR3NMdW1BM09tRQ?oc=5",
+              "published_at": "2026-12-25T03:57:00Z",
+              "headline": "손흥민 옛 동료 히샤를리송, 튀르키예 트라브존스포르 이적"
+            },
+            {
+              "name": "동아일보",
+              "group": "donga.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PbXlveVZrbFktd2t3OUw4TTRLWm5vMkJZTmY4WENsekdGNUhFby14cjdQOXpGS1kyYmtaSVFTX0lnSjNsRW5TVjJyNDZGTHpEUzNGLTlpYTlSbFpnQ21wSDg5QUtocnhpaktCbXpXMzBLVmxW0gFmQVVfeXFMTTZkQnFZZW0tU3lYdXhqRUJxSzhEZTd4WHlMTzBMOUhVTnZMejZoU1I0Ykltdm9oVkNNVkNZNjlWT1o5WDNfdm5VUzM1NFNoV1ZGUko1V1JFQU5zQlZ6Q1c0SjhlamZn?oc=5",
+              "published_at": "2026-12-25T01:16:07Z",
+              "headline": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행"
+            }
+          ]
+        }
+      },
+      "source_groups": 7,
+      "daily_sources": [
+        6,
+        1,
+        0
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 2
     },
     {
       "topic": {
@@ -167,90 +253,11 @@
       },
       "source_groups": 6,
       "daily_sources": [
-        0,
         1,
-        5
+        1,
+        4
       ],
-      "tracking_hours": 15.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 2
-    },
-    {
-      "topic": {
-        "id": "eba82325929016539582",
-        "category": "스포츠",
-        "title": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
-        "summary": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
-        "why_now": "수집 범위에서 관련 보도 21개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 35시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "동아일보",
-        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PbXlveVZrbFktd2t3OUw4TTRLWm5vMkJZTmY4WENsekdGNUhFby14cjdQOXpGS1kyYmtaSVFTX0lnSjNsRW5TVjJyNDZGTHpEUzNGLTlpYTlSbFpnQ21wSDg5QUtocnhpaktCbXpXMzBLVmxW0gFmQVVfeXFMTTZkQnFZZW0tU3lYdXhqRUJxSzhEZTd4WHlMTzBMOUhVTnZMejZoU1I0Ykltdm9oVkNNVkNZNjlWT1o5WDNfdm5VUzM1NFNoV1ZGUko1V1JFQU5zQlZ6Q1c0SjhlamZn?oc=5",
-        "published_at": "2026-12-25T01:16:07Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 6,
-          "report_count": 21,
-          "span_hours": 35.9,
-          "first_report_at": "2026-12-24T13:30:00Z",
-          "last_report_at": "2026-12-26T01:22:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDZWtJSU02c1dTdXNKV24zWER3SVh3TXdnVlVMZlZpM21jSkFDX21iaWJSWTE3SzhJd2d6XzhOMmJHOTh6WHJQdHlKc0RZRllrWEdDSGNwZjRSWFhtOW1hZ3NROVpESjMwQ2VVR0ZlaFZBbUppNGJsMV9aSjRYUQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTG42UW1YVl82TVExVFlWemR3aUV0LTJqOXd3R2FfQ2t1d184VWJMS1BuanZQQm80d3UzcTZfeXA4eWhndV9Nem1XbWVkUTNxN2dHRGFjeExjOEdraGRnWExhYzFtcE9CREVkZ2lwc2FEdk05UGFEZzNpVFZJUldUZ0FEYVJfejJhOW9F?oc=5",
-          "sources": [
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTG42UW1YVl82TVExVFlWemR3aUV0LTJqOXd3R2FfQ2t1d184VWJMS1BuanZQQm80d3UzcTZfeXA4eWhndV9Nem1XbWVkUTNxN2dHRGFjeExjOEdraGRnWExhYzFtcE9CREVkZ2lwc2FEdk05UGFEZzNpVFZJUldUZ0FEYVJfejJhOW9F?oc=5",
-              "published_at": "2026-12-26T01:22:00Z",
-              "headline": "케인→손흥민→존슨→히샬리송 너마저! 토트넘, '기막힌 징크스' 화제...\"4시즌 연속 팀 내 최다 득점자 매각했다\""
-            },
-            {
-              "name": "SPOTV NEWS",
-              "group": "spotvnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfWVlmZWJqWlVWV3B3MzBWcU1YYmZ6LTBxOWYwSXdUXzM5b2VqNVlWWmt0dEZhQ0dycHZkX2Vld05DcXMtVjN0WDh2T053bDZBSjZCSzV0SkkyZW1lMURtWnp1clMyMklPbmNocEFUVEQ?oc=5",
-              "published_at": "2026-12-25T19:28:00Z",
-              "headline": "'경악' 케인 32골→손흥민 17골→존슨 18골→히샬리송 12골…토트넘, 최근 팀 득점 1위들만 줄줄이 이탈"
-            },
-            {
-              "name": "마이데일리",
-              "group": "mydaily.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jY0hxcXVjZnpTRk1ycVZXdGtOMnFVMDRydW9FVVpYMGhBaWN5MDY3Rk9yM1owekxDVHlIemdIN0YtTjl1XzVZd213ZXYzUXJuSk5BbnRJSDN5MmlvVUdjWA?oc=5",
-              "published_at": "2026-12-25T05:01:00Z",
-              "headline": "맙소사! '케인→손흥민→존슨→히샬리송' 토트넘 최다 득점자 징크스 생기나…최근 4시즌 최다 득점자 모두 이적"
-            },
-            {
-              "name": "한국일보",
-              "group": "hankookilbo.com",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSLTdUNHJyTlFDX2FyU0wwZ2dkZnFDazhlTW8tOXdYY3FCZWNoUWMzbzZOSWg2aUNrYjFFdzhsRVVRSm1tdmVhUnBiYWxhV0I3OENkaXk1N2NPaDFsc2Q0c1FScEhMZmhQejlaTnh30gFzQVVfeXFMT2FFempldmpuZXhHOVVfRXBaM0VhZ1Jud1pyYWF6czRUdXIxYmhzejREbkpReTQ3dUJ4QnFfQS0yX1pHRl9yaTlSU2FxYzVNakxpTmcxbEFfWnhuNWxReVlOa3V0MmJzRkNUR3NMdW1BM09tRQ?oc=5",
-              "published_at": "2026-12-25T03:57:00Z",
-              "headline": "손흥민 옛 동료 히샤를리송, 튀르키예 트라브존스포르 이적"
-            },
-            {
-              "name": "동아일보",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PbXlveVZrbFktd2t3OUw4TTRLWm5vMkJZTmY4WENsekdGNUhFby14cjdQOXpGS1kyYmtaSVFTX0lnSjNsRW5TVjJyNDZGTHpEUzNGLTlpYTlSbFpnQ21wSDg5QUtocnhpaktCbXpXMzBLVmxW0gFmQVVfeXFMTTZkQnFZZW0tU3lYdXhqRUJxSzhEZTd4WHlMTzBMOUhVTnZMejZoU1I0Ykltdm9oVkNNVkNZNjlWT1o5WDNfdm5VUzM1NFNoV1ZGUko1V1JFQU5zQlZ6Q1c0SjhlamZn?oc=5",
-              "published_at": "2026-12-25T01:16:07Z",
-              "headline": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행"
-            },
-            {
-              "name": "엑스포츠뉴스",
-              "group": "xportsnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MX3lBbWdGd1dmd2NkTEFLaGlXdk5wS2hMZ2lTS3dVRXYtWTlKM0pxci05dXJNZFFyMF9yTkY4WkhMbE84ZGpCR1dFaGlwRmlDSjZCVA?oc=5",
-              "published_at": "2026-12-25T00:21:43Z",
-              "headline": "[오피셜] \"손흥민 동상 세우자\" 히샬리송, 토트넘에서 쫓겨나듯 떠났다…'1024억→170억' 몸값 대폭락, 튀르키예 트라브존 이적 '굴욕'"
-            }
-          ]
-        }
-      },
-      "source_groups": 6,
-      "daily_sources": [
-        6,
-        2,
-        0
-      ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -262,7 +269,7 @@
         "category": "스포츠",
         "title": "맨시티 ‘괴물’ 홀란, 손흥민 넘었다…EPL 통산 ‘149경기 128골’",
         "summary": "맨시티 ‘괴물’ 홀란, 손흥민 넘었다…EPL 통산 ‘149경기 128골’",
-        "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 11시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 11시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘맨시티 ‘괴물’ 홀란, 손흥민 넘었다…EPL 통산 ‘149경기 128골’’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "동아일보",
@@ -271,7 +278,7 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 6,
-          "report_count": 9,
+          "report_count": 10,
           "span_hours": 11.2,
           "first_report_at": "2026-12-27T00:08:21Z",
           "last_report_at": "2026-12-27T11:21:00Z",
@@ -307,10 +314,10 @@
               "headline": "맨시티 ‘괴물’ 홀란, 손흥민 넘었다…EPL 통산 ‘149경기 128골’"
             },
             {
-              "name": "news.sbs.co.kr",
+              "name": "SBS 뉴스",
               "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tMXQzdGlZZ2FRMUE1aDBvenlUZFVoVDFMSFdKYXBwT0xSRVY4V2FqWkllOFNWZWRDeE9hTVdVMlY2WlA1U05HS2lRUU1ITXZuNzBza044S3FFZTFVOGExU2tSdElaUQ?oc=5",
-              "published_at": "2026-12-27T02:20:00Z",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zY3lPUWhkY0FLVFJQTkJDclZxZW9kNV9BM1VxNDJQbUdqX3hyellCbjUtU3lGU2FxRUNOQ3pGYlZ2VUQwZHRaa0p4R0xSU2FVODFMcE1BMGRudl9LaG5WSGtUeERhb1V5aVE?oc=5",
+              "published_at": "2026-12-27T02:20:52Z",
               "headline": "'손흥민 넘어선' 맨시티 홀란, EPL 통산 149경기서 '128골'"
             },
             {
@@ -329,7 +336,7 @@
         0,
         6
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -401,7 +408,7 @@
         0,
         2
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -473,7 +480,7 @@
         1,
         0
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -506,7 +513,7 @@
               "group": "hankyung.com",
               "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuekxidFZYTGJ4Wk9yWHhqcUVNRFlJNE5MNGt2QXV5U3hyNWlFNFBJMnNoaVdfSzdlWVc5eWN5dXhSVDdDX0lPazM2LU50LUZIdlVZelBNRnQxUQ?oc=5",
               "published_at": "2026-12-27T08:29:30Z",
-              "headline": "이재용, 새해 첫 사장단 만찬…로봇·공조 등 신사업 논의할듯"
+              "headline": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯"
             },
             {
               "name": "파이낸셜뉴스",
@@ -545,7 +552,7 @@
         0,
         5
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -617,7 +624,7 @@
         5,
         0
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -629,7 +636,7 @@
         "category": "스포츠",
         "title": "인천에 모인 최정상 테니스 스타 6인... 사발렌카가 먼저 웃었다",
         "summary": "인천에 모인 최정상 테니스 스타 6인... 사발렌카가 먼저 웃었다",
-        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 49시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 56시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘인천에 모인 최정상 테니스 스타 6인... 사발렌카가 먼저 웃었다’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "한국일보",
@@ -638,26 +645,26 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 8,
-          "span_hours": 49.4,
+          "report_count": 10,
+          "span_hours": 56.0,
           "first_report_at": "2026-12-25T07:16:00Z",
-          "last_report_at": "2026-12-27T08:38:00Z",
+          "last_report_at": "2026-12-27T15:14:00Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GZW45ZkJzRnBmRFBTd2J5d0RWWmVfMzZ0WDdtdlNsNUdINVhLNzlBd1RzVHFxMjBmdmtJSFV3ZEZub1N4am41STJQSGJtRzVuXzhEcUM2ZEgta2hvTVVtWmxnUXowN3VXY2RMTDRR0gFzQVVfeXFMTmRJXzM5OFBOYS1aYWN4SVdCTzd3U0h4azVaYzVnZ2FCbjIwMUN2QUItc1h4c3FDRW9Bekp5SXRJRWdJbUFBTTA3aGNxMEpPMkNlQ3gzbTJHaDU2X05IWWtaOEtueFpDc1pqTHBmb0FNcFBUNA?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xN3VhMkZBOGxzVjdWNG5JWGw5ZTFOQk0waU9rdEVyekRuR0tEMmhWbGVBZXJUZjZRWGs3VkstOWMtUjBNZ0hTZWRiMkkyS0hvdER6Wmp3SUdRYVdlV0HSAWNBVV95cUxOcGNhaGxhYjdWRUhMaW9ZMUhQRnRSUGExRzU3eDl0NVZpMlMxd2xWdUhZbzhiYm44RXhXX0IyWjN0eXg5bFdzTTh6RFVXaldUb3AyZllYOXJXNGdqMThVRUlURDQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NZU5ZRk5iN3RsQWk0VzEyakhVai1wN3NGMDBNNUwzbzJQRGxPbXVrS3F3ZnE2Y3lUaEdvV0liX2JzWWJuRFJ5TzhjeHFQUXFIUmNGeE9IcnJJSlJMYnhkQ0pnUnJRNEZvV1HSAW9BVV95cUxNaEFZdnZxRUVkS0ktUk1KYUVvWi1lbENUYTRnR0pnQ0d1VmRKd0pxN0RkRUpwUGdQRFhkZDNBZ1Bka1UwWFRvRTdXYkh1d056SEh0dEh5azE2M1RLajdlM0UyTkFza2N5UlB0ZV9kVEU?oc=5",
           "sources": [
+            {
+              "name": "OSEN",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zWlg5RVpBd3FvTDZEREpXTUNna3JITkxMNlk0NVg3OEg4d3BiSHJmWUt5UWJSeVg4cnoxX2RXR2loVERENmxNR2lVVm9NVUQ5OWNIag?oc=5",
+              "published_at": "2026-12-27T15:14:00Z",
+              "headline": "\"한국에 맛있는 식당 너무 많아요\" 테니스 여제 사발렌카, 더 식스 준우승에도 '한국에 대만족'"
+            },
             {
               "name": "스포츠경향",
               "group": "khan.co.kr",
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xN3VhMkZBOGxzVjdWNG5JWGw5ZTFOQk0waU9rdEVyekRuR0tEMmhWbGVBZXJUZjZRWGs3VkstOWMtUjBNZ0hTZWRiMkkyS0hvdER6Wmp3SUdRYVdlV0HSAWNBVV95cUxOcGNhaGxhYjdWRUhMaW9ZMUhQRnRSUGExRzU3eDl0NVZpMlMxd2xWdUhZbzhiYm44RXhXX0IyWjN0eXg5bFdzTTh6RFVXaldUb3AyZllYOXJXNGdqMThVRUlURDQ?oc=5",
               "published_at": "2026-12-27T08:38:00Z",
               "headline": "한국 팬들 홀린 ‘테니스 성탄 선물’···시비옹테크 이어 사발렌카까지 넘은 안드레예바, 韓 무대서 ‘대세’ 입증"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZEwxcHNHMHUxVGUwNnpwT2VyTmRJNndnYjY1UXl1aFlodjgySmxJYzV0RW1xMXZULVh1QUhHSUVKTjFFSGQxXzJsR0wzQjMzLVZoYWNHQWwteUZPbS1odTYyYjFOWVc1cEVUdlZHa3Y5OFVRX1FTekotWjFURi1uZUhyQW1oMGR6bF80?oc=5",
-              "published_at": "2026-12-27T07:03:00Z",
-              "headline": "19세 안드레예바, 한국서 테니스 여왕 사발렌카 완파... 1만 3000명 앞에서 6억 6000만 원 품었다"
             },
             {
               "name": "KBS 뉴스",
@@ -682,7 +689,7 @@
         0,
         2
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -747,7 +754,7 @@
         1,
         2
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -812,76 +819,11 @@
         2,
         0
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 11
-    },
-    {
-      "topic": {
-        "id": "26e42eab1db7ab8dcbf4",
-        "category": "기술·과학",
-        "title": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”",
-        "summary": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”",
-        "why_now": "수집 범위에서 관련 보도 8개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 23시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
-        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-        "source": "KBS 뉴스",
-        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZU0xUk5xWllPbzN0bk9lMWluOEJuMzBQT1BSekdFWjBsdGVxNU9jNUs4aExkYXJBRmRxNzNuSDFsd0piem1XWG9sa0NxNjVkLUpNUHNEekxpWlU?oc=5",
-        "published_at": "2026-12-25T12:17:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 4,
-          "report_count": 8,
-          "span_hours": 23.0,
-          "first_report_at": "2026-12-24T16:31:19Z",
-          "last_report_at": "2026-12-25T15:34:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNHJHUHc4TmhKSXBiYnVhdXo2cG05b0lrbm05YlNERzBmUExXNllTc1ZCT3lIbjZ5aE1sVTV4TG1VWGhKMkdpdWQydWNyZFVYZlRpanBkTzQ1UEnSAWBBVV95cUxPRDZ4UlRZQkFNeGFaVUY2RkRYSGFRbWRIaEtEYThuRVZuZmhSMEhoN3pYY3NhaFBwUDZQeHBHUlU1V1MtQUQwM0NSMjJSWlItU3d3aGZVVzJUcEpWNVVXQm4?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
-          "sources": [
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
-              "published_at": "2026-12-25T15:34:00Z",
-              "headline": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결"
-            },
-            {
-              "name": "KBS 뉴스",
-              "group": "imbc.com",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZU0xUk5xWllPbzN0bk9lMWluOEJuMzBQT1BSekdFWjBsdGVxNU9jNUs4aExkYXJBRmRxNzNuSDFsd0piem1XWG9sa0NxNjVkLUpNUHNEekxpWlU?oc=5",
-              "published_at": "2026-12-25T12:17:00Z",
-              "headline": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”"
-            },
-            {
-              "name": "한국경제",
-              "group": "hankyung.com",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BNzhmdFRuT2YtWlZnWmE0TTE0U1dzQUx0OVZPWklyZEtXMURaWUZ2WXRiazl0TkdXTnhOdzFIWGg2aG5xTXFzUXdsVV9YSjBMWVdmZDQ5X2g0UQ?oc=5",
-              "published_at": "2026-12-25T10:21:49Z",
-              "headline": "\"몰래 촬영 우려\"…메타 AI 안경, 네덜란드서 판매 중단 명령"
-            },
-            {
-              "name": "전자신문",
-              "group": "etnews.com",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tdHV2Y3Mya1FfNjh6V1ltOXVyMFZwWmR1d1Q4MjVTbHRiM3Rzekl5NzZrUGVXcEhHLUpNMVNEdFVrSlpvdWlVVmRjdVdudw?oc=5",
-              "published_at": "2026-12-25T02:32:00Z",
-              "headline": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”"
-            }
-          ]
-        }
-      },
-      "source_groups": 4,
-      "daily_sources": [
-        3,
-        1,
-        0
-      ],
-      "tracking_hours": 15.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 12
     },
     {
       "topic": {
@@ -942,61 +884,61 @@
         0,
         0
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 13
+      "rank": 12
     },
     {
       "topic": {
-        "id": "aa4798ccc224eec79811",
+        "id": "481cfe063635ec480494",
         "category": "스포츠",
-        "title": "인천 홀린 '19세 테니스 신성' 안드레예바, 더식스 챔피언",
-        "summary": "인천 홀린 '19세 테니스 신성' 안드레예바, 더식스 챔피언",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘인천 홀린 '19세 테니스 신성' 안드레예바, 더식스 챔피언’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "현대모비스 베즐리, 26.5m 프로농구 최장거리 버저비터 쐈다!",
+        "summary": "현대모비스 베즐리, 26.5m 프로농구 최장거리 버저비터 쐈다!",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 2시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘현대모비스 베즐리, 26.5m 프로농구 최장거리 버저비터 쐈다!’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "매일경제",
-        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83Sk90YTctNC1XdDRvMnJYeEtTT2I4cTNDYWt6SjREa3Q0VmFzLUQ4SEZOeWFJT3FobGFfYXlWeFcwa1NVelkyelJHeXZmdk8yc1ZV?oc=5",
-        "published_at": "2026-12-27T07:57:14Z",
+        "source": "한겨레",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzU1NDdmdxQjNNcHRsb2FCaTd0UFJORElVY29oS3hSOXMzMThzTkRaS0ZONXBlTUJtTF9Zc1pXb200WEFCaTJHWXBpYlZ5WTVJdG5QWkdOTmpFME5lTnd4Qms1UDhFYkVpNFE?oc=5",
+        "published_at": "2026-12-27T11:12:00Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 4,
-          "report_count": 5,
-          "span_hours": 3.0,
-          "first_report_at": "2026-12-27T07:37:47Z",
-          "last_report_at": "2026-12-27T10:36:45Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DSm44RGlGbDJ0LWhIU1VqeGRTTm9pVFUyM2liRnJRRXJic0syeWFidVljZHdtcGc3NEVXU0VGSGpoekdYU3RHVUxPcw?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOFliVWNhc3UxWXNLRTdUNUh3MDQtTjJiaUkySHVIQks5VWdiNXYwNDhqQ0RIYjRPWHFJNWoxd2phTm1PY04wc3ZQZC0xVlpfMEp4amV3dHZNZ2lqNjBhUlNzZ05ZYzBWZ2ZHc3lzVnBzUm410gFmQVVfeXFMUGFSREZXekpfaXlDc0RLQWkyVkZ5S1c4ODQ1S0sybVBmZGRrZHNJRWZhRU1iRTh6c0pUdEluZmxWOGQzWTBSVlRDc1J6QlBKWldGcC1MLUprR00zbnRyVVB4ZG80T0JR?oc=5",
+          "report_count": 4,
+          "span_hours": 2.0,
+          "first_report_at": "2026-12-27T10:54:00Z",
+          "last_report_at": "2026-12-27T12:53:13Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazFVanVVcmZFRFhiazdHY0Q1TDl3ZzNNcm9OM2s0cGEyWEpYXzRPeGtteW5SUkQ5a2dST3NHeGMzN0VLbUdIZy1ld2xGWDNITmpQZnlodXJEV240MTBrREQxVEQwdDU5TnhuM3FvS0FmMEp4Zzg0TEQyU29sMElnekxXT2tCUQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aTY5T3hQYzV0V0M0Z2tSNmhmcDhLTUp5TkU3LTZ0ZjFUUVFqMDJLZFBvYjZnVDAwS1Bvb25BVmI3R1c4OEhUSzR6WFNxRDMzR1VOOVhB?oc=5",
           "sources": [
             {
-              "name": "동아일보",
-              "group": "donga.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOFliVWNhc3UxWXNLRTdUNUh3MDQtTjJiaUkySHVIQks5VWdiNXYwNDhqQ0RIYjRPWHFJNWoxd2phTm1PY04wc3ZQZC0xVlpfMEp4amV3dHZNZ2lqNjBhUlNzZ05ZYzBWZ2ZHc3lzVnBzUm410gFmQVVfeXFMUGFSREZXekpfaXlDc0RLQWkyVkZ5S1c4ODQ1S0sybVBmZGRrZHNJRWZhRU1iRTh6c0pUdEluZmxWOGQzWTBSVlRDc1J6QlBKWldGcC1MLUprR00zbnRyVVB4ZG80T0JR?oc=5",
-              "published_at": "2026-12-27T10:36:45Z",
-              "headline": "‘호랑이’ 사발렌카 잡고 ‘더 식스’ 우승…19세 테니스 신동 안드레예바"
+              "name": "중앙일보",
+              "group": "joongang.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aTY5T3hQYzV0V0M0Z2tSNmhmcDhLTUp5TkU3LTZ0ZjFUUVFqMDJLZFBvYjZnVDAwS1Bvb25BVmI3R1c4OEhUSzR6WFNxRDMzR1VOOVhB?oc=5",
+              "published_at": "2026-12-27T12:53:13Z",
+              "headline": "26.5m서 던진 공이 골인…베즐리, 프로농구 역대최장 버저비터"
             },
             {
-              "name": "국민일보",
-              "group": "kmib.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKeG1uOG1QU0tiMlV0Uy05Q3kycnYzdXJOdnpFUWdGVUxMVVY4U1RVSXpPQkRhN0JCeklTUGdEMFAyVkMxTXB3Z1F0RXhYb0owQTUtNVJBVUc?oc=5",
-              "published_at": "2026-12-27T08:41:28Z",
-              "headline": "세계 테니스 스타 총출동⋯19세 안드레예바 ‘더 식스’ 우승"
+              "name": "KBS 뉴스",
+              "group": "kbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QNEVhdU9faDJvU0E4TTktd2I5cDVQTUdWRDVTUEd6dXlscTlKY2E5THN6VXQ3bUU5ZmRQZHBzZG5EQUJpTTB5QXJFLVFlaFF5eEl2UmpfcTlhRENrSjdLaXJ2MGdJdw?oc=5",
+              "published_at": "2026-12-27T12:25:00Z",
+              "headline": "프로농구 베즐리 최장 거리 버저비터"
             },
             {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WlJfUFkyWC10Um5GNzdjTUNoWTVTczRpSnNwU25yTTZhV1I5cGdpX2JTR29xSy1sYldCMXBfNE5DT1dRTktMS3NtUnZ2MnREa3JvN2lMZWF6aTB0U3c?oc=5",
-              "published_at": "2026-12-27T08:06:23Z",
-              "headline": "국내 테니스 팬 홀린 안드레예바, \"와주셔서 감사합니다\" 한국어 인사"
+              "name": "한겨레",
+              "group": "hani.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzU1NDdmdxQjNNcHRsb2FCaTd0UFJORElVY29oS3hSOXMzMThzTkRaS0ZONXBlTUJtTF9Zc1pXb200WEFCaTJHWXBpYlZ5WTVJdG5QWkdOTmpFME5lTnd4Qms1UDhFYkVpNFE?oc=5",
+              "published_at": "2026-12-27T11:12:00Z",
+              "headline": "현대모비스 베즐리, 26.5m 프로농구 최장거리 버저비터 쐈다!"
             },
             {
-              "name": "매일경제",
-              "group": "mk.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83Sk90YTctNC1XdDRvMnJYeEtTT2I4cTNDYWt6SjREa3Q0VmFzLUQ4SEZOeWFJT3FobGFfYXlWeFcwa1NVelkyelJHeXZmdk8yc1ZV?oc=5",
-              "published_at": "2026-12-27T07:57:14Z",
-              "headline": "인천 홀린 '19세 테니스 신성' 안드레예바, 더식스 챔피언"
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazFVanVVcmZFRFhiazdHY0Q1TDl3ZzNNcm9OM2s0cGEyWEpYXzRPeGtteW5SUkQ5a2dST3NHeGMzN0VLbUdIZy1ld2xGWDNITmpQZnlodXJEV240MTBrREQxVEQwdDU5TnhuM3FvS0FmMEp4Zzg0TEQyU29sMElnekxXT2tCUQ?oc=5",
+              "published_at": "2026-12-27T10:54:00Z",
+              "headline": "26.5m 3점슛...현대모비스 베즐리, 잠실 SK전서 프로농구 역대 최장거리포"
             }
           ]
         }
@@ -1007,11 +949,11 @@
         0,
         4
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 14
+      "rank": 13
     },
     {
       "topic": {
@@ -1019,7 +961,7 @@
         "category": "스포츠",
         "title": "'설욕 벼른다' 女테니스 사발란카, 세계 1위 리바키나와 인천서 맞대결…네이버 X 현대카드 THE SIX' 준결승행",
         "summary": "'설욕 벼른다' 女테니스 사발란카, 세계 1위 리바키나와 인천서 맞대결…네이버 X 현대카드 THE SIX' 준결승행",
-        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 42시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 55시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘'설욕 벼른다' 女테니스 사발란카, 세계 1위 리바키나와 인천서 맞대결…네이버 X 현대카드 THE SIX' 준결승행’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "마이데일리",
@@ -1029,17 +971,17 @@
         "coverage": {
           "source_groups": 3,
           "report_count": 6,
-          "span_hours": 42.6,
+          "span_hours": 55.6,
           "first_report_at": "2026-12-25T12:48:58Z",
-          "last_report_at": "2026-12-27T07:27:47Z",
+          "last_report_at": "2026-12-27T20:22:00Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16TVd3MFl2YnNaaFNTcFRxTDNwOF9xLWRnLVJkY1BtLW1LWWJhejJGamJTZDFLdEZaNFE4bmFIYWo3NGpFTkRFa2NNRU9MbjcyZUJOeHNRY2hIVzhhUkNRWEVjdXd2Zw?oc=5",
           "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycUJIYlAxVDZjUUpWZVRaRWdWWTZEd1ExNlMteTg0VUdfcGpZNnZsZktjWmhkX1lMR3pIaDdud3ZXZlhNUURnS19XcmQ5RTFHZHVQTWZGU09lS29BZUppd0dtREgzS1VDcFHSAW9BVV95cUxNSjdTS2dXNGVBaG54N1JlQmt2cjJfcFl6NlJkNlVaQ1AxR0owNE9RQ3lYaTEzMDJia2tGYzNLR3BFNkd2bWtFXzhJUkJDMm9EOHV6dGFVd05VenVzdm1UdjUxM25FTFV3dlYzbTV0RTA?oc=5",
           "sources": [
             {
-              "name": "스타뉴스",
+              "name": "머니투데이",
               "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9acUVmSXhkcFpFcWYxMUZNUExCX2Jwb29UWDRSaXg4cFFNRXNIYzZ6U2NTODJmNmwwdGF0SGVsb21KdWxuUDN3elA1b19XRUszdHpGMTNzOHRja3hFamlWbmtpc1NTNFpETEZhWXFUb0lWWE1kZWc?oc=5",
-              "published_at": "2026-12-27T07:27:47Z",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycUJIYlAxVDZjUUpWZVRaRWdWWTZEd1ExNlMteTg0VUdfcGpZNnZsZktjWmhkX1lMR3pIaDdud3ZXZlhNUURnS19XcmQ5RTFHZHVQTWZGU09lS29BZUppd0dtREgzS1VDcFHSAW9BVV95cUxNSjdTS2dXNGVBaG54N1JlQmt2cjJfcFl6NlJkNlVaQ1AxR0owNE9RQ3lYaTEzMDJia2tGYzNLR3BFNkd2bWtFXzhJUkJDMm9EOHV6dGFVd05VenVzdm1UdjUxM25FTFV3dlYzbTV0RTA?oc=5",
+              "published_at": "2026-12-27T20:22:00Z",
               "headline": "[한번에쓱] '우승트로피는 테니스라켓!' 네이버x현대카드 THE SIX 우승한 안드레예바"
             },
             {
@@ -1065,11 +1007,11 @@
         1,
         1
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 15
+      "rank": 14
     },
     {
       "topic": {
@@ -1119,15 +1061,15 @@
       },
       "source_groups": 3,
       "daily_sources": [
-        0,
-        3,
+        1,
+        2,
         1
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 16
+      "rank": 15
     },
     {
       "topic": {
@@ -1181,11 +1123,127 @@
         2,
         1
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 16
+    },
+    {
+      "topic": {
+        "id": "68b6e4d2110b3243d8ac",
+        "category": "기술·과학",
+        "title": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”",
+        "summary": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”",
+        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 17시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+        "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+        "source": "KBS 뉴스",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZU0xUk5xWllPbzN0bk9lMWluOEJuMzBQT1BSekdFWjBsdGVxNU9jNUs4aExkYXJBRmRxNzNuSDFsd0piem1XWG9sa0NxNjVkLUpNUHNEekxpWlU?oc=5",
+        "published_at": "2026-12-25T12:17:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 5,
+          "span_hours": 17.2,
+          "first_report_at": "2026-12-24T22:22:54Z",
+          "last_report_at": "2026-12-25T15:34:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LS1FiV1ZlLXFSaE1nQV9xcndDNndKOUlzeFM2N3hNNzg1OXJfYkFCLU9MbnJPX1RZbkRyRXM4QURaVFFBTFUxN2RZMGpoTG51R0xVdUlGUm5hWEstNlhfYTRVNl9UX0FPTVRPM25CVVFkdmJ1WTRpRF91VdIBe0FVX3lxTE5lQTRJWklxR2F1RDV4bWtoV2dZWHhzSnJ1YUYyRWJxZk1KSzNVd1lIUk1JaXR3dFlvRVdMV1YtU1UtY3l0MDRKUjJBSXJDR1h1SHpXVzdfR05YVFpNZ3NsV3BkbzNaZm9LYmdmNi1uVEhGY3VpSDdpenI3WQ?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
+          "sources": [
+            {
+              "name": "조선일보",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
+              "published_at": "2026-12-25T15:34:00Z",
+              "headline": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결"
+            },
+            {
+              "name": "KBS 뉴스",
+              "group": "imbc.com",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZU0xUk5xWllPbzN0bk9lMWluOEJuMzBQT1BSekdFWjBsdGVxNU9jNUs4aExkYXJBRmRxNzNuSDFsd0piem1XWG9sa0NxNjVkLUpNUHNEekxpWlU?oc=5",
+              "published_at": "2026-12-25T12:17:00Z",
+              "headline": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”"
+            },
+            {
+              "name": "전자신문",
+              "group": "etnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tdHV2Y3Mya1FfNjh6V1ltOXVyMFZwWmR1d1Q4MjVTbHRiM3Rzekl5NzZrUGVXcEhHLUpNMVNEdFVrSlpvdWlVVmRjdVdudw?oc=5",
+              "published_at": "2026-12-25T02:32:00Z",
+              "headline": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        3,
+        0,
+        0
+      ],
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 17
+    },
+    {
+      "topic": {
+        "id": "beda6d127446c6658712",
+        "category": "스포츠",
+        "title": "MBK, 골프존카운티 매각 전 추가 배당금 받나",
+        "summary": "MBK, 골프존카운티 매각 전 추가 배당금 받나",
+        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 13시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘MBK, 골프존카운티 매각 전 추가 배당금 받나’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "지디넷코리아",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LanBsRkN4a1ZiV3JnX3R3YVkwNUxhdTBxQ05MalI3Wk1tQ1BVQUJ6OWhrdVJoZ3M2Q0hUX3oxaDJaMXYyODBJSUVFMTV5M1N1VkdyZjB3?oc=5",
+        "published_at": "2026-12-27T00:53:28Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 3,
+          "span_hours": 13.0,
+          "first_report_at": "2026-12-27T00:53:28Z",
+          "last_report_at": "2026-12-27T13:55:34Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LanBsRkN4a1ZiV3JnX3R3YVkwNUxhdTBxQ05MalI3Wk1tQ1BVQUJ6OWhrdVJoZ3M2Q0hUX3oxaDJaMXYyODBJSUVFMTV5M1N1VkdyZjB3?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12TkhNU05nbkltU25qV1p5Q29iRTVsbzlkYWk5dDI4TlpKdzlUQy04aFdfUE9ZM2U3REdYS3FoTmVqSmdDTUFscXM1MjY4LTRQbDVWVFJLR1JZUQ?oc=5",
+          "sources": [
+            {
+              "name": "한국경제",
+              "group": "hankyung.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12TkhNU05nbkltU25qV1p5Q29iRTVsbzlkYWk5dDI4TlpKdzlUQy04aFdfUE9ZM2U3REdYS3FoTmVqSmdDTUFscXM1MjY4LTRQbDVWVFJLR1JZUQ?oc=5",
+              "published_at": "2026-12-27T13:55:34Z",
+              "headline": "MBK, 2년 전 890억 받았는데…골프존 매각 앞두고 또 중간배당"
+            },
+            {
+              "name": "문화일보",
+              "group": "munhwa.com",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxalY3TW13bTVtZFFNZWlHVGVOQ3lJRFhJWjVQanFULVpGTGhEWGtaTzQ4aTZwSlIyYVd5bVF5RXlPRWh2MkhjNlh5NmJLQ1Rl?oc=5",
+              "published_at": "2026-12-27T09:23:01Z",
+              "headline": "빚은 1조원 육박하는데…MBK, 골프존카운티 팔기 전 또 배당 추진"
+            },
+            {
+              "name": "지디넷코리아",
+              "group": "zdnet.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LanBsRkN4a1ZiV3JnX3R3YVkwNUxhdTBxQ05MalI3Wk1tQ1BVQUJ6OWhrdVJoZ3M2Q0hUX3oxaDJaMXYyODBJSUVFMTV5M1N1VkdyZjB3?oc=5",
+              "published_at": "2026-12-27T00:53:28Z",
+              "headline": "MBK, 골프존카운티 매각 전 추가 배당금 받나"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        0,
+        0,
+        3
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 18
     },
     {
       "topic": {
@@ -1239,11 +1297,69 @@
         0,
         3
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 18
+      "rank": 19
+    },
+    {
+      "topic": {
+        "id": "8e2c90cca853a77c66b7",
+        "category": "스포츠",
+        "title": "인천 홀린 '19세 테니스 신성' 안드레예바, 더식스 챔피언",
+        "summary": "인천 홀린 '19세 테니스 신성' 안드레예바, 더식스 챔피언",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 8시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘인천 홀린 '19세 테니스 신성' 안드레예바, 더식스 챔피언’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "매일경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83Sk90YTctNC1XdDRvMnJYeEtTT2I4cTNDYWt6SjREa3Q0VmFzLUQ4SEZOeWFJT3FobGFfYXlWeFcwa1NVelkyelJHeXZmdk8yc1ZV?oc=5",
+        "published_at": "2026-12-27T07:57:14Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 3,
+          "report_count": 4,
+          "span_hours": 8.6,
+          "first_report_at": "2026-12-26T23:31:48Z",
+          "last_report_at": "2026-12-27T08:06:23Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMkhYc1dFWGplVXdydmxyenZoTnBLdlVlRXNjcEI2ZmY3ZTRpMXphSHFzT3U1VnZvOE5mV3A0NWZCeTVjTDktbDJJTEdPUFAxZHlFSFVweHBkektBeGZ5X09ZQnhMakh1MUHSAW9BVV95cUxPR0ZvWElPMXowT211YVA0TzFkYU5yYnZJaGJoMzhsdXE0ZFFuVHhxc2dtS2ZHcGdtMDZueUFNa1lwdEpnSVU0TXlSd29CeHhHb2dWZTZLaDhnSFJQeGdxUHgwYTN2YkJ5MHBjdmZaREk?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WlJfUFkyWC10Um5GNzdjTUNoWTVTczRpSnNwU25yTTZhV1I5cGdpX2JTR29xSy1sYldCMXBfNE5DT1dRTktMS3NtUnZ2MnREa3JvN2lMZWF6aTB0U3c?oc=5",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "group": "wire:뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WlJfUFkyWC10Um5GNzdjTUNoWTVTczRpSnNwU25yTTZhV1I5cGdpX2JTR29xSy1sYldCMXBfNE5DT1dRTktMS3NtUnZ2MnREa3JvN2lMZWF6aTB0U3c?oc=5",
+              "published_at": "2026-12-27T08:06:23Z",
+              "headline": "국내 테니스 팬 홀린 안드레예바, \"와주셔서 감사합니다\" 한국어 인사"
+            },
+            {
+              "name": "매일경제",
+              "group": "mk.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83Sk90YTctNC1XdDRvMnJYeEtTT2I4cTNDYWt6SjREa3Q0VmFzLUQ4SEZOeWFJT3FobGFfYXlWeFcwa1NVelkyelJHeXZmdk8yc1ZV?oc=5",
+              "published_at": "2026-12-27T07:57:14Z",
+              "headline": "인천 홀린 '19세 테니스 신성' 안드레예바, 더식스 챔피언"
+            },
+            {
+              "name": "머니투데이",
+              "group": "mt.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMkhYc1dFWGplVXdydmxyenZoTnBLdlVlRXNjcEI2ZmY3ZTRpMXphSHFzT3U1VnZvOE5mV3A0NWZCeTVjTDktbDJJTEdPUFAxZHlFSFVweHBkektBeGZ5X09ZQnhMakh1MUHSAW9BVV95cUxPR0ZvWElPMXowT211YVA0TzFkYU5yYnZJaGJoMzhsdXE0ZFFuVHhxc2dtS2ZHcGdtMDZueUFNa1lwdEpnSVU0TXlSd29CeHhHb2dWZTZLaDhnSFJQeGdxUHgwYTN2YkJ5MHBjdmZaREk?oc=5",
+              "published_at": "2026-12-26T23:31:48Z",
+              "headline": "'제2의 샤라포바' 19세 테니스 천재 안드레예바, 벤치 옆 거대한 인형의 비밀... \"팬들에게 얼마나 사랑받는지 느낀다\" [인천 현장]"
+            }
+          ]
+        }
+      },
+      "source_groups": 3,
+      "daily_sources": [
+        0,
+        0,
+        3
+      ],
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 20
     },
     {
       "topic": {
@@ -1297,69 +1413,11 @@
         0,
         3
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 19
-    },
-    {
-      "topic": {
-        "id": "481cfe063635ec480494",
-        "category": "스포츠",
-        "title": "26.5m 3점슛...현대모비스 베즐리, 프로농구 역대 최장거리포",
-        "summary": "26.5m 3점슛...현대모비스 베즐리, 프로농구 역대 최장거리포",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘26.5m 3점슛...현대모비스 베즐리, 프로농구 역대 최장거리포’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "조선일보",
-        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazFVanVVcmZFRFhiazdHY0Q1TDl3ZzNNcm9OM2s0cGEyWEpYXzRPeGtteW5SUkQ5a2dST3NHeGMzN0VLbUdIZy1ld2xGWDNITmpQZnlodXJEV240MTBrREQxVEQwdDU5TnhuM3FvS0FmMEp4Zzg0TEQyU29sMElnekxXT2tCUQ?oc=5",
-        "published_at": "2026-12-27T07:31:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 3,
-          "report_count": 3,
-          "span_hours": 5.4,
-          "first_report_at": "2026-12-27T07:31:00Z",
-          "last_report_at": "2026-12-27T12:53:13Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazFVanVVcmZFRFhiazdHY0Q1TDl3ZzNNcm9OM2s0cGEyWEpYXzRPeGtteW5SUkQ5a2dST3NHeGMzN0VLbUdIZy1ld2xGWDNITmpQZnlodXJEV240MTBrREQxVEQwdDU5TnhuM3FvS0FmMEp4Zzg0TEQyU29sMElnekxXT2tCUQ?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aTY5T3hQYzV0V0M0Z2tSNmhmcDhLTUp5TkU3LTZ0ZjFUUVFqMDJLZFBvYjZnVDAwS1Bvb25BVmI3R1c4OEhUSzR6WFNxRDMzR1VOOVhB?oc=5",
-          "sources": [
-            {
-              "name": "중앙일보",
-              "group": "joongang.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aTY5T3hQYzV0V0M0Z2tSNmhmcDhLTUp5TkU3LTZ0ZjFUUVFqMDJLZFBvYjZnVDAwS1Bvb25BVmI3R1c4OEhUSzR6WFNxRDMzR1VOOVhB?oc=5",
-              "published_at": "2026-12-27T12:53:13Z",
-              "headline": "26.5m서 던진 공이 골인…베즐리, 프로농구 역대최장 버저비터"
-            },
-            {
-              "name": "한겨레",
-              "group": "hani.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzU1NDdmdxQjNNcHRsb2FCaTd0UFJORElVY29oS3hSOXMzMThzTkRaS0ZONXBlTUJtTF9Zc1pXb200WEFCaTJHWXBpYlZ5WTVJdG5QWkdOTmpFME5lTnd4Qms1UDhFYkVpNFE?oc=5",
-              "published_at": "2026-12-27T11:12:00Z",
-              "headline": "현대모비스 베즐리, 26.5m 프로농구 최장거리 버저비터 쐈다!"
-            },
-            {
-              "name": "조선일보",
-              "group": "chosun.com",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazFVanVVcmZFRFhiazdHY0Q1TDl3ZzNNcm9OM2s0cGEyWEpYXzRPeGtteW5SUkQ5a2dST3NHeGMzN0VLbUdIZy1ld2xGWDNITmpQZnlodXJEV240MTBrREQxVEQwdDU5TnhuM3FvS0FmMEp4Zzg0TEQyU29sMElnekxXT2tCUQ?oc=5",
-              "published_at": "2026-12-27T07:31:00Z",
-              "headline": "26.5m 3점슛...현대모비스 베즐리, 프로농구 역대 최장거리포"
-            }
-          ]
-        }
-      },
-      "source_groups": 3,
-      "daily_sources": [
-        0,
-        0,
-        3
-      ],
-      "tracking_hours": 15.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 20
+      "rank": 21
     },
     {
       "topic": {
@@ -1410,14 +1468,14 @@
       "source_groups": 3,
       "daily_sources": [
         0,
-        0,
+        1,
         3
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 21
+      "rank": 22
     },
     {
       "topic": {
@@ -1425,7 +1483,7 @@
         "category": "스포츠",
         "title": "'前 KIA' 위즈덤, 일본프로야구 한신 타이거즈 입단",
         "summary": "'前 KIA' 위즈덤, 일본프로야구 한신 타이거즈 입단",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
         "opener": "‘'前 KIA' 위즈덤, 일본프로야구 한신 타이거즈 입단’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
         "source": "뉴스1",
@@ -1434,18 +1492,18 @@
         "evidence": "headline",
         "coverage": {
           "source_groups": 3,
-          "report_count": 3,
+          "report_count": 4,
           "span_hours": 0.9,
           "first_report_at": "2026-12-26T23:34:43Z",
-          "last_report_at": "2026-12-27T00:25:52Z",
+          "last_report_at": "2026-12-27T00:26:44Z",
           "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QWlJNQnE1UURZTTdRMVROWDZacXduVjJTYUNfeEJQNmllb1R2aXVLNnFUemJvMWpwazNnR2xQQWVDbm00ellIS2VKcVF1dzlCWUNaNkRRbm5aZVnSAWBBVV95cUxNM2VONnRlRHpBU3ZsdDJQcEhUTjJKTVRJZFNVczFZeXJpUWhXRVBBd2ppcjFVaXU2Q1UtQVQ5NWV4TkZwNWpIN1M1bHllR0tiR18xVEtnNklHWnhfOWV3VmI?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KVjJ2T0xoSVNoTUdDUXJwZE14TndXOHZLejZwTGVIV2tsT2Nhby1QQUFxckRjMjJHd2p4UGFQWV94WGxsRDBvbHZXYWpwNzR0Q0w5N1RxQTh4eFBmeW1uZtIBeEFVX3lxTE1TR25LdEw5bURRVTdKU2FSUV81VGdja1JwZ1VDbDVhQVVJYzVtUW5oYzVLSHprenk4RzhIN2dFMXZkYXV2eUxEeGhvNnFDbklNNkhhem9iQzdWWG9BWDVLQnhrZkc0d3FTbWRzczBLQWFqVlA3ZE5xXw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tY1RRX3ozenl5Qm1zZ2dyWXlVZ2tIUGsxaTBfWGZDOUxjN2t1RFphNFJrY0pqamgxeGdiV0dBTGxGSlZhTzFuV05LV0VSNnI1QjhSMzV4NlVnQQ?oc=5",
           "sources": [
             {
-              "name": "뉴시스",
-              "group": "wire:뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KVjJ2T0xoSVNoTUdDUXJwZE14TndXOHZLejZwTGVIV2tsT2Nhby1QQUFxckRjMjJHd2p4UGFQWV94WGxsRDBvbHZXYWpwNzR0Q0w5N1RxQTh4eFBmeW1uZtIBeEFVX3lxTE1TR25LdEw5bURRVTdKU2FSUV81VGdja1JwZ1VDbDVhQVVJYzVtUW5oYzVLSHprenk4RzhIN2dFMXZkYXV2eUxEeGhvNnFDbklNNkhhem9iQzdWWG9BWDVLQnhrZkc0d3FTbWRzczBLQWFqVlA3ZE5xXw?oc=5",
-              "published_at": "2026-12-27T00:25:52Z",
+              "name": "파이낸셜뉴스",
+              "group": "fnnews.com",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tY1RRX3ozenl5Qm1zZ2dyWXlVZ2tIUGsxaTBfWGZDOUxjN2t1RFphNFJrY0pqamgxeGdiV0dBTGxGSlZhTzFuV05LV0VSNnI1QjhSMzV4NlVnQQ?oc=5",
+              "published_at": "2026-12-27T00:26:44Z",
               "headline": "KIA에서 뛰었던 위즈덤, 일본프로야구로 향한다…한신과 1년 계약"
             },
             {
@@ -1471,11 +1529,11 @@
         0,
         3
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 22
+      "rank": 23
     },
     {
       "topic": {
@@ -1529,58 +1587,7 @@
         3,
         0
       ],
-      "tracking_hours": 15.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 23
-    },
-    {
-      "topic": {
-        "id": "9bcbc0f54438c961fe34",
-        "category": "연예",
-        "title": "스트레이 키즈 리노, 첫 솔로 앨범 타이틀곡명은 ‘You or Nothing’!···‘궁’ 박소희 작가가 그린 ...",
-        "summary": "스트레이 키즈 리노, 첫 솔로 앨범 타이틀곡명은 ‘You or Nothing’!···‘궁’ 박소희 작가가 그린 ...",
-        "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 55시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘스트레이 키즈 리노, 첫 솔로 앨범 타이틀곡명은 ‘You or Nothing’!···‘궁’ 박소희 작가가 그린 ...’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-        "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-        "source": "스포츠경향",
-        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jdnk3NkxrR3QxRlNBSk9zSER6bVpsX3VVeXdTbUtSQWs0ZEp5UDUyMlRHT01ocFBiaUh5TWwyNWVSbE5BRlB1eE5GRDIzRG5aUVdDZ3g5ZTlhSklmNlHSAWNBVV95cUxQQ1M0SEJ3MUtXZkp2akgycldrOE0yVDR3eVhNaFZDRXJNYVlWZVFOT0pYWE9HXy1uWUw5TFhMNW5LZTRaR19raDBFSnlCb2dYeFZ0UHFTM2pOa0hEOGVhQ04tZ2M?oc=5",
-        "published_at": "2026-12-27T00:52:00Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 2,
-          "report_count": 2,
-          "span_hours": 55.6,
-          "first_report_at": "2026-12-24T17:16:05Z",
-          "last_report_at": "2026-12-27T00:52:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fdmhnQk5EN1dsamJuZmNhUm5UdHJGTVZsRGlBdzZZWUNSNGRaNERaZ2cxUkwzSHp3akltQ0g4aXQ1ZWVhcVM3eFltLVJsaXZYOUtEbmllTk4yOTV3NnVzeHZYZTQ0SXVs0gFuQVVfeXFMTXVoY191UnJvOXFHaEFFb09kSndsWHJ1Q0ZXZlg2d2wyWXlkaUk0NkhVM01NVWkwNHRFRloyQVBIWGJuaWV3RmdiVmw2ckRmRFUyaHFxMXhqbHM0cWw5ZnBmcWdHa0NvUWFydWMtY2c?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jdnk3NkxrR3QxRlNBSk9zSER6bVpsX3VVeXdTbUtSQWs0ZEp5UDUyMlRHT01ocFBiaUh5TWwyNWVSbE5BRlB1eE5GRDIzRG5aUVdDZ3g5ZTlhSklmNlHSAWNBVV95cUxQQ1M0SEJ3MUtXZkp2akgycldrOE0yVDR3eVhNaFZDRXJNYVlWZVFOT0pYWE9HXy1uWUw5TFhMNW5LZTRaR19raDBFSnlCb2dYeFZ0UHFTM2pOa0hEOGVhQ04tZ2M?oc=5",
-          "sources": [
-            {
-              "name": "스포츠경향",
-              "group": "khan.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jdnk3NkxrR3QxRlNBSk9zSER6bVpsX3VVeXdTbUtSQWs0ZEp5UDUyMlRHT01ocFBiaUh5TWwyNWVSbE5BRlB1eE5GRDIzRG5aUVdDZ3g5ZTlhSklmNlHSAWNBVV95cUxQQ1M0SEJ3MUtXZkp2akgycldrOE0yVDR3eVhNaFZDRXJNYVlWZVFOT0pYWE9HXy1uWUw5TFhMNW5LZTRaR19raDBFSnlCb2dYeFZ0UHFTM2pOa0hEOGVhQ04tZ2M?oc=5",
-              "published_at": "2026-12-27T00:52:00Z",
-              "headline": "스트레이 키즈 리노, 첫 솔로 앨범 타이틀곡명은 ‘You or Nothing’!···‘궁’ 박소희 작가가 그린 ..."
-            },
-            {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fdmhnQk5EN1dsamJuZmNhUm5UdHJGTVZsRGlBdzZZWUNSNGRaNERaZ2cxUkwzSHp3akltQ0g4aXQ1ZWVhcVM3eFltLVJsaXZYOUtEbmllTk4yOTV3NnVzeHZYZTQ0SXVs0gFuQVVfeXFMTXVoY191UnJvOXFHaEFFb09kSndsWHJ1Q0ZXZlg2d2wyWXlkaUk0NkhVM01NVWkwNHRFRloyQVBIWGJuaWV3RmdiVmw2ckRmRFUyaHFxMXhqbHM0cWw5ZnBmcWdHa0NvUWFydWMtY2c?oc=5",
-              "published_at": "2026-12-24T17:16:05Z",
-              "headline": "스트레이 키즈 리노, 첫 스페셜 솔로 앨범 트레일러 유튜브 트렌딩 1위"
-            }
-          ]
-        }
-      },
-      "source_groups": 2,
-      "daily_sources": [
-        1,
-        0,
-        1
-      ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1588,39 +1595,39 @@
     },
     {
       "topic": {
-        "id": "56a371350ec9b10acc3a",
+        "id": "3fcdf73a9a6eec57a9e5",
         "category": "스포츠",
-        "title": "KBO 진출설 돌았던 161km 파이어볼러…그러나 결국 한국은 아니었다, 日 오릭스 입단",
-        "summary": "KBO 진출설 돌았던 161km 파이어볼러…그러나 결국 한국은 아니었다, 日 오릭스 입단",
-        "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 55시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘KBO 진출설 돌았던 161km 파이어볼러…그러나 결국 한국은 아니었다, 日 오릭스 입단’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "title": "[오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직면...박싱데이 결장자 줄줄이 확정, 히샬리송 이탈까지 발생",
+        "summary": "[오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직면...박싱데이 결장자 줄줄이 확정, 히샬리송 이탈까지 발생",
+        "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 58시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘[오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직면...박싱데이 결장자 줄줄이 확정, 히샬리송 이탈까지 발생’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
         "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "SPOTV NEWS",
-        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84bmpHekNoZ3ExazAxcDhXa2ZUbU9ocDFCV3VtVkxfdnotT192X1E5LTZMalRQbzlZeVZaY055Q0xqUTBMakM3SXBFZEpyOFBXWHdVOHNVQU1ReS1rc09jTjBlOXpCUmVTMGFSTURiME4?oc=5",
-        "published_at": "2026-12-27T04:10:00Z",
+        "source": "스포츠조선",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMWJoN04xdTdLQ2pLMlNhbVIwSE55d3U4WlRDdHJ2WHNLU3VicEh3R2xObWI5c21ycDQ1b0FTSG1lVFhYem9uU3pmNndOeGtid0pMcDB0MFYyblBPNTlpbWJqNXkwa3NYR1VfY291Wk9ZQVdKQjlwMEZzbU5zZw?oc=5",
+        "published_at": "2026-12-25T06:34:22Z",
         "evidence": "headline",
         "coverage": {
           "source_groups": 2,
-          "report_count": 3,
-          "span_hours": 55.0,
-          "first_report_at": "2026-12-24T21:08:00Z",
-          "last_report_at": "2026-12-27T04:10:00Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43cG53M3JXeTVEajVmMl9Hdjd1TnFJaDNhSGY1VmduZk5zdkVwZWs5cVhjeXJUVVFQSUlYLUpROEVjNVA0cGkxTkE5di1vVnUyUkJ0Wmp6LXdCUDdwckhyWDlsYlZ1N2tDekHSAW9BVV95cUxOeUpRVmpTSnBEcnpFa1gzeHd6Z0hQUVNNY2NwMXhCR3ViamFaR2pUMkEtTkZaeFpKb1kwREp2Q252Sl94ampreWZvZzVqdkFMRkdHUGZjSjdjYnZhV1FtX1NWMW5tbXFubG1wY1R1cmM?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84bmpHekNoZ3ExazAxcDhXa2ZUbU9ocDFCV3VtVkxfdnotT192X1E5LTZMalRQbzlZeVZaY055Q0xqUTBMakM3SXBFZEpyOFBXWHdVOHNVQU1ReS1rc09jTjBlOXpCUmVTMGFSTURiME4?oc=5",
+          "report_count": 2,
+          "span_hours": 58.0,
+          "first_report_at": "2026-12-25T06:34:22Z",
+          "last_report_at": "2026-12-27T16:36:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMWJoN04xdTdLQ2pLMlNhbVIwSE55d3U4WlRDdHJ2WHNLU3VicEh3R2xObWI5c21ycDQ1b0FTSG1lVFhYem9uU3pmNndOeGtid0pMcDB0MFYyblBPNTlpbWJqNXkwa3NYR1VfY291Wk9ZQVdKQjlwMEZzbU5zZw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51cG5XWGRIN3BWZlNrV2o2dWUxY1RWaV92RkFDY3piNElGdTRrMkNnMVl0STNnWXhMM1BCUmdwQTdHYTVIcVd5cDdlR3VwZ2lyOHFURzFjeGtIc05CVWdSaQ?oc=5",
           "sources": [
             {
-              "name": "SPOTV NEWS",
-              "group": "spotvnews.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84bmpHekNoZ3ExazAxcDhXa2ZUbU9ocDFCV3VtVkxfdnotT192X1E5LTZMalRQbzlZeVZaY055Q0xqUTBMakM3SXBFZEpyOFBXWHdVOHNVQU1ReS1rc09jTjBlOXpCUmVTMGFSTURiME4?oc=5",
-              "published_at": "2026-12-27T04:10:00Z",
-              "headline": "KBO 진출설 돌았던 161km 파이어볼러…그러나 결국 한국은 아니었다, 日 오릭스 입단"
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51cG5XWGRIN3BWZlNrV2o2dWUxY1RWaV92RkFDY3piNElGdTRrMkNnMVl0STNnWXhMM1BCUmdwQTdHYTVIcVd5cDdlR3VwZ2lyOHFURzFjeGtIc05CVWdSaQ?oc=5",
+              "published_at": "2026-12-27T16:36:00Z",
+              "headline": "'MLS 사무국 공식발표' 손흥민 '리그 첫 골'→LA FC '엘 트라피코' 3-0 완승, 2026년 LA FC 최고의 순간 선정...\"가장 인상적인 경기\""
             },
             {
-              "name": "머니투데이",
-              "group": "mt.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43cG53M3JXeTVEajVmMl9Hdjd1TnFJaDNhSGY1VmduZk5zdkVwZWs5cVhjeXJUVVFQSUlYLUpROEVjNVA0cGkxTkE5di1vVnUyUkJ0Wmp6LXdCUDdwckhyWDlsYlZ1N2tDekHSAW9BVV95cUxOeUpRVmpTSnBEcnpFa1gzeHd6Z0hQUVNNY2NwMXhCR3ViamFaR2pUMkEtTkZaeFpKb1kwREp2Q252Sl94ampreWZvZzVqdkFMRkdHUGZjSjdjYnZhV1FtX1NWMW5tbXFubG1wY1R1cmM?oc=5",
-              "published_at": "2026-12-24T21:08:00Z",
-              "headline": "[오피셜] KBO 드래프트 탈락→바로 현역 입대→마침내 두산 유니폼 입었다! '152㎞ 우완 파이어볼러' 전격 입단"
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMWJoN04xdTdLQ2pLMlNhbVIwSE55d3U4WlRDdHJ2WHNLU3VicEh3R2xObWI5c21ycDQ1b0FTSG1lVFhYem9uU3pmNndOeGtid0pMcDB0MFYyblBPNTlpbWJqNXkwa3NYR1VfY291Wk9ZQVdKQjlwMEZzbU5zZw?oc=5",
+              "published_at": "2026-12-25T06:34:22Z",
+              "headline": "[오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직면...박싱데이 결장자 줄줄이 확정, 히샬리송 이탈까지 발생"
             }
           ]
         }
@@ -1631,7 +1638,7 @@
         0,
         1
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1682,7 +1689,7 @@
         0,
         1
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
@@ -1733,62 +1740,11 @@
         0,
         1
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
       "rank": 27
-    },
-    {
-      "topic": {
-        "id": "b9bf3db1d4c2f5e72219",
-        "category": "스포츠",
-        "title": "프로농구 정관장, 부상 악재 딛고 DB에 역전승…단독 선두 도약(종합)",
-        "summary": "프로농구 정관장, 부상 악재 딛고 DB에 역전승…단독 선두 도약(종합)",
-        "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 44시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-        "opener": "‘프로농구 정관장, 부상 악재 딛고 DB에 역전승…단독 선두 도약(종합)’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
-        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-        "source": "뉴스1",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGx3d2pNRGotT1lfRmQ5ejQ4cE5nUG9aRHBBOXhWSERza2h5OXhTdmZqT1RUUE5FWFNqZngzQzFCSmxUUGVVTzFvT3NuN0hPaTJQNWo5TWxVZw?oc=5",
-        "published_at": "2026-12-26T09:56:27Z",
-        "evidence": "headline",
-        "coverage": {
-          "source_groups": 2,
-          "report_count": 5,
-          "span_hours": 44.7,
-          "first_report_at": "2026-12-24T13:13:12Z",
-          "last_report_at": "2026-12-26T09:56:27Z",
-          "first_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WVHlWWW1GbWRHaTkxNm55TmlKUXc1MkdNdkxId2RxNGNEWnJzbUFRYi1FUUtjaENaZU0zTl9LclBHN1JsQlNDN2U4cnpBM18zUGM5RGFXMEFmZGIxMTAzdmVMMUd3SkpoV0E?oc=5",
-          "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGx3d2pNRGotT1lfRmQ5ejQ4cE5nUG9aRHBBOXhWSERza2h5OXhTdmZqT1RUUE5FWFNqZngzQzFCSmxUUGVVTzFvT3NuN0hPaTJQNWo5TWxVZw?oc=5",
-          "sources": [
-            {
-              "name": "뉴스1",
-              "group": "wire:뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGx3d2pNRGotT1lfRmQ5ejQ4cE5nUG9aRHBBOXhWSERza2h5OXhTdmZqT1RUUE5FWFNqZngzQzFCSmxUUGVVTzFvT3NuN0hPaTJQNWo5TWxVZw?oc=5",
-              "published_at": "2026-12-26T09:56:27Z",
-              "headline": "프로농구 정관장, 부상 악재 딛고 DB에 역전승…단독 선두 도약(종합)"
-            },
-            {
-              "name": "연합뉴스",
-              "group": "sbs.co.kr",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KUVU2UHlPS21SQ194ajlWcXc5cGhRY3p6cnMwcmh6Tmo2U1pmOWktdDBOT1ZtaWN2M1RsOFk1QnB2VktkUnRDaWROTnpoSGdYUWt4SmF3enM1X0XSAWBBVV95cUxNNFhoSnZDeWVWRUR2NTdSUlhCcVhXTFJxYVZoUGE1N1R5N1ZTRHJvZ2lOekYxMkxfbTAya0x0SGpUSGRXUWlJYnNiS0J1aXQ5RWdSMUowTE9hOGxpcmF3VFg?oc=5",
-              "published_at": "2026-12-26T09:37:56Z",
-              "headline": "프로농구 정관장, 부상 공백 딛고 DB에 역전승…단독 선두로(종합)"
-            }
-          ]
-        }
-      },
-      "source_groups": 2,
-      "daily_sources": [
-        1,
-        2,
-        0
-      ],
-      "tracking_hours": 15.3,
-      "comparison_ready": false,
-      "growth_percent": null,
-      "signal": "collecting",
-      "rank": 28
     },
     {
       "topic": {
@@ -1835,11 +1791,11 @@
         0,
         1
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
-      "rank": 29
+      "rank": 28
     },
     {
       "topic": {
@@ -1883,10 +1839,61 @@
       "source_groups": 2,
       "daily_sources": [
         1,
-        0,
-        1
+        1,
+        0
       ],
-      "tracking_hours": 15.3,
+      "tracking_hours": 0.0,
+      "comparison_ready": false,
+      "growth_percent": null,
+      "signal": "collecting",
+      "rank": 29
+    },
+    {
+      "topic": {
+        "id": "348bc53f34c3be7339c7",
+        "category": "스포츠",
+        "title": "[오피셜] 손흥민 월드컵 이후 첫 득점, 엘 트라피코서 완승…LAFC 2026 시즌 최고의 순간 선정",
+        "summary": "[오피셜] 손흥민 월드컵 이후 첫 득점, 엘 트라피코서 완승…LAFC 2026 시즌 최고의 순간 선정",
+        "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 36시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+        "opener": "‘[오피셜] 손흥민 월드컵 이후 첫 득점, 엘 트라피코서 완승…LAFC 2026 시즌 최고의 순간 선정’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+        "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
+        "source": "마이데일리",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pR1cxZ3FnT0pSd0o5aGZ4UUpiaHFSYk1qbVJHczBIZnM3Unp3LXExR3N3MkJnblNIaXNadUtPVUFqZXpJRUhVTzRoQlpmbWVHQjBuTS1zQVZTNTgtbnRSTw?oc=5",
+        "published_at": "2026-12-26T18:02:00Z",
+        "evidence": "headline",
+        "coverage": {
+          "source_groups": 2,
+          "report_count": 2,
+          "span_hours": 36.6,
+          "first_report_at": "2026-12-25T05:24:29Z",
+          "last_report_at": "2026-12-26T18:02:00Z",
+          "first_report_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40NlZuNjJoLTFCcnN6bXdtdjljcUY3bER2WVNHZkNRSm5rYlJUQXVacUstdUxuTUlhcS1TWkUybDhia1Fad2lIMWtmYWRScVpkSm1RVmJlYkZlVWFtVXBRcEVnRFRadjhGMm5OTVlHRlF5STNKajZOV1FmUVYwZw?oc=5",
+          "last_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pR1cxZ3FnT0pSd0o5aGZ4UUpiaHFSYk1qbVJHczBIZnM3Unp3LXExR3N3MkJnblNIaXNadUtPVUFqZXpJRUhVTzRoQlpmbWVHQjBuTS1zQVZTNTgtbnRSTw?oc=5",
+          "sources": [
+            {
+              "name": "마이데일리",
+              "group": "mydaily.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pR1cxZ3FnT0pSd0o5aGZ4UUpiaHFSYk1qbVJHczBIZnM3Unp3LXExR3N3MkJnblNIaXNadUtPVUFqZXpJRUhVTzRoQlpmbWVHQjBuTS1zQVZTNTgtbnRSTw?oc=5",
+              "published_at": "2026-12-26T18:02:00Z",
+              "headline": "[오피셜] 손흥민 월드컵 이후 첫 득점, 엘 트라피코서 완승…LAFC 2026 시즌 최고의 순간 선정"
+            },
+            {
+              "name": "스포츠조선",
+              "group": "chosun.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40NlZuNjJoLTFCcnN6bXdtdjljcUY3bER2WVNHZkNRSm5rYlJUQXVacUstdUxuTUlhcS1TWkUybDhia1Fad2lIMWtmYWRScVpkSm1RVmJlYkZlVWFtVXBRcEVnRFRadjhGMm5OTVlHRlF5STNKajZOV1FmUVYwZw?oc=5",
+              "published_at": "2026-12-25T05:24:29Z",
+              "headline": "손흥민 날벼락, 두 시즌 우승 도전 대실패→LAFC 슈퍼스타 듀오까지 와해 조짐...'흥부듀오' 부앙가 이적 시그널, 멕시코 명문 영입 관심"
+            }
+          ]
+        }
+      },
+      "source_groups": 2,
+      "daily_sources": [
+        1,
+        1,
+        0
+      ],
+      "tracking_hours": 0.0,
       "comparison_ready": false,
       "growth_percent": null,
       "signal": "collecting",
