@@ -2,14 +2,14 @@
   "schema_version": 4,
   "region": "KR",
   "edition": "daily",
-  "updated_at": "2026-12-31T14:29:01.635954Z",
+  "updated_at": "2026-12-31T23:32:23.769760Z",
   "cards": [
     {
       "id": "df6f59c040a410469228",
       "category": "문화·예술",
       "title": "'스포츠·공연 복합형 돔구장' 후보지로 부산·인천 선정",
       "summary": "'스포츠·공연 복합형 돔구장' 후보지로 부산·인천 선정",
-      "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 7시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "수집 범위에서 관련 보도 7개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 11시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
       "opener": "‘'스포츠·공연 복합형 돔구장' 후보지로 부산·인천 선정’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
       "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
       "source": "YTN",
@@ -17,14 +17,21 @@
       "published_at": "2026-12-31T08:21:00Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 4,
-        "report_count": 5,
-        "span_hours": 7.2,
+        "source_groups": 5,
+        "report_count": 7,
+        "span_hours": 11.5,
         "first_report_at": "2026-12-31T01:12:00Z",
-        "last_report_at": "2026-12-31T08:21:00Z",
+        "last_report_at": "2026-12-31T12:44:00Z",
         "first_report_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XbmVjTWRQZ3VsWDR1Mmp3Mm5XQlkxck53bWo0STUwRUF3WWZZTXZEUzhhT2xweHN1Z1p1dGE2WkhRcmlsRHdJUnZWdVB1U3dJTmphUUpFeXF1b3h3ek1PRXNsTEQ2M040cm1jVG5TRTVLMFR0a0HSAWZBVV95cUxPZjF1TEhTRlViaHRuTTBQZGVQZnpuSm1UV3pKOUJmU004VkFrS3M3cTN5SUx4VEtPUERrdUR5eFVSdXI0dTUtZEZuN2doSExjU1lWTlEwM1ktVTNnWHU4Y0FaY0VxNmc?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yT1RONkxNYVQySmpJZHRtNnVuNXpMblM5bUVmSTVyU3JydndQTUMtZmUxTDVSQkFSUVh2WGVkZHJLV3czWUZYTkhMNWQzM05xc1h5QWNlNTB0QkloZkFXTkZYUEEzTGs3SVhGOTI3bw?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RUhGbDYtTmVSajlsT0liRG1OY1hmMVRDUWdFVmEyN3NsMkdocXA3aHZxM3F0QTkzOW1jNFhpbWZVSDRHSmE5X2pwaVl2ZFc4cEZIQ093V0hyd1U?oc=5",
         "sources": [
+          {
+            "name": "KBS 뉴스",
+            "group": "kbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RUhGbDYtTmVSajlsT0liRG1OY1hmMVRDUWdFVmEyN3NsMkdocXA3aHZxM3F0QTkzOW1jNFhpbWZVSDRHSmE5X2pwaVl2ZFc4cEZIQ093V0hyd1U?oc=5",
+            "published_at": "2026-12-31T12:44:00Z",
+            "headline": "스포츠·공연 다 된다…‘한국형’ 돔구장 부산·인천으로"
+          },
           {
             "name": "YTN",
             "group": "ytn.co.kr",
@@ -40,11 +47,11 @@
             "headline": "'스포츠·공연' 돔구장‥부산 북항·인천 문학 선정"
           },
           {
-            "name": "KBS 뉴스",
-            "group": "kbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jQ2tLTHBEUi1QTXIza1d4RUExTWNyZHNodjhnX25HZ05VRThCVjZacFlGUTBUSlROYWlxcUFJckQzaDRNTzlPcXR0NlRKMVB0WVRSQXRxNjRsNGs?oc=5",
-            "published_at": "2026-12-31T01:16:00Z",
-            "headline": "스포츠·공연 복합형 돔구장 후보지에 부산 북항·인천 문학경기장 선정"
+            "name": "연합뉴스",
+            "group": "wire:연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GTHBHYVFhdEZkT3JhTF8xWlFwZ0ZMbDJNbHpSb0tnRktJYTJlVTNhbWNpZXFIWC05QWgxMWp0SGxRc0dYaWd6alVNX1BtS3V3bExaOXJndHR6U2PSAWBBVV95cUxPNGJwYjVud1JOcHdiTHdnanZRQi11VWljVjVQZUtlVFVnZmFuZWJ5Vm54Z3pnNVp5cmxDYllHX0VORHREMVJlaEQ5OHdrRktfSTNJZ0p3TTRPSHZOTkNxN0s?oc=5",
+            "published_at": "2026-12-31T01:21:16Z",
+            "headline": "부산·인천, 문체부 스포츠·공연 복합형 돔구장 후보지로 선정(종합)"
           },
           {
             "name": "동아일보",
@@ -60,30 +67,30 @@
     {
       "id": "0c1aee7f21aaa500352a",
       "category": "문화·예술",
-      "title": "모차르트부터 우영우까지…새해 뮤지컬 대작들 쏟아진다",
-      "summary": "모차르트부터 우영우까지…새해 뮤지컬 대작들 쏟아진다",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 28시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘모차르트부터 우영우까지…새해 뮤지컬 대작들 쏟아진다’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+      "title": "‘모차르트’서 ‘우영우’까지… 뮤지컬 대작 쏟아진다",
+      "summary": "‘모차르트’서 ‘우영우’까지… 뮤지컬 대작 쏟아진다",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 39시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘‘모차르트’서 ‘우영우’까지… 뮤지컬 대작 쏟아진다’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
       "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
       "source": "동아일보",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVXJ6cWJqcHhLY3JwUHlmM3RzcHQ1S1RIaEZRTjVQdDI3SHRDcC13N2J1eXdieTlyZUduX01fU1N1SmZXNG9tdktPTmtGd0RWYWY1alpZRkw0Z24waUtsaHZiTjF0RjVpb19KSWVqMWpvZWpFQUHSAWZBVV95cUxQSFV2TWpmWU5MQU1XNk10S3llWHJvWVRhNEFvQkdKM0dVaGhTTkhPZmhwdklUbzVNbFFpRmF6d0tJWE41VnRmUGJnVmF0LTd2NU1Ca1JnN0JMZ19FYUF4WTg2blhxMEE?oc=5",
-      "published_at": "2026-12-31T06:25:00Z",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcWJiSzBuaVF3RDRSSHp2VktzdjVjOEJweGtlVzRrQkNzT3lsOW13RTFoWWctZ0szalpPYmxVc0FEQ3VQOU44Y0Y4bzNQNE1vZElTaWw4S05iLVM3bXRFa1J2RHI3S1VhT1d1dWxjbVdmcG9lQmfSAWZBVV95cUxNdkk4dWZiSEI5NHF0WThQckVmTVFLV2xyVFhUV0pLN3lVcWh5ZE5ial8wNXFtNE5mbVZnT1ViSlRWQ193NFlvU3ltWTZ2Q3pWZUNPNlpZUUFreGNaaW9ndFlmVmltanc?oc=5",
+      "published_at": "2026-12-31T16:40:00Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 2,
         "report_count": 2,
-        "span_hours": 28.9,
+        "span_hours": 39.1,
         "first_report_at": "2026-12-30T01:32:53Z",
-        "last_report_at": "2026-12-31T06:25:00Z",
+        "last_report_at": "2026-12-31T16:40:00Z",
         "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sekxBdS1JN3l5d0hyUVNsZnRHcFJmeERLOXoteEp0ZFI1Tmd1dFBVM1hXdlYxWVZMbi1UakdsNEtKb0hrWW9lQzU2YWQ2bjdnQlFXWENZa25YUjTSAWBBVV95cUxOQkhicUFWV3NIOWR4ODBoSkxZbUs3RFZqeDYzTkMxTWpGWmlobHQ1VkdyWkVqaENyVHBrSjFlSnRieXo0Z1dlNzVCd2lYYTY4X0FvYmtEZnE2U0xQaVBIcWs?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVXJ6cWJqcHhLY3JwUHlmM3RzcHQ1S1RIaEZRTjVQdDI3SHRDcC13N2J1eXdieTlyZUduX01fU1N1SmZXNG9tdktPTmtGd0RWYWY1alpZRkw0Z24waUtsaHZiTjF0RjVpb19KSWVqMWpvZWpFQUHSAWZBVV95cUxQSFV2TWpmWU5MQU1XNk10S3llWHJvWVRhNEFvQkdKM0dVaGhTTkhPZmhwdklUbzVNbFFpRmF6d0tJWE41VnRmUGJnVmF0LTd2NU1Ca1JnN0JMZ19FYUF4WTg2blhxMEE?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcWJiSzBuaVF3RDRSSHp2VktzdjVjOEJweGtlVzRrQkNzT3lsOW13RTFoWWctZ0szalpPYmxVc0FEQ3VQOU44Y0Y4bzNQNE1vZElTaWw4S05iLVM3bXRFa1J2RHI3S1VhT1d1dWxjbVdmcG9lQmfSAWZBVV95cUxNdkk4dWZiSEI5NHF0WThQckVmTVFLV2xyVFhUV0pLN3lVcWh5ZE5ial8wNXFtNE5mbVZnT1ViSlRWQ193NFlvU3ltWTZ2Q3pWZUNPNlpZUUFreGNaaW9ndFlmVmltanc?oc=5",
         "sources": [
           {
             "name": "동아일보",
             "group": "donga.com",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVXJ6cWJqcHhLY3JwUHlmM3RzcHQ1S1RIaEZRTjVQdDI3SHRDcC13N2J1eXdieTlyZUduX01fU1N1SmZXNG9tdktPTmtGd0RWYWY1alpZRkw0Z24waUtsaHZiTjF0RjVpb19KSWVqMWpvZWpFQUHSAWZBVV95cUxQSFV2TWpmWU5MQU1XNk10S3llWHJvWVRhNEFvQkdKM0dVaGhTTkhPZmhwdklUbzVNbFFpRmF6d0tJWE41VnRmUGJnVmF0LTd2NU1Ca1JnN0JMZ19FYUF4WTg2blhxMEE?oc=5",
-            "published_at": "2026-12-31T06:25:00Z",
-            "headline": "모차르트부터 우영우까지…새해 뮤지컬 대작들 쏟아진다"
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcWJiSzBuaVF3RDRSSHp2VktzdjVjOEJweGtlVzRrQkNzT3lsOW13RTFoWWctZ0szalpPYmxVc0FEQ3VQOU44Y0Y4bzNQNE1vZElTaWw4S05iLVM3bXRFa1J2RHI3S1VhT1d1dWxjbVdmcG9lQmfSAWZBVV95cUxNdkk4dWZiSEI5NHF0WThQckVmTVFLV2xyVFhUV0pLN3lVcWh5ZE5ial8wNXFtNE5mbVZnT1ViSlRWQ193NFlvU3ltWTZ2Q3pWZUNPNlpZUUFreGNaaW9ndFlmVmltanc?oc=5",
+            "published_at": "2026-12-31T16:40:00Z",
+            "headline": "‘모차르트’서 ‘우영우’까지… 뮤지컬 대작 쏟아진다"
           },
           {
             "name": "연합뉴스",
@@ -95,6 +102,45 @@
         ]
       },
       "selection_rank": 2
+    },
+    {
+      "id": "4440fc530c2a22e782d5",
+      "category": "연예",
+      "title": "자타공인 '김부장'의 해…'대상' 소지섭→올해의 드라마상까지 8관왕 ‘올킬’[SBS 연기대상(종합)]",
+      "summary": "자타공인 '김부장'의 해…'대상' 소지섭→올해의 드라마상까지 8관왕 ‘올킬’[SBS 연기대상(종합)]",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 1시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘자타공인 '김부장'의 해…'대상' 소지섭→올해의 드라마상까지 8관왕 ‘올킬’[SBS 연기대상(종합)]’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
+      "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
+      "source": "SPOTV NEWS",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mb3RKbk1KMGt6T1dfNmNPRlMxRVZmOW5lcTQwVEYyNGFudEJlaEt3SVM2S01MaUFHdnRYT1JtWDRRcGdKQjVJNWx3bENNQWNrTklLUlcxaUVFMm5MOVlZVExTcGpIUlRDMUJxTnBNRmM?oc=5",
+      "published_at": "2026-12-31T16:25:27Z",
+      "evidence": "headline",
+      "coverage": {
+        "source_groups": 2,
+        "report_count": 2,
+        "span_hours": 1.4,
+        "first_report_at": "2026-12-31T15:04:15Z",
+        "last_report_at": "2026-12-31T16:25:27Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GNHJsN2JTZUVyRmpMTERkWFMwOU1yczA4Nmt6RG1UbGZpMGFrVk9PVGc1a2VjbW1ESlhUX2lWaVpvUEh1WkpLazZRemxZY1ZuSGZCMjk0VmZNM09MSnVXTWNtV1BMcnd1UEJMS3EtOXRJZlE?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mb3RKbk1KMGt6T1dfNmNPRlMxRVZmOW5lcTQwVEYyNGFudEJlaEt3SVM2S01MaUFHdnRYT1JtWDRRcGdKQjVJNWx3bENNQWNrTklLUlcxaUVFMm5MOVlZVExTcGpIUlRDMUJxTnBNRmM?oc=5",
+        "sources": [
+          {
+            "name": "SPOTV NEWS",
+            "group": "spotvnews.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mb3RKbk1KMGt6T1dfNmNPRlMxRVZmOW5lcTQwVEYyNGFudEJlaEt3SVM2S01MaUFHdnRYT1JtWDRRcGdKQjVJNWx3bENNQWNrTklLUlcxaUVFMm5MOVlZVExTcGpIUlRDMUJxTnBNRmM?oc=5",
+            "published_at": "2026-12-31T16:25:27Z",
+            "headline": "자타공인 '김부장'의 해…'대상' 소지섭→올해의 드라마상까지 8관왕 ‘올킬’[SBS 연기대상(종합)]"
+          },
+          {
+            "name": "programs.sbs.co.kr",
+            "group": "sbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GNHJsN2JTZUVyRmpMTERkWFMwOU1yczA4Nmt6RG1UbGZpMGFrVk9PVGc1a2VjbW1ESlhUX2lWaVpvUEh1WkpLazZRemxZY1ZuSGZCMjk0VmZNM09MSnVXTWNtV1BMcnd1UEJMS3EtOXRJZlE?oc=5",
+            "published_at": "2026-12-31T15:04:15Z",
+            "headline": "‘전 세계 신드롬’ 김부장, 올해의 드라마상 수상!"
+          }
+        ]
+      },
+      "selection_rank": 1
     },
     {
       "id": "c9f73ba4a6695a92923f",
@@ -140,48 +186,8 @@
           }
         ]
       },
-      "selection_rank": 1,
-      "last_collected_at": "2026-12-30T23:36:09.934072Z"
-    },
-    {
-      "id": "f78dcce48b6c21044fa0",
-      "category": "연예",
-      "title": "강유정 문체부 장관, 청년 영화인과 간담회…독립영화 지원 방안 논의",
-      "summary": "강유정 문체부 장관, 청년 영화인과 간담회…독립영화 지원 방안 논의",
-      "why_now": "이전 수집(12.30 23:19 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
-      "opener": "‘강유정 문체부 장관, 청년 영화인과 간담회…독립영화 지원 방안 논의’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
-      "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
-      "source": "KBS 뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aemd4VTlBTXNsS1dPRHZLQ2VhdTZ2TkRBZDBudGdtMHFuMTNOV05ha0pEc0FkZ3pBNE53ZFV4X1lvN3hVeUZVdDlfTUpOYVVHQlRhTWEtYklBR1k?oc=5",
-      "published_at": "2026-12-30T06:03:00Z",
-      "evidence": "headline",
-      "coverage": {
-        "source_groups": 2,
-        "report_count": 2,
-        "span_hours": 0.2,
-        "first_report_at": "2026-12-30T05:48:33Z",
-        "last_report_at": "2026-12-30T06:03:00Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJbDJ6RThrX1F1NGROLTFDaEdrUkt6N25oZF9FVVdnMGw3czJPTXJrMkdaU2lCcUtlZGVoYnM4ekpmV1lHMkRyR292RGtFZ0hac2luQzJ1WnB6MEFGdUtYRw?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aemd4VTlBTXNsS1dPRHZLQ2VhdTZ2TkRBZDBudGdtMHFuMTNOV05ha0pEc0FkZ3pBNE53ZFV4X1lvN3hVeUZVdDlfTUpOYVVHQlRhTWEtYklBR1k?oc=5",
-        "sources": [
-          {
-            "name": "KBS 뉴스",
-            "group": "kbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aemd4VTlBTXNsS1dPRHZLQ2VhdTZ2TkRBZDBudGdtMHFuMTNOV05ha0pEc0FkZ3pBNE53ZFV4X1lvN3hVeUZVdDlfTUpOYVVHQlRhTWEtYklBR1k?oc=5",
-            "published_at": "2026-12-30T06:03:00Z",
-            "headline": "강유정 문체부 장관, 청년 영화인과 간담회…독립영화 지원 방안 논의"
-          },
-          {
-            "name": "아시아경제",
-            "group": "asiae.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJbDJ6RThrX1F1NGROLTFDaEdrUkt6N25oZF9FVVdnMGw3czJPTXJrMkdaU2lCcUtlZGVoYnM4ekpmV1lHMkRyR292RGtFZ0hac2luQzJ1WnB6MEFGdUtYRw?oc=5",
-            "published_at": "2026-12-30T05:48:33Z",
-            "headline": "강유정 장관, 첫 영화 분야 간담회…독립영화 '철들 무렵' 관람"
-          }
-        ]
-      },
       "selection_rank": 2,
-      "last_collected_at": "2026-12-30T14:19:41.227809Z"
+      "last_collected_at": "2026-12-30T23:36:09.934072Z"
     },
     {
       "id": "c1d1023003f9e48d0225",
@@ -258,142 +264,216 @@
       "selection_rank": 1
     },
     {
-      "id": "0f898b01419b57dcaf0f",
+      "id": "5d4c91fa2d86df14207f",
       "category": "스포츠",
-      "title": "이승우, 17억6000만원 K리그 연봉킹…외국인 1위는 세징야 20억원",
-      "summary": "이승우, 17억6000만원 K리그 연봉킹…외국인 1위는 세징야 20억원",
-      "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 5시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘이승우, 17억6000만원 K리그 연봉킹…외국인 1위는 세징야 20억원’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+      "title": "울산, 호주 대표팀 출신 포포비치 감독 선임…K리그1 외국인 사령탑 4명",
+      "summary": "울산, 호주 대표팀 출신 포포비치 감독 선임…K리그1 외국인 사령탑 4명",
+      "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘울산, 호주 대표팀 출신 포포비치 감독 선임…K리그1 외국인 사령탑 4명’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
       "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-      "source": "동아일보",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NOHZtRjNINzZ6VWI5M1hKSWgxTFk4VTc1NUpoUkwzYjVtcVBIZTVZNkhGc2cwdzkwZnZrZmJYQTUwV1pIdzFNR3ZiQWxkMUtCcGx5U3AzVXRhbXFIVER6Z25la09uM0lWQl9OekU0WmRNQ2pi0gFmQVVfeXFMT2xtc2d6Z2otRUJPZnFZSy1rbnhUZXNBRW4tTmladG81Z1h6LWNadWJ1ZEpTYTFzdnBXV0RwS010VWxhR2hvTWJhNFFFMlVBdUZhbzRxeXFoTVJxcXN1dk93ak5DNVBR?oc=5",
-      "published_at": "2026-12-31T00:42:09Z",
+      "source": "news.sbs.co.kr",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUFdidktHMzhIRkxwQklVandhS2tCT0U3ZEhnbkRNNzNaZ1R0SWF6b0tHVXBDMWRGU3VRSjhJOXhWcHNYVHEwSjhlUEFZVWE0LWZhUHBRakdRM0V5dlVUODZITmRZenZpY2NwR3FEcHY0b3BJbjN6MTFnY1pjQnd6cUlKZWQ3R3VuV29XYURpTQ?oc=5",
+      "published_at": "2026-12-31T11:23:02Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 4,
+        "source_groups": 5,
         "report_count": 5,
-        "span_hours": 5.1,
-        "first_report_at": "2026-12-31T00:42:09Z",
-        "last_report_at": "2026-12-31T05:46:34Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NOHZtRjNINzZ6VWI5M1hKSWgxTFk4VTc1NUpoUkwzYjVtcVBIZTVZNkhGc2cwdzkwZnZrZmJYQTUwV1pIdzFNR3ZiQWxkMUtCcGx5U3AzVXRhbXFIVER6Z25la09uM0lWQl9OekU0WmRNQ2pi0gFmQVVfeXFMT2xtc2d6Z2otRUJPZnFZSy1rbnhUZXNBRW4tTmladG81Z1h6LWNadWJ1ZEpTYTFzdnBXV0RwS010VWxhR2hvTWJhNFFFMlVBdUZhbzRxeXFoTVJxcXN1dk93ak5DNVBR?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRl9KZEs5eGttbzRrYk9HcHNmZ1VkWHBrdWZtOF9wLW5rMy0zemVaUkZodkdGNGNvTWFWYlZYcG0ycXJUci1yTW92ZTV3ZEM4QWU0eS1uenNxcEZiZ2ptYzh3MTBIVXNDMUJLOTJOdVBKNEJUaE94dnU5ZDZWWEdRSXAxZw?oc=5",
+        "span_hours": 3.6,
+        "first_report_at": "2026-12-31T09:22:06Z",
+        "last_report_at": "2026-12-31T12:55:14Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FNm52ejlxQzNBaDBkX3ljc3ltcGlfemhoUk4zcnZOLUVNOEllVTJWczA4NEVzM3NqX1JlazQ0LWFCdTFOMGJXM3FnLVVjaURmUng3dV9UOV94QnRicURaZEo4eFpxeHd0dkJLbXBZOGd6VW9aRi1j0gF3QVVfeXFMT3NGR0N0c2djX3Z6eHF2bW4xb0RCWWNIUHprMXNNWTJ1Rm1XS29HcHNoZ1Q4NjVIV3k0cHZQZEM3YTBHSndQMzc0OXNFNHRNZ2NwbEEyM0RZbC1BSkR3MWkxcUw0aVJVUDFwSmo5bkg3M3lSczV2RDA?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3M3h3bm9EYUhkdG1uQ0pkUmhuS1dMdjF6TEtaaDB6OTNfOXUxY0R5VGh3cXhKY0NGdzBrQVRON2xPSDRrcjJZZFowMlhhMl8xWktjRUNB?oc=5",
         "sources": [
           {
-            "name": "조선일보",
-            "group": "chosun.com",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRl9KZEs5eGttbzRrYk9HcHNmZ1VkWHBrdWZtOF9wLW5rMy0zemVaUkZodkdGNGNvTWFWYlZYcG0ycXJUci1yTW92ZTV3ZEM4QWU0eS1uenNxcEZiZ2ptYzh3MTBIVXNDMUJLOTJOdVBKNEJUaE94dnU5ZDZWWEdRSXAxZw?oc=5",
-            "published_at": "2026-12-31T05:46:34Z",
-            "headline": "올해 K리그 ‘연봉 킹’은 ‘대구 킹’ 세징야"
+            "name": "중앙일보",
+            "group": "joongang.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3M3h3bm9EYUhkdG1uQ0pkUmhuS1dMdjF6TEtaaDB6OTNfOXUxY0R5VGh3cXhKY0NGdzBrQVRON2xPSDRrcjJZZFowMlhhMl8xWktjRUNB?oc=5",
+            "published_at": "2026-12-31T12:55:14Z",
+            "headline": "울산, 호주 국대 감독 출신 포포비치 선임...K리그1 외인 사령탑 4명"
           },
           {
-            "name": "SPOTV NEWS",
-            "group": "spotvnews.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KYWQ2Q2RKN0pEeHRGMWJJVnRxaVYzS1lRUXRzQnBoZThYd3VIaE4xcnZ0aGFFMUtWaG1jOXh0YUxNQjhoWDZaN29Ec0dRVlppMHV0NTBUWlEyN1c2aVVfZHhBTVVPcWVqV2hfY3ZaWWc?oc=5",
-            "published_at": "2026-12-31T02:25:00Z",
-            "headline": "[오피셜] '2026 K리그 연봉 공개' 국내 1위는 17억 6천만 원 이승우...K리그 연봉킹은 올해도 세징야! 홀로 20억 돌파"
+            "name": "news.sbs.co.kr",
+            "group": "sbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUFdidktHMzhIRkxwQklVandhS2tCT0U3ZEhnbkRNNzNaZ1R0SWF6b0tHVXBDMWRGU3VRSjhJOXhWcHNYVHEwSjhlUEFZVWE0LWZhUHBRakdRM0V5dlVUODZITmRZenZpY2NwR3FEcHY0b3BJbjN6MTFnY1pjQnd6cUlKZWQ3R3VuV29XYURpTQ?oc=5",
+            "published_at": "2026-12-31T11:23:02Z",
+            "headline": "울산, 호주 대표팀 출신 포포비치 감독 선임…K리그1 외국인 사령탑 4명"
           },
           {
-            "name": "문화일보",
-            "group": "munhwa.com",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WZGhUTDR4bHhYa1JFN3ZlajNpQ0VSaFZpUUVzcHk2c0I5T1pNdjNkSENOdHc4TDNTM19qUDN3ejdEc01xWUYxYnNGRmRSeUw0?oc=5",
-            "published_at": "2026-12-31T01:52:21Z",
-            "headline": "이승우 17억6000만원 ‘K리그 국내 연봉킹’"
+            "name": "한겨레",
+            "group": "hani.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DZHNBWVhYV0VoZElyRWdBNVFNd1UydnlwZE5zVGlkOEtuSDlhZVRPWTVkMTByaHFTQ0JqSU0wV1lPR0UwLWpiRjBQOXFiQ0o2Z1kwYjFYaXp0R0wwVTVNN2piakQ?oc=5",
+            "published_at": "2026-12-31T11:19:00Z",
+            "headline": "울산, 호주대표팀 이끈 포포비치 영입…K리그1, 외인 사령탑 4명으로"
           },
           {
-            "name": "동아일보",
-            "group": "donga.com",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NOHZtRjNINzZ6VWI5M1hKSWgxTFk4VTc1NUpoUkwzYjVtcVBIZTVZNkhGc2cwdzkwZnZrZmJYQTUwV1pIdzFNR3ZiQWxkMUtCcGx5U3AzVXRhbXFIVER6Z25la09uM0lWQl9OekU0WmRNQ2pi0gFmQVVfeXFMT2xtc2d6Z2otRUJPZnFZSy1rbnhUZXNBRW4tTmladG81Z1h6LWNadWJ1ZEpTYTFzdnBXV0RwS010VWxhR2hvTWJhNFFFMlVBdUZhbzRxeXFoTVJxcXN1dk93ak5DNVBR?oc=5",
-            "published_at": "2026-12-31T00:42:09Z",
-            "headline": "이승우, 17억6000만원 K리그 연봉킹…외국인 1위는 세징야 20억원"
+            "name": "뉴시스",
+            "group": "wire:뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wSzNaTHFEWjhCd0xrVjl5dklEM084MFFTaHNubUVxX1AzOFplRVlsek54M2JtY05XZE1rY3B0Zk5DazNFTDkzQ09OZ2QzdGoyWWFubnhzS3gtd01oUS1VMdIBeEFVX3lxTFBzd3hRbmNXdGtnVkQwOEdMcGlWbUVTTUtNLWpfSUtnd2pfTE1JZWJsTTRmTnJFX2stcnBiY2pPMkxvQnl6dEE3MVh1X2hsTy1EOHlLY0tzdFdJcDR2a3lLNVBqak55WG1EVUJsd3NFS2xTc1FRVTkxNA?oc=5",
+            "published_at": "2026-12-31T09:29:33Z",
+            "headline": "K리그1 울산, 포포비치 감독 선임…ACL 우승·월드컵 32강 성과"
+          },
+          {
+            "name": "MBC 뉴스",
+            "group": "imbc.com",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FNm52ejlxQzNBaDBkX3ljc3ltcGlfemhoUk4zcnZOLUVNOEllVTJWczA4NEVzM3NqX1JlazQ0LWFCdTFOMGJXM3FnLVVjaURmUng3dV9UOV94QnRicURaZEo4eFpxeHd0dkJLbXBZOGd6VW9aRi1j0gF3QVVfeXFMT3NGR0N0c2djX3Z6eHF2bW4xb0RCWWNIUHprMXNNWTJ1Rm1XS29HcHNoZ1Q4NjVIV3k0cHZQZEM3YTBHSndQMzc0OXNFNHRNZ2NwbEEyM0RZbC1BSkR3MWkxcUw0aVJVUDFwSmo5bkg3M3lSczV2RDA?oc=5",
+            "published_at": "2026-12-31T09:22:06Z",
+            "headline": "K리그1 울산, 호주 월드컵 32강 이끈 포포비치 감독 선임"
           }
         ]
       },
       "selection_rank": 2
     },
     {
-      "id": "c1ccf5ccebc49a6e74a9",
+      "id": "e2fe6d3f6460647cad25",
       "category": "기술·과학",
-      "title": "안랩, 로봇 특화 보안 시스템 ‘안랩 EPS for ROS’ 선봬",
-      "summary": "안랩, 로봇 특화 보안 시스템 ‘안랩 EPS for ROS’ 선봬",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 29시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘안랩, 로봇 특화 보안 시스템 ‘안랩 EPS for ROS’ 선봬’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+      "title": "‘양자과학 석학’ 김명식 교수, 대영제국 명예 훈장 받는다",
+      "summary": "‘양자과학 석학’ 김명식 교수, 대영제국 명예 훈장 받는다",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘‘양자과학 석학’ 김명식 교수, 대영제국 명예 훈장 받는다’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
       "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-      "source": "문화일보",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15UVRxYVpyNmp6VHR2cTlrS2taSVZpSmxJdXFqcHQzaERPVmVNTEFEM19GWkRPOWJHbW9aM25LUzR2UVFnYW1tZ3BiVzR3czdU?oc=5",
-      "published_at": "2026-12-31T06:33:23Z",
+      "source": "중앙일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsSm1FS0xQRmRBeVJwV3N6aVJ6NTJzTGZOZ2JObl9GSjl6d0lWWFZVM0RiZmR5N1FrczlFXzB2VnFsT1NOdER2NGEtUFNjd0VkS2lGZXhB?oc=5",
+      "published_at": "2026-12-31T15:02:00Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 2,
         "report_count": 2,
-        "span_hours": 29.7,
-        "first_report_at": "2026-12-30T00:51:35Z",
-        "last_report_at": "2026-12-31T06:33:23Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRUpVVG1zcUhSTnVrYjBUTEJoQXJsQ21zTGRUR2hFSTdrRzZTYnhhaGhkbWpFQWp3WnJwdmh2aTY2OV9qenVZUGlDNTk4U2lMTXExdlpxaGJGeW9RQmVNcTRIeHJRNHE1R2VKbUtjOWZFa2ozdEllNVhrWEhfV3lqcg?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15UVRxYVpyNmp6VHR2cTlrS2taSVZpSmxJdXFqcHQzaERPVmVNTEFEM19GWkRPOWJHbW9aM25LUzR2UVFnYW1tZ3BiVzR3czdU?oc=5",
+        "span_hours": 4.9,
+        "first_report_at": "2026-12-31T10:09:01Z",
+        "last_report_at": "2026-12-31T15:02:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50UXVPNW1RVmoxODZjTmpTT0FzcUs2YTVQMzlqWUNMdlMxRXkxdEw2RGcyOVM3YXA2U2dBOWtmSk1zeU11YktOdEY5czhfSHBKS0tiRm84dGdUeXfSAWBBVV95cUxNb1VWenJKUUFKTFNjMjk3RFJ6Wng3N1VXZWIwbWhvOEl1Vmw3MFl1dmZxSkVWU2JfdlpyaXJYSGFyZ2IzdmwwX1dFSm9TZnNXVXAtTWxGQnNxSmVzQ3I3RUU?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsSm1FS0xQRmRBeVJwV3N6aVJ6NTJzTGZOZ2JObl9GSjl6d0lWWFZVM0RiZmR5N1FrczlFXzB2VnFsT1NOdER2NGEtUFNjd0VkS2lGZXhB?oc=5",
         "sources": [
           {
-            "name": "문화일보",
-            "group": "munhwa.com",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15UVRxYVpyNmp6VHR2cTlrS2taSVZpSmxJdXFqcHQzaERPVmVNTEFEM19GWkRPOWJHbW9aM25LUzR2UVFnYW1tZ3BiVzR3czdU?oc=5",
-            "published_at": "2026-12-31T06:33:23Z",
-            "headline": "안랩, 로봇 특화 보안 시스템 ‘안랩 EPS for ROS’ 선봬"
+            "name": "중앙일보",
+            "group": "joongang.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsSm1FS0xQRmRBeVJwV3N6aVJ6NTJzTGZOZ2JObl9GSjl6d0lWWFZVM0RiZmR5N1FrczlFXzB2VnFsT1NOdER2NGEtUFNjd0VkS2lGZXhB?oc=5",
+            "published_at": "2026-12-31T15:02:00Z",
+            "headline": "‘양자과학 석학’ 김명식 교수, 대영제국 명예 훈장 받는다"
           },
           {
-            "name": "이데일리",
-            "group": "edaily.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRUpVVG1zcUhSTnVrYjBUTEJoQXJsQ21zTGRUR2hFSTdrRzZTYnhhaGhkbWpFQWp3WnJwdmh2aTY2OV9qenVZUGlDNTk4U2lMTXExdlpxaGJGeW9RQmVNcTRIeHJRNHE1R2VKbUtjOWZFa2ozdEllNVhrWEhfV3lqcg?oc=5",
-            "published_at": "2026-12-30T00:51:35Z",
-            "headline": "안랩, 로봇 보안 시장 공략 나선다…전용 솔루션 출시"
+            "name": "연합뉴스",
+            "group": "wire:연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50UXVPNW1RVmoxODZjTmpTT0FzcUs2YTVQMzlqWUNMdlMxRXkxdEw2RGcyOVM3YXA2U2dBOWtmSk1zeU11YktOdEY5czhfSHBKS0tiRm84dGdUeXfSAWBBVV95cUxNb1VWenJKUUFKTFNjMjk3RFJ6Wng3N1VXZWIwbWhvOEl1Vmw3MFl1dmZxSkVWU2JfdlpyaXJYSGFyZ2IzdmwwX1dFSm9TZnNXVXAtTWxGQnNxSmVzQ3I3RUU?oc=5",
+            "published_at": "2026-12-31T10:09:01Z",
+            "headline": "양자과학 석학 김명식 임피리얼대 교수, 대영제국훈장 받는다"
           }
         ]
       },
       "selection_rank": 1
     },
     {
-      "id": "1f9cd3566730ec852eba",
+      "id": "52a630b3bf367dcce4e8",
       "category": "기술·과학",
-      "title": "이관중 서울대 교수, 제40대 한국항공우주학회장에",
-      "summary": "이관중 서울대 교수, 제40대 한국항공우주학회장에",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 4시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘이관중 서울대 교수, 제40대 한국항공우주학회장에’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+      "title": "[신년사] 오태석 우주청장 \"2027년 대체불가 우주항공 강국 도약\"",
+      "summary": "[신년사] 오태석 우주청장 \"2027년 대체불가 우주항공 강국 도약\"",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘[신년사] 오태석 우주청장 \"2027년 대체불가 우주항공 강국 도약\"’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
       "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-      "source": "지디넷코리아",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1VVd4am1TM2tKWkd4ZnM4WUlza1VwNDJKM2NjVk1rVWZhVmtZUTNyd2ZTLXdmRzlqY0ZLcElkaFBGT09fcWE2a2hhY3F5aERSMXdrQ0hB?oc=5",
-      "published_at": "2026-12-31T06:35:26Z",
+      "source": "매일경제 마켓",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCQXRDbVE0R3R1a1c0ZkVtbHdfMEVUR1l0cURYa3VTTDhMdmJ0R3N4Wl8tWGdwbVRjUmpfa3pKZmFPSE9lMEdfMkpxVlJUbHlldUE?oc=5",
+      "published_at": "2026-12-31T15:00:31Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 2,
         "report_count": 2,
-        "span_hours": 4.2,
-        "first_report_at": "2026-12-31T02:20:42Z",
-        "last_report_at": "2026-12-31T06:35:26Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KQzRuX3ZLLVVrY2VNWjczb1ZWN1FjcFNueWpwRTQxUDhmSmRQX3RiMGdMR2VTaUxUTzhfSXBYdVF6SXFRU0cwekhhN2duSHVCeUE?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1VVd4am1TM2tKWkd4ZnM4WUlza1VwNDJKM2NjVk1rVWZhVmtZUTNyd2ZTLXdmRzlqY0ZLcElkaFBGT09fcWE2a2hhY3F5aERSMXdrQ0hB?oc=5",
+        "span_hours": 0.0,
+        "first_report_at": "2026-12-31T15:00:00Z",
+        "last_report_at": "2026-12-31T15:00:31Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdjRGNuaHFfWERia2l4WnBkTlREOWxCT29wY3dUbkxmZktQQmcxUEZoYU1MWXJib2F6Zk52ZF94blZicnFHZWtYbDZhbm1KV1BpdmdHNmtaZHFxNFV4Z1hHblVrREU4am9HbGlBc3d3THNtR2EzdUlKY2RTVUxaLWFCTGF4QXQzUVNuNtIBoAFBVV95cUxPcXM0WDdndDFxYVhKbnZoeTVBWWg1Tlk3SEVlZVk5c3Fyb0JXMnR4cUxQT3loeUQ5UnduZDF1SUVNLTNDMHdHWlRpOXBZU1N1dkxwWGR6dHQ5dW1GaGh3NTZ6bGVpaDcyeUNMZXlyNGREaDlyTDdIalBQSTNlSWVNWHlxSjFIQWZFTDJaSFMwZGFDWGpyV0hZOE51a3B1cDlK?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCQXRDbVE0R3R1a1c0ZkVtbHdfMEVUR1l0cURYa3VTTDhMdmJ0R3N4Wl8tWGdwbVRjUmpfa3pKZmFPSE9lMEdfMkpxVlJUbHlldUE?oc=5",
         "sources": [
-          {
-            "name": "지디넷코리아",
-            "group": "zdnet.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1VVd4am1TM2tKWkd4ZnM4WUlza1VwNDJKM2NjVk1rVWZhVmtZUTNyd2ZTLXdmRzlqY0ZLcElkaFBGT09fcWE2a2hhY3F5aERSMXdrQ0hB?oc=5",
-            "published_at": "2026-12-31T06:35:26Z",
-            "headline": "이관중 서울대 교수, 제40대 한국항공우주학회장에"
-          },
           {
             "name": "매일경제 마켓",
             "group": "mk.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KQzRuX3ZLLVVrY2VNWjczb1ZWN1FjcFNueWpwRTQxUDhmSmRQX3RiMGdMR2VTaUxUTzhfSXBYdVF6SXFRU0cwekhhN2duSHVCeUE?oc=5",
-            "published_at": "2026-12-31T02:20:42Z",
-            "headline": "한국항공우주학회 제40대 회장에 이관중 서울대 교수"
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCQXRDbVE0R3R1a1c0ZkVtbHdfMEVUR1l0cURYa3VTTDhMdmJ0R3N4Wl8tWGdwbVRjUmpfa3pKZmFPSE9lMEdfMkpxVlJUbHlldUE?oc=5",
+            "published_at": "2026-12-31T15:00:31Z",
+            "headline": "[신년사] 오태석 우주청장 \"2027년 대체불가 우주항공 강국 도약\""
+          },
+          {
+            "name": "Chosunbiz",
+            "group": "chosun.com",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdjRGNuaHFfWERia2l4WnBkTlREOWxCT29wY3dUbkxmZktQQmcxUEZoYU1MWXJib2F6Zk52ZF94blZicnFHZWtYbDZhbm1KV1BpdmdHNmtaZHFxNFV4Z1hHblVrREU4am9HbGlBc3d3THNtR2EzdUlKY2RTVUxaLWFCTGF4QXQzUVNuNtIBoAFBVV95cUxPcXM0WDdndDFxYVhKbnZoeTVBWWg1Tlk3SEVlZVk5c3Fyb0JXMnR4cUxQT3loeUQ5UnduZDF1SUVNLTNDMHdHWlRpOXBZU1N1dkxwWGR6dHQ5dW1GaGh3NTZ6bGVpaDcyeUNMZXlyNGREaDlyTDdIalBQSTNlSWVNWHlxSjFIQWZFTDJaSFMwZGFDWGpyV0hZOE51a3B1cDlK?oc=5",
+            "published_at": "2026-12-31T15:00:00Z",
+            "headline": "[2027 신년사] 오태석 우주청장 “우주제조·우주바이오 등 신산업 기반 마련”"
           }
         ]
       },
       "selection_rank": 2
     },
     {
+      "id": "f321e268984d1f515d0c",
+      "category": "사회",
+      "title": "국민의힘 \"밤 8시 필리버스터 중단‥지방세·지방세기본법 처리\"",
+      "summary": "국민의힘 \"밤 8시 필리버스터 중단‥지방세·지방세기본법 처리\"",
+      "why_now": "수집 범위에서 관련 보도 6개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘국민의힘 \"밤 8시 필리버스터 중단‥지방세·지방세기본법 처리\"’라는 소식을 봤어요. 이런 변화가 일상에 도움이 될 것 같아요?",
+      "context": "제도 시행일과 적용 대상은 원문·공식 안내를 확인하고, 정치적 입장이나 개인 사정을 단정하지 마세요.",
+      "source": "MBC 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lUDVZU1NxY3lOQl9PTnlTeDFjTnk3eTl3US03bkRhd2dCTTJ2Ym9wX1NlbUZpQUJJMllSZGJVNGlNTVU1Y2taZDg1TjRNR2R4ck81THQwYjRGWFFHM3A2UFE4VjMzajI0b0ZvVFZZSU5jM1NGWUZ5QXNB0gF6QVVfeXFMUDVEYzVvaGF0SmFnNllMdUtnRnc5NnRTUGluUG9sZV9YS2cwMDc2dEx1ckJKdUc2aUttWm1ZLUxPTkdFTXJVekhRNUJ3R3ctRWVJWFlZTHBKRDRNLVJDMEFoS2QtWXVrSUtkM2tsU213WVA0TWZmeFRvV1E?oc=5",
+      "published_at": "2026-12-31T10:21:49Z",
+      "evidence": "headline",
+      "coverage": {
+        "source_groups": 6,
+        "report_count": 6,
+        "span_hours": 0.6,
+        "first_report_at": "2026-12-31T10:20:12Z",
+        "last_report_at": "2026-12-31T10:53:36Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40MnllNkJjeENjYlZVMWNMd2JYTlF6RnJBSjUzNmpRdWV4T3RVY0YzZ2tBem54WURUTEhISll0VEhUakFvaXNvcE5IVjVSSUltWDktd1NHLXZWbEF6a0U3RTdUT3JVMGtQVDdtZtIBckFVX3lxTE9lM1NvejlKU2JaOE1BU1U0aTdSenNSU0twQlFZRUlZMFJqeVVPUUw1YUFDWUtSbWZiWUpJUk9jY2VWb1lDc1V0MHlRZk9OSXZWeG5Na0tjOGpsSTk2dUZmZWhxNlF1WjdUdXhkdWNBX0NaQQ?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16ZGszZjhBc2p4d3pQd29qcVM3TzFQRm54RXdleEh3cWstZFRNNEhrQ1pZS3l5aDJvMVJwZzdWR2xCakNUcTBNVEFQZWY0b2FYU2pZMVhKUjhnZw?oc=5",
+        "sources": [
+          {
+            "name": "한국경제",
+            "group": "hankyung.com",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16ZGszZjhBc2p4d3pQd29qcVM3TzFQRm54RXdleEh3cWstZFRNNEhrQ1pZS3l5aDJvMVJwZzdWR2xCakNUcTBNVEFQZWY0b2FYU2pZMVhKUjhnZw?oc=5",
+            "published_at": "2026-12-31T10:53:36Z",
+            "headline": "국힘, 오후 8시 필리버스터 일부 중단…일몰법안 5건 처리 수순"
+          },
+          {
+            "name": "노컷뉴스",
+            "group": "nocutnews.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GQkRlQnR3VWZXdmZ2RmxmMHpZTU9MS0lieDUwemxncEpUUGNvZlRLdkhBaVBacUo1Y3dITk85M2dXbU1mb0JhbkkxdDRQeEVFQzVzMnhORkk?oc=5",
+            "published_at": "2026-12-31T10:39:14Z",
+            "headline": "[속보] 여야, 지방세법 등 일몰법 5건 처리 합의…국힘 필리버스터 중단"
+          },
+          {
+            "name": "매일경제",
+            "group": "mk.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlZTVKZXNRY3RQS0xDRjJyQXlzVjVGelRaNTJvdzFfOGQ1cDhuSmxVcGV5LURvOTVXNHZ1T0dZUjBTMU1QVVR1U013d1BPQXB2bGdFNlpn?oc=5",
+            "published_at": "2026-12-31T10:32:29Z",
+            "headline": "[속보] 국힘 “오후 8시 필리버스터 중단”…나머지 일몰법 3건은 폐기 수순"
+          },
+          {
+            "name": "SBS 뉴스",
+            "group": "sbs.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkWFVnZWt0eG9iWFg2ZG1EMk5JRmdpTzJkV2xRQ09WLWJWbGJCSTRZbkRWVWxINkxUclFLcUR1WFNXWWo1bEZJUXNPbHN6SWdNR3p6TUpZejZHVzlrV2VNSm9LR01aekJObFE?oc=5",
+            "published_at": "2026-12-31T10:23:40Z",
+            "headline": "국민의힘, 오늘 밤 8시 필리버스터 중단…지방세법 등 2건 처리키로"
+          },
+          {
+            "name": "MBC 뉴스",
+            "group": "imbc.com",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lUDVZU1NxY3lOQl9PTnlTeDFjTnk3eTl3US03bkRhd2dCTTJ2Ym9wX1NlbUZpQUJJMllSZGJVNGlNTVU1Y2taZDg1TjRNR2R4ck81THQwYjRGWFFHM3A2UFE4VjMzajI0b0ZvVFZZSU5jM1NGWUZ5QXNB0gF6QVVfeXFMUDVEYzVvaGF0SmFnNllMdUtnRnc5NnRTUGluUG9sZV9YS2cwMDc2dEx1ckJKdUc2aUttWm1ZLUxPTkdFTXJVekhRNUJ3R3ctRWVJWFlZTHBKRDRNLVJDMEFoS2QtWXVrSUtkM2tsU213WVA0TWZmeFRvV1E?oc=5",
+            "published_at": "2026-12-31T10:21:49Z",
+            "headline": "국민의힘 \"밤 8시 필리버스터 중단‥지방세·지방세기본법 처리\""
+          },
+          {
+            "name": "머니투데이",
+            "group": "mt.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40MnllNkJjeENjYlZVMWNMd2JYTlF6RnJBSjUzNmpRdWV4T3RVY0YzZ2tBem54WURUTEhISll0VEhUakFvaXNvcE5IVjVSSUltWDktd1NHLXZWbEF6a0U3RTdUT3JVMGtQVDdtZtIBckFVX3lxTE9lM1NvejlKU2JaOE1BU1U0aTdSenNSU0twQlFZRUlZMFJqeVVPUUw1YUFDWUtSbWZiWUpJUk9jY2VWb1lDc1V0MHlRZk9OSXZWeG5Na0tjOGpsSTk2dUZmZWhxNlF1WjdUdXhkdWNBX0NaQQ?oc=5",
+            "published_at": "2026-12-31T10:20:12Z",
+            "headline": "[속보]국힘, 밤 8시 필리버스터 중단…지방세기본법·지방세법 처리 합의"
+          }
+        ]
+      },
+      "selection_rank": 1
+    },
+    {
       "id": "6900f2392f9ad1d7fed6",
       "category": "사회",
       "title": "경기 광주 선동리 가구공장 화재...대응 1단계 발령",
       "summary": "경기 광주 선동리 가구공장 화재...대응 1단계 발령",
-      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "이전 수집(12.31 23:29 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
       "opener": "‘경기 광주 선동리 가구공장 화재...대응 1단계 발령’라는 소식을 봤어요. 이런 변화가 일상에 도움이 될 것 같아요?",
       "context": "제도 시행일과 적용 대상은 원문·공식 안내를 확인하고, 정치적 입장이나 개인 사정을 단정하지 마세요.",
       "source": "YTN",
@@ -432,61 +512,8 @@
           }
         ]
       },
-      "selection_rank": 1
-    },
-    {
-      "id": "e0896fb5aacbea44749e",
-      "category": "사회",
-      "title": "영하 5도 출근길…심폐소생술로 쓰러진 승객 구한 버스기사",
-      "summary": "영하 5도 출근길…심폐소생술로 쓰러진 승객 구한 버스기사",
-      "why_now": "이전 수집(12.30 23:19 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
-      "opener": "‘영하 5도 출근길…심폐소생술로 쓰러진 승객 구한 버스기사’라는 소식을 봤어요. 이런 변화가 일상에 도움이 될 것 같아요?",
-      "context": "제도 시행일과 적용 대상은 원문·공식 안내를 확인하고, 정치적 입장이나 개인 사정을 단정하지 마세요.",
-      "source": "문화일보",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mYUp4UnUtRFRNWmtRWFdoUzNjV0xjZkxBN3llNmQtWDJLOVl0YmtnNjRrUkNzcFZLdUFYSjlhenZNQTRMRTdXckJBWm1LTS1M?oc=5",
-      "published_at": "2026-12-30T00:08:54Z",
-      "evidence": "headline",
-      "coverage": {
-        "source_groups": 4,
-        "report_count": 6,
-        "span_hours": 4.9,
-        "first_report_at": "2026-12-30T00:08:54Z",
-        "last_report_at": "2026-12-30T05:05:20Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mYUp4UnUtRFRNWmtRWFdoUzNjV0xjZkxBN3llNmQtWDJLOVl0YmtnNjRrUkNzcFZLdUFYSjlhenZNQTRMRTdXckJBWm1LTS1M?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9acmpIQy1UeEowR3I4U3dkQ2hKdVkyWkc4bHVNYVVkSFoyRG5WNDBKRUN6cnNvZjYzd19tcW4wbUNOdnZrYk44LUtGVGFOYWFDTm1FUnln?oc=5",
-        "sources": [
-          {
-            "name": "중앙일보",
-            "group": "joongang.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9acmpIQy1UeEowR3I4U3dkQ2hKdVkyWkc4bHVNYVVkSFoyRG5WNDBKRUN6cnNvZjYzd19tcW4wbUNOdnZrYk44LUtGVGFOYWFDTm1FUnln?oc=5",
-            "published_at": "2026-12-30T05:05:20Z",
-            "headline": "영하 5도 출근길에 쓰러진 승객…버스기사가 목숨 구했다"
-          },
-          {
-            "name": "JTBC",
-            "group": "jtbc.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWLWdxZWpBV0xYanFJbzgydkpZQ2tWak1JQVFDOURNYl9lclFEQ2ZxTF9uQzdZX2ctYkcyVDZtNGQ0cl9aQjBIQ0JodkJtMDFxRkE?oc=5",
-            "published_at": "2026-12-30T04:47:43Z",
-            "headline": "영하 5도 새벽 출근길, 버스 타다 ‘털썩’…심폐소생술로 승객 구한 기사"
-          },
-          {
-            "name": "동아일보",
-            "group": "donga.com",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GdWNjZG02alI1dmdLVzl0RXhCaEtZWFIwZ2hFdHB0UUVDMjJyYm9kTGRFX2tTYThsLVc0S3B4N01DelduTF9NS2g5ai12RW9LUzhFbW16SWpuRXEyN2FUbUlkOVlCRUtWSTNPWG1FeGNUWm1fNVHSAWZBVV95cUxNLVlfV2ZHWGtTNTZQMWNPYUZaUFBIbmlfVzllNGpWOTA4X0xjMXQtLVliQ200WTFMMXNoTnNCMDlyd1E3eDdEak8yV0pDdUptWVNVeWZpeGRqUnhSZ0k4eURhdFp6Q3c?oc=5",
-            "published_at": "2026-12-30T03:40:27Z",
-            "headline": "영하 5도 출근길 버스 오르다 쓰러진 남성…심폐소생술로 구한 기사"
-          },
-          {
-            "name": "문화일보",
-            "group": "munhwa.com",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mYUp4UnUtRFRNWmtRWFdoUzNjV0xjZkxBN3llNmQtWDJLOVl0YmtnNjRrUkNzcFZLdUFYSjlhenZNQTRMRTdXckJBWm1LTS1M?oc=5",
-            "published_at": "2026-12-30T00:08:54Z",
-            "headline": "영하 5도 출근길…심폐소생술로 쓰러진 승객 구한 버스기사"
-          }
-        ]
-      },
       "selection_rank": 2,
-      "last_collected_at": "2026-12-30T14:19:41.227809Z"
+      "last_collected_at": "2026-12-31T14:29:01.635954Z"
     },
     {
       "id": "76e487e085965a3373cc",
@@ -533,81 +560,6 @@
         ]
       },
       "selection_rank": 1
-    },
-    {
-      "id": "8ba00829bbcb3e900643",
-      "category": "경제·주식",
-      "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
-      "summary": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
-      "why_now": "이전 수집(12.30 04:55 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
-      "opener": "‘뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)’라는 소식을 봤어요. 이 소식이 생활이나 기업에 어떤 영향을 줄 것 같아요?",
-      "context": "기사 시점의 정보이며 실시간 시세나 매매 추천이 아닙니다. 수치의 기준일과 원문을 확인해 주세요.",
-      "source": "연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5",
-      "published_at": "2026-12-28T22:14:29Z",
-      "evidence": "headline",
-      "coverage": {
-        "source_groups": 7,
-        "report_count": 10,
-        "span_hours": 12.2,
-        "first_report_at": "2026-12-28T14:53:15Z",
-        "last_report_at": "2026-12-29T03:06:39Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00OGtCUkhCMUlZbUF3Zlp6eWo4N0RWZGtDc2ZDVzJld016UlNIQlJJelJrNXZTM084dk5IbVczdldXXzBGY2dtbE5xMWg1UWpHXzFpM0VJaFhHeThzeXBNZFBJekp3RmE0eHBqMlJpaDV5RWvSAWZBVV95cUxPZlV1RkRpWHRHZDNYVzJwWmdrNHdjT2N6VUZmVUUwbk5CblRzT2x5N1BDTy1tX21wR0djbmtuUHVpNWsyRDJmVHh2dmFiMmtuemppY3ZlUnFqYWh6RkRid1Y0SlMycHc?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12QjJGRzdneVYxeDNfUDYwcEp6c25KTVk3Szl5dlFYbFFQY3pFR3kySkoyNi11RnhuUnFpalRnTVY5WkJxRmhQbVFtUnNDWU1FMVMzY3JRREdSeEstWmxnM2dtcE90NnBi0gFuQVVfeXFMTlVSZ3MwVXVXWmpaSHQ0MVVCdG1RQ1VWYzl4Qm90VWxGaHBNZ2JRbWdHZnpPSGNGOWtZZHc2NjQ2UThqZFJFdXN1d2E3NzdaOXdQMS1xSUZST3VDWE1GbXhBV3hkSHNxU2NNbkczUHc?oc=5",
-        "sources": [
-          {
-            "name": "머니투데이",
-            "group": "mt.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12QjJGRzdneVYxeDNfUDYwcEp6c25KTVk3Szl5dlFYbFFQY3pFR3kySkoyNi11RnhuUnFpalRnTVY5WkJxRmhQbVFtUnNDWU1FMVMzY3JRREdSeEstWmxnM2dtcE90NnBi0gFuQVVfeXFMTlVSZ3MwVXVXWmpaSHQ0MVVCdG1RQ1VWYzl4Qm90VWxGaHBNZ2JRbWdHZnpPSGNGOWtZZHc2NjQ2UThqZFJFdXN1d2E3NzdaOXdQMS1xSUZST3VDWE1GbXhBV3hkSHNxU2NNbkczUHc?oc=5",
-            "published_at": "2026-12-29T03:06:39Z",
-            "headline": "[뉴스프레소] 뉴욕증시, 미국 쿠바 공습에 하락… 이 타이밍에 블랙리스트 제외?"
-          },
-          {
-            "name": "MBC 뉴스",
-            "group": "imbc.com",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16Tms0ZTh6Ri13NWhqdVBPY19LZEJBeU44ZjFOWmdrQUF3T1VOX044eVA5MVlPOUpxRkxjYzdCNEhjOUpjMGdVQVFDc084VUxqWXdIOFVPa3NzOFYtcFhObklSSTdpQnJfbng4VWI0M2FyY2hiZTM2cEg1UdIBe0FVX3lxTE1MeUc2SWRVLXdZelZuUWpTcVUwcVQ5akVYcnVfbjZSOXh1TlVGMnpPMlRoc2l1b2ppdVZST09CaTU4d1FNRkVNVnlCc3lia3ZrWXQ1OWpaWHptX2diOWs5V1NIamNvMVVwaHBXdWo4bk41cFhvV05lTGw2UQ?oc=5",
-            "published_at": "2026-12-28T22:42:17Z",
-            "headline": "뉴욕증시, 기술주 약세·쿠바 공습 여파에 하락"
-          },
-          {
-            "name": "연합뉴스",
-            "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5",
-            "published_at": "2026-12-28T22:14:29Z",
-            "headline": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)"
-          },
-          {
-            "name": "문화일보",
-            "group": "munhwa.com",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HeklxWmRYYjcyTHZ6eDd2QTRpbUtvX3o4bGJ5U2VCRWZvUHVTby1jZHN6SXVRbTJ0bnZPcGQ0WW90STlmT3RldVQ2dWVhcEZs?oc=5",
-            "published_at": "2026-12-28T21:51:19Z",
-            "headline": "[속보]美, 쿠바 공습에 뉴욕증시 일제 하락…나스닥 0.4%↓"
-          },
-          {
-            "name": "이데일리",
-            "group": "edaily.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUG5xMkYwcGJzQWZxeW1JOWo5bnFGN3NnTnZFcHNscW5RLVQzcWMwSGdiVUNfdllfOUJ2MzJZalRhbkhmYjBmR05YTGtteFFTNXFBMHY5X25PWU5fN3l3aDEyVWdSVE5KOHZic0ZxdDlENmJYTm9BLUZJVERXTHNIXw?oc=5",
-            "published_at": "2026-12-28T21:26:46Z",
-            "headline": "[속보] 쿠바 공습·中 반도체 규제에 뉴욕증시 하락…나스닥 0.37%↓"
-          },
-          {
-            "name": "파이낸셜뉴스",
-            "group": "fnnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wQUN5OWpYQXR6dzhqMDBsS2drZjNVTDY0eHhDLTV1WWRIeDhpeVdXRHF5WkNSMjhQc0lETmVvMkp5UmZ0ZHJ3RTdXY2VrY2FSUFVWRkZNLWxBdw?oc=5",
-            "published_at": "2026-12-28T21:23:35Z",
-            "headline": "[뉴욕증시] 쿠바 공습·칩 수출통제법에 소폭 하락…'속슬' 2.2% 상승"
-          },
-          {
-            "name": "동아일보",
-            "group": "donga.com",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00OGtCUkhCMUlZbUF3Zlp6eWo4N0RWZGtDc2ZDVzJld016UlNIQlJJelJrNXZTM084dk5IbVczdldXXzBGY2dtbE5xMWg1UWpHXzFpM0VJaFhHeThzeXBNZFBJekp3RmE0eHBqMlJpaDV5RWvSAWZBVV95cUxPZlV1RkRpWHRHZDNYVzJwWmdrNHdjT2N6VUZmVUUwbk5CblRzT2x5N1BDTy1tX21wR0djbmtuUHVpNWsyRDJmVHh2dmFiMmtuemppY3ZlUnFqYWh6RkRid1Y0SlMycHc?oc=5",
-            "published_at": "2026-12-28T14:53:15Z",
-            "headline": "뉴욕증시, ‘美 쿠바 공습’에 하락 출발…나스닥, 0.6%↓"
-          }
-        ]
-      },
-      "selection_rank": 2,
-      "last_collected_at": "2026-12-29T19:55:25.152161Z"
     },
     {
       "id": "199887e9775da127c594",
