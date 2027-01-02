@@ -2,14 +2,14 @@
   "schema_version": 4,
   "region": "KR",
   "edition": "daily",
-  "updated_at": "2027-01-01T19:48:22.178005Z",
+  "updated_at": "2027-01-02T06:02:55.814565Z",
   "cards": [
     {
-      "id": "3abe14a8a08a5e7e898f",
+      "id": "a6a2f35f0ddcc28bb6f8",
       "category": "문화·예술",
       "title": "작년 티켓 예매액 1위 뮤지컬은 '드라큘라'…'겨울왕국' 2위",
       "summary": "작년 티켓 예매액 1위 뮤지컬은 '드라큘라'…'겨울왕국' 2위",
-      "why_now": "수집 범위에서 관련 보도 5개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 5곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "수집 범위에서 관련 보도 3개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 3곳, 2시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
       "opener": "‘작년 티켓 예매액 1위 뮤지컬은 '드라큘라'…'겨울왕국' 2위’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
       "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
       "source": "한국경제",
@@ -17,28 +17,14 @@
       "published_at": "2027-01-01T04:52:36Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 5,
-        "report_count": 5,
-        "span_hours": 3.1,
-        "first_report_at": "2027-01-01T02:41:00Z",
-        "last_report_at": "2027-01-01T05:47:00Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kY1JqbVh4bkJhR2JDSE1CdnVCcEc5TDBYU3hqcXBnaVMyeFZkeThzQ2xJYTBmdG1nS21NYnQwVS1Vaml5ZmlCUjg4eEcwY3U4WXlScTd2MWJUVzQ?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QTy0yY3c3RkVma0hFZ191MkJVWEZQXzRMV29NQTM1Z2U2RUJ4ZGM3bkNlWURDLVU2amQybHd1ZGV4Y3R6VkQzZHVGMFIzMXpsRXVxeVBjcWh0R1ZPWG80amQ5QkhZUmR4bDZ5Y2RhamVFZUHSAXNBVV95cUxNUE8tMmN3N0ZFZmtIRWdfdTJCVVhGUF80TFdvTUEzNWdlNkVCeGRjN25DZVlEQy1VNmpkMmx3dWRleGN0elZEM2R1RjBSMzF6bEV1cXlQY3FodEdWT1hvNGpkOUJIWVJkeGw2eWNkYWplRWVB?oc=5",
+        "source_groups": 3,
+        "report_count": 3,
+        "span_hours": 2.5,
+        "first_report_at": "2027-01-01T02:21:57Z",
+        "last_report_at": "2027-01-01T04:52:36Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90TUhxWVJJcUlib1ZPcmoxWlhSQndjNHVfeFNSTG1Xd2dZU3JqcHRPQ0xXVFM0aUJESy1paENmeTc1VEpnMUxReF8tVk1manpaRkxxelh3Yl9fdFHSAWBBVV95cUxPcG1lTk9YZGZJM25OdmJrTV9OS0RVWU9QYTBub0FoMkxWNG10cUNvSDR0dFBoYUxydWNaaDU2eEZIcThDdjZTNUJlVzhNY29QSjB0YzRLZzc2SE9MSlgybUg?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zaGxBQnllQ1hQLW13ejRaRVFEYW1ocl9DZVNnQm83c1FEX3ZIbkNJS25XT1BiUWdfRmMxOFlHenViOEJxZFhvY1k4RUpteXFMbzJTZkphemZOZw?oc=5",
         "sources": [
-          {
-            "name": "한국일보",
-            "group": "hankookilbo.com",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QTy0yY3c3RkVma0hFZ191MkJVWEZQXzRMV29NQTM1Z2U2RUJ4ZGM3bkNlWURDLVU2amQybHd1ZGV4Y3R6VkQzZHVGMFIzMXpsRXVxeVBjcWh0R1ZPWG80amQ5QkhZUmR4bDZ5Y2RhamVFZUHSAXNBVV95cUxNUE8tMmN3N0ZFZmtIRWdfdTJCVVhGUF80TFdvTUEzNWdlNkVCeGRjN25DZVlEQy1VNmpkMmx3dWRleGN0elZEM2R1RjBSMzF6bEV1cXlQY3FodEdWT1hvNGpkOUJIWVJkeGw2eWNkYWplRWVB?oc=5",
-            "published_at": "2027-01-01T05:47:00Z",
-            "headline": "작년 총티켓예매액 1위 뮤지컬 '드라큘라'·연극 '센과 치히로의 행방불명'"
-          },
-          {
-            "name": "아시아경제",
-            "group": "asiae.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6MG5Udm9WampiS2lTT2VWTS0yT3ZjaV9NQUFSa1NvQzBxZmR2Y0lYSTNPTE9KSktoNUg3MjJWaEl4MWZ1Z1pERFN6TEtBVW5ENVRoSlNaNVVTbWhfc19UTQ?oc=5",
-            "published_at": "2027-01-01T05:19:19Z",
-            "headline": "작년 뮤지컬 티켓예매액 1위는 '드라큘라'…2위 '겨울왕국'"
-          },
           {
             "name": "한국경제",
             "group": "hankyung.com",
@@ -54,64 +40,50 @@
             "headline": "작년 티켓 예매액 뮤지컬 1위'드라큘라'‥연극은 '센과 치히로의 행방불명'"
           },
           {
-            "name": "KBS 뉴스",
-            "group": "kbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kY1JqbVh4bkJhR2JDSE1CdnVCcEc5TDBYU3hqcXBnaVMyeFZkeThzQ2xJYTBmdG1nS21NYnQwVS1Vaml5ZmlCUjg4eEcwY3U4WXlScTd2MWJUVzQ?oc=5",
-            "published_at": "2027-01-01T02:41:00Z",
-            "headline": "지난해 티켓 예매액 1위 뮤지컬 ‘드라큘라’·2위 ‘겨울왕국’"
+            "name": "연합뉴스",
+            "group": "wire:연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90TUhxWVJJcUlib1ZPcmoxWlhSQndjNHVfeFNSTG1Xd2dZU3JqcHRPQ0xXVFM0aUJESy1paENmeTc1VEpnMUxReF8tVk1manpaRkxxelh3Yl9fdFHSAWBBVV95cUxPcG1lTk9YZGZJM25OdmJrTV9OS0RVWU9QYTBub0FoMkxWNG10cUNvSDR0dFBoYUxydWNaaDU2eEZIcThDdjZTNUJlVzhNY29QSjB0YzRLZzc2SE9MSlgybUg?oc=5",
+            "published_at": "2027-01-01T02:21:57Z",
+            "headline": "작년 티켓예매액 1위 뮤지컬 '드라큘라'·2위 '겨울왕국'"
           }
         ]
       },
       "selection_rank": 1
     },
     {
-      "id": "4a5d4df0d0bba6ee5aad",
+      "id": "50eeb09cab0511a97b53",
       "category": "문화·예술",
-      "title": "가수 비 ‘미얀마 공연’ 강행···“피 묻은 돈, 미얀마 시민들에 기부하라”",
-      "summary": "가수 비 ‘미얀마 공연’ 강행···“피 묻은 돈, 미얀마 시민들에 기부하라”",
-      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 13시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘가수 비 ‘미얀마 공연’ 강행···“피 묻은 돈, 미얀마 시민들에 기부하라”’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
+      "title": "'흔한남매 24', 2026년 마지막 주간 베스트셀러 1위",
+      "summary": "'흔한남매 24', 2026년 마지막 주간 베스트셀러 1위",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 18시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘'흔한남매 24', 2026년 마지막 주간 베스트셀러 1위’라는 소식을 봤어요. 요즘 가 보고 싶은 전시나 공연, 읽어 보고 싶은 책이 있어요?",
       "context": "전시·공연 일정과 예약 여부는 공식 안내를 확인해 주세요.",
-      "source": "주간경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HRHp2elVKeUFIRk1vWnREVXpUQ3kzbmZjbXhvTHVrb2pBZ2oxVmpRU1FwT09iRHRnUjZVakY3bjJnSzF0WlpYUXB1MXFya3EzM2JibEhFbWRfZGUydFE?oc=5",
-      "published_at": "2026-12-31T23:46:00Z",
+      "source": "뉴스1",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iSjJBTEJ1NDhVam55dnNwb3JuTVR0clZKUmZ3OGVQbFloYzVCbGsxUVhZTDZYV3lqcXdjVDZhMndzLW5OY21ET0M2cW9UcGVSaG5Ec1BLNTFkdw?oc=5",
+      "published_at": "2026-12-31T22:00:00Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 4,
-        "report_count": 4,
-        "span_hours": 13.1,
-        "first_report_at": "2026-12-31T23:46:00Z",
-        "last_report_at": "2027-01-01T12:49:06Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HRHp2elVKeUFIRk1vWnREVXpUQ3kzbmZjbXhvTHVrb2pBZ2oxVmpRU1FwT09iRHRnUjZVakY3bjJnSzF0WlpYUXB1MXFya3EzM2JibEhFbWRfZGUydFE?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVYzM4SF9pUkc4ZG9YMmljckRLWTc5U1VSM0NBeW9LNmZHX3RJbEd5V3owWnpFRlNla2lPZGNtT3pYNUxGSmdCYkJabWYxZXRa?oc=5",
+        "source_groups": 2,
+        "report_count": 2,
+        "span_hours": 18.9,
+        "first_report_at": "2026-12-31T03:07:11Z",
+        "last_report_at": "2026-12-31T22:00:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yR0xjWU5UcV9LMkFKQUNvRndmSG1lMTc3XzcyVHFPSFRXMkNMNWdlUzllX1plQXg2NGdQak5Kb1g5WXdxM1A4djF5SGVYMXZUd3hqMGpqYzh6QQ?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iSjJBTEJ1NDhVam55dnNwb3JuTVR0clZKUmZ3OGVQbFloYzVCbGsxUVhZTDZYV3lqcXdjVDZhMndzLW5OY21ET0M2cW9UcGVSaG5Ec1BLNTFkdw?oc=5",
         "sources": [
           {
-            "name": "문화일보",
-            "group": "munhwa.com",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVYzM4SF9pUkc4ZG9YMmljckRLWTc5U1VSM0NBeW9LNmZHX3RJbEd5V3owWnpFRlNla2lPZGNtT3pYNUxGSmdCYkJabWYxZXRa?oc=5",
-            "published_at": "2027-01-01T12:49:06Z",
-            "headline": "비, 결국 미얀마 새해맞이 공연 진행…“군부의 피 묻은 돈” 비판도"
+            "name": "뉴스1",
+            "group": "wire:뉴스1",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iSjJBTEJ1NDhVam55dnNwb3JuTVR0clZKUmZ3OGVQbFloYzVCbGsxUVhZTDZYV3lqcXdjVDZhMndzLW5OY21ET0M2cW9UcGVSaG5Ec1BLNTFkdw?oc=5",
+            "published_at": "2026-12-31T22:00:00Z",
+            "headline": "'흔한남매 24', 2026년 마지막 주간 베스트셀러 1위"
           },
           {
-            "name": "한겨레",
-            "group": "hani.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9heGNtdXFSVWF1T1RnTkczWVY3VTRFRVp0aHlHQ0o4aTRFMTRDY1pCcE92WVBlSnE0d1NjRVVVT0FXUjBpck9nMUJpWDhZa1lkN2dINUlLY3BuSVcyMGlXTHd2aHNJa05uOUxjUDFwVG5SQQ?oc=5",
-            "published_at": "2027-01-01T08:36:00Z",
-            "headline": "끝내 미얀마 공연한 비…“피 묻은 돈, 기부라도” 유엔 특별보고관 비판"
-          },
-          {
-            "name": "조선일보",
-            "group": "chosun.com",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkcwbDNzX1haM3RwVFZDcjZFYWNWTm80TXpJRkhjc3hfcGMyQ3hReHYxWmZkVG9kTmFPNS1OYzVzay1FWVRlYm5ZbXA2b213dkJPODByRGFzcjd4T2VvOTNSN0R5ZTU1Ukw5OUNyay1wd0RUamlXSGdSYktXRXpReEtkeDU?oc=5",
-            "published_at": "2027-01-01T02:53:00Z",
-            "headline": "가수 비, ‘군부 미화’ 공연 출연 강행… 유엔 보고관 “피 묻은 돈 받았다”"
-          },
-          {
-            "name": "주간경향",
-            "group": "khan.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HRHp2elVKeUFIRk1vWnREVXpUQ3kzbmZjbXhvTHVrb2pBZ2oxVmpRU1FwT09iRHRnUjZVakY3bjJnSzF0WlpYUXB1MXFya3EzM2JibEhFbWRfZGUydFE?oc=5",
-            "published_at": "2026-12-31T23:46:00Z",
-            "headline": "가수 비 ‘미얀마 공연’ 강행···“피 묻은 돈, 미얀마 시민들에 기부하라”"
+            "name": "파이낸셜뉴스",
+            "group": "fnnews.com",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yR0xjWU5UcV9LMkFKQUNvRndmSG1lMTc3XzcyVHFPSFRXMkNMNWdlUzllX1plQXg2NGdQak5Kb1g5WXdxM1A4djF5SGVYMXZUd3hqMGpqYzh6QQ?oc=5",
+            "published_at": "2026-12-31T03:07:11Z",
+            "headline": "주간 베스트셀러(2026년 12월 25~31일)"
           }
         ]
       },
@@ -122,7 +94,7 @@
       "category": "연예",
       "title": "부산시, ‘부적격’ 의견에도 영화의전당 대표 임명",
       "summary": "부산시, ‘부적격’ 의견에도 영화의전당 대표 임명",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 16시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "이전 수집(01.02 04:48 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
       "opener": "‘부산시, ‘부적격’ 의견에도 영화의전당 대표 임명’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
       "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
       "source": "KBS 뉴스",
@@ -154,14 +126,15 @@
           }
         ]
       },
-      "selection_rank": 1
+      "selection_rank": 1,
+      "last_collected_at": "2027-01-01T19:48:22.178005Z"
     },
     {
       "id": "6bfefef0ee50ee918d83",
       "category": "연예",
       "title": "이민호, 버추얼 아이돌로 변신…박규영과 로맨스 (버추얼 러브)",
       "summary": "이민호, 버추얼 아이돌로 변신…박규영과 로맨스 (버추얼 러브)",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 1시간 미만에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "이전 수집(01.02 04:48 KST)에서 확인한 기사입니다. 이번 수집의 부족한 분야를 보완하며 모든 근거 기사는 현재 기준 최근 3일 이내입니다. 새로 확인한 인기나 조회수 순위가 아닙니다.",
       "opener": "‘이민호, 버추얼 아이돌로 변신…박규영과 로맨스 (버추얼 러브)’라는 소식을 봤어요. 요즘 즐겨 보는 작품이나 자주 듣는 노래가 있어요?",
       "context": "결말은 말하지 않고, 사생활 추측보다 공개된 작품과 활동으로 이야기해 보세요.",
       "source": "스포츠동아",
@@ -193,14 +166,15 @@
           }
         ]
       },
-      "selection_rank": 2
+      "selection_rank": 2,
+      "last_collected_at": "2027-01-01T19:48:22.178005Z"
     },
     {
       "id": "c1d1023003f9e48d0225",
       "category": "스포츠",
       "title": "프로야구 FA 시장 사상 첫 1000억 시대…김민혁, KT와 4년 20억원 계약",
       "summary": "프로야구 FA 시장 사상 첫 1000억 시대…김민혁, KT와 4년 20억원 계약",
-      "why_now": "수집 범위에서 관련 보도 10개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 26시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "why_now": "수집 범위에서 관련 보도 11개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 7곳, 26시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
       "opener": "‘프로야구 FA 시장 사상 첫 1000억 시대…김민혁, KT와 4년 20억원 계약’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
       "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
       "source": "이데일리",
@@ -209,7 +183,7 @@
       "evidence": "headline",
       "coverage": {
         "source_groups": 7,
-        "report_count": 10,
+        "report_count": 11,
         "span_hours": 26.7,
         "first_report_at": "2026-12-31T05:18:00Z",
         "last_report_at": "2027-01-01T07:58:00Z",
@@ -231,6 +205,13 @@
             "headline": "프로야구 KT, 외야수 김민혁과 재계약…4년 총액 20억 원"
           },
           {
+            "name": "MBC 뉴스",
+            "group": "imbc.com",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xaUp1UXkyS2VYbjh3ODAydUtNUkZmdkc5eVY3ZFV4OWF1NEgzLUx0RGJJbUp5ckIzV1gzYTRkZ0lvaTFUSjd5S2sxMURmZmExSEo5ZjZTb2paV0ItWDRUaDZnQU5XelE3dXhBNE5BWWdUSWpybnhiTnh30gF6QVVfeXFMT0Uwb3dvZVlxWEVERzNubllCLUlVWUJTRzRqbTgtc0x5NnhNZnJsM0R3YWNEM1VOM29uNmVvdGRmVl9ZNzJkT29rdWpRcHNEQmhVZXFKUEU5TUt6R2twR1drUkFIVWFTMk16c3hjN1ZIVHpDeklyTUsxX2c?oc=5",
+            "published_at": "2026-12-31T11:44:34Z",
+            "headline": "[스포츠 영상] 프로야구 kt 김민혁 4년 최대 20억 원‥FA '1천억 시대'"
+          },
+          {
             "name": "이데일리",
             "group": "edaily.co.kr",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDliRm9ucldYYkJzcmZkOUdkM3diU1VkX0ZDczUwTVpkRDczSm56U2NJbFlpSl9fbUpWOS1lMklFVExfQW1DX3A3V2wzbEhKeGtNXy1KU0YtWDVmWUFoR1hFc3NiekJpTkFxbGFQdEpLREFlMHdBTFE2ZlRlVFk3eA?oc=5",
@@ -243,13 +224,6 @@
             "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ra2JVTkhhT1MzdHRVX3BiajFSZVJ1X1BqcWNhUTY0ZGNUeFJKaHpqdThEUHJXeUg0cFgtQk5VS3Z0aUZ2Sno3clNZNXo4eTFaNzg4?oc=5",
             "published_at": "2026-12-31T07:34:36Z",
             "headline": "프로야구 FA 시장 사상 첫 1천억 돌파"
-          },
-          {
-            "name": "MBC 뉴스",
-            "group": "imbc.com",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkVkZKakdjV3dNaE9XdFBUOTd0Q00xMTN1UG90c3V5TC1JR0YxV3YtSVZqaEtlUFBIUjBzMmg0OWx1Z2h2a0pjdncwamNnb2Jxd1UzaWt4cWEwZ09WY3ZXbnFqY3BnZkpQakdtQ3djUkRTV01JWTdn0gF3QVVfeXFMTXZ0ZFJ1NHBGYS1sdFBFMUF0TmJiZUs5MmxpblFsV3I4bld0dGMzZW15aU5LbENjb1ZnN1pUUzRsZ1VTS05URVVfRUNXZUx1WkprR095VTRaRWZFZDZUTHVmZl8wWVpuTnJCanowcFpodWJlYWVEZUk?oc=5",
-            "published_at": "2026-12-31T06:22:13Z",
-            "headline": "프로야구 kt, 창단 멤버 김민혁과 4년 최대 20억 원 FA 계약"
           },
           {
             "name": "노컷뉴스",
@@ -270,86 +244,118 @@
       "selection_rank": 1
     },
     {
-      "id": "b8c698b6e9fe3838b697",
+      "id": "f9a29c2c1bc572d799b3",
       "category": "스포츠",
-      "title": "고척·청라·잠실에 부산까지…프로야구 '돔구장 시대' 열리나",
-      "summary": "고척·청라·잠실에 부산까지…프로야구 '돔구장 시대' 열리나",
-      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 18시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘고척·청라·잠실에 부산까지…프로야구 '돔구장 시대' 열리나’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
+      "title": "프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로",
+      "summary": "프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로",
+      "why_now": "수집 범위에서 관련 보도 4개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 4곳, 44시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로’라는 소식을 봤어요. 요즘 챙겨 보는 경기나 응원하는 팀 있어요?",
       "context": "상대가 스포츠에 관심이 있는지 먼저 가볍게 물어보세요.",
-      "source": "뉴시스",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oaHBIdzE2am1aQlRMX0R4SHZxRTBpdjBwRDN2VlNUZmRudXlWblM4bmJEUWdOcUhYb0NoRHpfd3VIM0NfQ1pyQkhyWFQzQzV4akQwWWFSaXhHZG5QSG9sQnN6UHlWWVpab3B0UkNQejdtVGk3VnZ6U9IBeEFVX3lxTE9oaHBIdzE2am1aQlRMX0R4SHZxRTBpdjBwRDN2VlNUZmRudXlWblM4bmJEUWdOcUhYb0NoRHpfd3VIM0NfQ1pyQkhyWFQzQzV4akQwWWFSaXhHZG5QSG9sQnN6UHlWWVpab3B0UkNQejdtVGk3VnZ6Uw?oc=5",
-      "published_at": "2026-12-31T07:00:41Z",
+      "source": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNkdFQ05ScGxSYWhsWTBoY2tzTjhEQl9qRDFlZ3lCRlRyOTRqS21RcG02TTBvMGt4UDBPREhwZjlVd2JnQ0tzb0hacTJXc21tSFVPOGJVb1ExTFnSAWBBVV95cUxPenRxZGV5T1dHTFVCNEs0cDQtX0ZwU2NUOUU1cWJBWkFiOTZ2VHhBeFVBcGZSMEZzY2lXWVg3LWxlQnc0WFBtOTNYeUVnbjIwejMwVVMwdElIUjU2Y0dUSWc?oc=5",
+      "published_at": "2026-12-31T02:49:22Z",
       "evidence": "headline",
       "coverage": {
         "source_groups": 4,
         "report_count": 4,
-        "span_hours": 18.7,
-        "first_report_at": "2026-12-31T07:00:41Z",
-        "last_report_at": "2027-01-01T01:43:42Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oaHBIdzE2am1aQlRMX0R4SHZxRTBpdjBwRDN2VlNUZmRudXlWblM4bmJEUWdOcUhYb0NoRHpfd3VIM0NfQ1pyQkhyWFQzQzV4akQwWWFSaXhHZG5QSG9sQnN6UHlWWVpab3B0UkNQejdtVGk3VnZ6U9IBeEFVX3lxTE9oaHBIdzE2am1aQlRMX0R4SHZxRTBpdjBwRDN2VlNUZmRudXlWblM4bmJEUWdOcUhYb0NoRHpfd3VIM0NfQ1pyQkhyWFQzQzV4akQwWWFSaXhHZG5QSG9sQnN6UHlWWVpab3B0UkNQejdtVGk3VnZ6Uw?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXcmZVaDh0d25fUmR3UkZvS0c4SGZPQl91VnNnMDZYaWJ1RXZaSWFCLUhkaWtLVEhqN3hqOUM1NGVMRl9WS19ZSTlpa3I3aVNONHBwazlVTdIBV0FVX3lxTFBXcmZVaDh0d25fUmR3UkZvS0c4SGZPQl91VnNnMDZYaWJ1RXZaSWFCLUhkaWtLVEhqN3hqOUM1NGVMRl9WS19ZSTlpa3I3aVNONHBwazlVTQ?oc=5",
+        "span_hours": 44.0,
+        "first_report_at": "2026-12-31T01:27:34Z",
+        "last_report_at": "2027-01-01T21:30:00Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12Vzlzcmd4NUNHTFFIenBsaExUVkg2X1N5Qi1BOHFMTkRZWjlEVTJkUFY1QXpjMEZldHZxNktWeUZ3eWVReUhSWnlKMFV0OGkzcFFESTNlVWxOdVI3LVh5SkJWVk5FSDF6a0RvZ0V2SkhEUjRWU1B0Tg?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXYjZZTkkzd0p6RzA2WlZ1QUdWSGFFcjRsTmtEMmlLUVB4OWJlRjFtMi1vMWRZOU45SmJZczd6dGx4QUFVYVlOWHFUelFpd0xTRUJKTEVqSQ?oc=5",
         "sources": [
           {
-            "name": "세계일보",
-            "group": "segye.com",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXcmZVaDh0d25fUmR3UkZvS0c4SGZPQl91VnNnMDZYaWJ1RXZaSWFCLUhkaWtLVEhqN3hqOUM1NGVMRl9WS19ZSTlpa3I3aVNONHBwazlVTdIBV0FVX3lxTFBXcmZVaDh0d25fUmR3UkZvS0c4SGZPQl91VnNnMDZYaWJ1RXZaSWFCLUhkaWtLVEhqN3hqOUM1NGVMRl9WS19ZSTlpa3I3aVNONHBwazlVTQ?oc=5",
-            "published_at": "2027-01-01T01:43:42Z",
-            "headline": "10개 구단 절반이 지붕 아래서…프로야구 돔구장 시대 열린다"
+            "name": "뉴스1",
+            "group": "wire:뉴스1",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXYjZZTkkzd0p6RzA2WlZ1QUdWSGFFcjRsTmtEMmlLUVB4OWJlRjFtMi1vMWRZOU45SmJZczd6dGx4QUFVYVlOWHFUelFpd0xTRUJKTEVqSQ?oc=5",
+            "published_at": "2027-01-01T21:30:00Z",
+            "headline": "프로야구 감독은 '금값'…10개 구단 사령탑 몸값만 '211억'"
           },
           {
-            "name": "MBC 뉴스",
-            "group": "imbc.com",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DZWRtcUdfU3RjWkdiQ0tpTGlwclRrRWdYamdDRTZiWThyOVQ5alctZWVDUkxzZkZzcHRIcnJwWUxlTnpQNGV3ZG5oaW10WEJvOGNLTVFyOFRleDFnS2xwSG5oM0NhWnlDSjgwR1Jxbk9pZ1lFSW1LTFFn0gF6QVVfeXFMTUI5UGFaQ0hvTFh0M0c1UFdaWmxpeVMxcy1ndk9yUXJueUFHWjc4Vm5kcEpSR2Q5ZXVZMDRKTmk5b3htMmJiQlJhZG1RQXZIc3R3aFdJaHlmUUVVWndvdXVJZ001LXRpekdpeEpmdVV1OWpBbTBGLVpuOXc?oc=5",
-            "published_at": "2026-12-31T11:26:26Z",
-            "headline": "'프로야구·K팝' 열기 담을 돔구장‥부산·인천 낙점"
+            "name": "경향신문",
+            "group": "khan.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50YkktUDRTMUNNZFdMOUZ3OFJFQll4c1pNMVd5WFFjdng4ZDFtRkktYTJ3bFZNNFdIV19jeUR1Zm5ZdTZyWHdzS3VJUEVIQ1V4NTc1RmJEUV83WklXUlJv0gFfQVVfeXFMTnRiSS1QNFMxQ01kV0w5Rnc4UkVCWXhzWk0xV3lYUWN2eDhkMW1GSS1hMndsVk00V0hXX2N5RHVmbll1NnJYd3NLdUlQRUhDVXg1NzVGYkRRXzdaSVdSUm8?oc=5",
+            "published_at": "2026-12-31T10:05:00Z",
+            "headline": "2030년대 국내 프로야구 10개 구단 중 절반 ‘돔구장이 홈구장’"
           },
           {
-            "name": "오마이스타",
-            "group": "ohmynews.com",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnJDNWxPNllzWG9pMmtrZW44MTVtY2NuOXN4NzcxRzBxdXk0VGZDcXdOR3JZOGIwbE9qZm9mOGVJY3VOb1hBQ0xFQTJDOU1MYks2U0hHWkpFb3F4VF9nRWVsMmstRHRrLW1Fc0hQdVBMVExSbkhNR0RjcEl5Z9IBdEFVX3lxTE1ZcUhqWFk1SVYtTEw0emlJdnp6d0N0QVIwTlE2elV5a0pfTEVsbS1jdHpNNGtPdVFIbTRSZWFRQnVHc0lkeGdhWGZWdnBXY293NTNlYUgxQS1yWU9UT3NOUVcwQjA3OERDX19FVzd6VGVfc3pr?oc=5",
-            "published_at": "2026-12-31T07:13:00Z",
-            "headline": "고척에서 부산까지… 프로야구 돔구장 시대 온다"
+            "name": "연합뉴스",
+            "group": "wire:연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNkdFQ05ScGxSYWhsWTBoY2tzTjhEQl9qRDFlZ3lCRlRyOTRqS21RcG02TTBvMGt4UDBPREhwZjlVd2JnQ0tzb0hacTJXc21tSFVPOGJVb1ExTFnSAWBBVV95cUxPenRxZGV5T1dHTFVCNEs0cDQtX0ZwU2NUOUU1cWJBWkFiOTZ2VHhBeFVBcGZSMEZzY2lXWVg3LWxlQnc0WFBtOTNYeUVnbjIwejMwVVMwdElIUjU2Y0dUSWc?oc=5",
+            "published_at": "2026-12-31T02:49:22Z",
+            "headline": "프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로"
           },
           {
-            "name": "뉴시스",
-            "group": "wire:뉴시스",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oaHBIdzE2am1aQlRMX0R4SHZxRTBpdjBwRDN2VlNUZmRudXlWblM4bmJEUWdOcUhYb0NoRHpfd3VIM0NfQ1pyQkhyWFQzQzV4akQwWWFSaXhHZG5QSG9sQnN6UHlWWVpab3B0UkNQejdtVGk3VnZ6U9IBeEFVX3lxTE9oaHBIdzE2am1aQlRMX0R4SHZxRTBpdjBwRDN2VlNUZmRudXlWblM4bmJEUWdOcUhYb0NoRHpfd3VIM0NfQ1pyQkhyWFQzQzV4akQwWWFSaXhHZG5QSG9sQnN6UHlWWVpab3B0UkNQejdtVGk3VnZ6Uw?oc=5",
-            "published_at": "2026-12-31T07:00:41Z",
-            "headline": "고척·청라·잠실에 부산까지…프로야구 '돔구장 시대' 열리나"
+            "name": "서울신문",
+            "group": "seoul.co.kr",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12Vzlzcmd4NUNHTFFIenBsaExUVkg2X1N5Qi1BOHFMTkRZWjlEVTJkUFY1QXpjMEZldHZxNktWeUZ3eWVReUhSWnlKMFV0OGkzcFFESTNlVWxOdVI3LVh5SkJWVk5FSDF6a0RvZ0V2SkhEUjRWU1B0Tg?oc=5",
+            "published_at": "2026-12-31T01:27:34Z",
+            "headline": "다시 담금질의 시간...프로야구 10개 구단 1월 말 일제히 스프링캠프 출발"
           }
         ]
       },
       "selection_rank": 2
     },
     {
-      "id": "9e6c49969f9b2922a533",
+      "id": "9915f80fb5928c6387b9",
       "category": "기술·과학",
-      "title": "원격조종 없이 축구하는 로봇 … 테슬라, 옵티머스 3세대 공개",
-      "summary": "원격조종 없이 축구하는 로봇 … 테슬라, 옵티머스 3세대 공개",
-      "why_now": "수집 범위에서 관련 보도 9개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 6곳, 12시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘원격조종 없이 축구하는 로봇 … 테슬라, 옵티머스 3세대 공개’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+      "title": "진짜 사람 같은 테슬라 로봇…드리블에 슛까지",
+      "summary": "진짜 사람 같은 테슬라 로봇…드리블에 슛까지",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 18시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘진짜 사람 같은 테슬라 로봇…드리블에 슛까지’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
       "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-      "source": "매일경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZUd6ZUtWOTUyQU1vMWpfVjZqbTFwdldMWG92RjhhWjhVVDJmanU2SlJvWTB1RmxvbUpIRnctNUJDYzFmWkZFaGFvLVBlYVVYSUxWOWxn?oc=5",
-      "published_at": "2027-01-01T08:21:25Z",
+      "source": "SBS 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iWFVUeGRoNWt0TklmWThjNE5KTGtWX2tmYWVkY1lhRHNmN1Q1QUpzMnppVlVWdXppeXREYjkxdkRBdTNlM3NqN0NQQ0ZGb3dMUk91TnJqU19Yb1lFOXlRUmRLMVN3RkJ0X2c?oc=5",
+      "published_at": "2027-01-01T22:03:46Z",
       "evidence": "headline",
       "coverage": {
-        "source_groups": 6,
-        "report_count": 9,
-        "span_hours": 12.7,
-        "first_report_at": "2026-12-31T22:41:52Z",
-        "last_report_at": "2027-01-01T11:26:31Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhX1dNcjkxejZ0SUl4eUpVZjN0clN0SlRqbnNaclFaUVo4OUM2clpMNDNFVXBpdVNFeUdpYU9IMGRWX1NJN2xITTBkN284a19KcVFkVW03cnYxS0dpeEZPctIBYEFVX3lxTFBhX1dNcjkxejZ0SUl4eUpVZjN0clN0SlRqbnNaclFaUVo4OUM2clpMNDNFVXBpdVNFeUdpYU9IMGRWX1NJN2xITTBkN284a19KcVFkVW03cnYxS0dpeEZPcg?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMnRaRG1SQW1GWTM5aFVIQ1hVUnRzOTNRWU01X29wMEFsNV9kWEg1eF93UURyb3pXNzBlNXFRVWNMMEo2TmpiNnVjbldhN2R3QmhFSHJEdWRQc0o0NWU3dlktN1dPNFgtejBmT0Vpdk5HLXV0cXdzNW9sWENmdTBmTEJmRVhJanZLczIxRWRxelh1QnhWT3c?oc=5",
+        "source_groups": 2,
+        "report_count": 2,
+        "span_hours": 18.1,
+        "first_report_at": "2027-01-01T03:59:42Z",
+        "last_report_at": "2027-01-01T22:03:46Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXQtdDFxcjdFWm5UQXhWc2IxOHlDSmgxc0c3WXBRdUZYc0QyTEcxdGJRRHpuSFBpcUxLdTE1Y0sxdWlGSnk4b2tEX09vTWY4VWhkSDhEX0xQY3pPYnhPV0Z4Z2dPMjZSRU9RNURsTm1aM0h0bE1wZTl0d0JYWUVwdnIwdw?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iWFVUeGRoNWt0TklmWThjNE5KTGtWX2tmYWVkY1lhRHNmN1Q1QUpzMnppVlVWdXppeXREYjkxdkRBdTNlM3NqN0NQQ0ZGb3dMUk91TnJqU19Yb1lFOXlRUmRLMVN3RkJ0X2c?oc=5",
         "sources": [
           {
-            "name": "news.sbs.co.kr",
+            "name": "SBS 뉴스",
             "group": "sbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMnRaRG1SQW1GWTM5aFVIQ1hVUnRzOTNRWU01X29wMEFsNV9kWEg1eF93UURyb3pXNzBlNXFRVWNMMEo2TmpiNnVjbldhN2R3QmhFSHJEdWRQc0o0NWU3dlktN1dPNFgtejBmT0Vpdk5HLXV0cXdzNW9sWENmdTBmTEJmRVhJanZLczIxRWRxelh1QnhWT3c?oc=5",
-            "published_at": "2027-01-01T11:26:31Z",
-            "headline": "원격조종 없이 드리블에 슛까지…테슬라 로봇 충격 영상 [포커스S]"
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iWFVUeGRoNWt0TklmWThjNE5KTGtWX2tmYWVkY1lhRHNmN1Q1QUpzMnppVlVWdXppeXREYjkxdkRBdTNlM3NqN0NQQ0ZGb3dMUk91TnJqU19Yb1lFOXlRUmRLMVN3RkJ0X2c?oc=5",
+            "published_at": "2027-01-01T22:03:46Z",
+            "headline": "진짜 사람 같은 테슬라 로봇…드리블에 슛까지"
           },
+          {
+            "name": "조선일보",
+            "group": "chosun.com",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXQtdDFxcjdFWm5UQXhWc2IxOHlDSmgxc0c3WXBRdUZYc0QyTEcxdGJRRHpuSFBpcUxLdTE1Y0sxdWlGSnk4b2tEX09vTWY4VWhkSDhEX0xQY3pPYnhPV0Z4Z2dPMjZSRU9RNURsTm1aM0h0bE1wZTl0d0JYWUVwdnIwdw?oc=5",
+            "published_at": "2027-01-01T03:59:42Z",
+            "headline": "드리블하는 테슬라 로봇, 안에 사람 들어있는줄..."
+          }
+        ]
+      },
+      "selection_rank": 1
+    },
+    {
+      "id": "fc6bacd402c3a204b261",
+      "category": "기술·과학",
+      "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+      "summary": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 3시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
+      "opener": "‘테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
+      "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
+      "source": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JWnB5NXYyY21YWXVDZzVCS05QeFFHZmh5cHNCX2NLXzk3WTBfSklZR1doODlXaXBURlFPV1BvcFhtNVhrc3RGTVRJWTk4UQ?oc=5",
+      "published_at": "2027-01-01T11:18:29Z",
+      "evidence": "headline",
+      "coverage": {
+        "source_groups": 2,
+        "report_count": 2,
+        "span_hours": 3.8,
+        "first_report_at": "2027-01-01T07:30:08Z",
+        "last_report_at": "2027-01-01T11:18:29Z",
+        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBydDFXMWhPOExQWDI1UF9wb25CbTh4eWN5MVJKclBxaTBvd0RHZEJGMndzOUZjWHpXdVBaSnd6U0xDTldmQW95Wl8yV1BIeWw5dHMtMFE3ZmRqa1nSAWBBVV95cUxPM0tNeGF1c0Z0c1pBbzdDU2NRbU1icFlFSVRSdG9seTJNVjBMUlp4bHpnNThvRDhhV19tT2hvM0J0UjlFVkF3SHRCdlJVUzY0UHRtMU5iZ1lrM3VrREJzZ0E?oc=5",
+        "last_report_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JWnB5NXYyY21YWXVDZzVCS05QeFFHZmh5cHNCX2NLXzk3WTBfSklZR1doODlXaXBURlFPV1BvcFhtNVhrc3RGTVRJWTk4UQ?oc=5",
+        "sources": [
           {
             "name": "전자신문",
             "group": "etnews.com",
@@ -358,71 +364,11 @@
             "headline": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개"
           },
           {
-            "name": "KBS 뉴스",
-            "group": "kbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ONlhCTU1hOXlNUGttLUpMU0gyNlk1TklfVERvOHoyaE05ai1od0JnUFJtTUNLTHV6V01QTks1RXNUWVN3dVBFQWpyRmhPVTBES05TRkdaVFRmSE0?oc=5",
-            "published_at": "2027-01-01T10:06:00Z",
-            "headline": "축구하는 로봇…테슬라, 옵티머스 3세대 공개"
-          },
-          {
-            "name": "매일경제",
-            "group": "mk.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZUd6ZUtWOTUyQU1vMWpfVjZqbTFwdldMWG92RjhhWjhVVDJmanU2SlJvWTB1RmxvbUpIRnctNUJDYzFmWkZFaGFvLVBlYVVYSUxWOWxn?oc=5",
-            "published_at": "2027-01-01T08:21:25Z",
-            "headline": "원격조종 없이 축구하는 로봇 … 테슬라, 옵티머스 3세대 공개"
-          },
-          {
-            "name": "한겨레",
-            "group": "hani.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jNjQtVGcwbGxmeEFfbGQ4TGplNlVGaDdwTWF3Rl9JY3hib3BWUmV5c3BzMUVPckpqeUZuaUlsWHlUdGxtUXExb0xqSnFaeHYtcWxfMmE5YzFfc0J5eTdxOGdkU2d1dw?oc=5",
-            "published_at": "2027-01-01T05:55:00Z",
-            "headline": "로봇이 사람처럼 드리블하네…테슬라 ‘옵티머스 3세대’ 공개"
-          },
-          {
-            "name": "경향신문",
-            "group": "khan.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOakVVQjFJYjFxMUtUaUduNm5oLUhybHNwSG1HcVBLNkozUW9hdXJ0bDAtRU1oZ2NjdW13WENFaWNRdFpLQW96RE1jVDAwWjA4aUpmak5JaHdqQdIBX0FVX3lxTE9vX1RPYzhOMmhxdlVMT2todnBtSTk3UXVHS211T3ZmNTNVUXMtS25fZ0lLZUFBWkJMRXBJRnBNOVliWnRKQjJ3N3RYamMxR05NX0E2R0dtRnJOMURLUmdR?oc=5",
-            "published_at": "2027-01-01T01:18:00Z",
-            "headline": "공 차는 로봇 영상 내놓고 ‘뒤에 사람 없다’ 강조한 테슬라···옵티머스 3세대, 얼마나 왔나"
-          }
-        ]
-      },
-      "selection_rank": 1
-    },
-    {
-      "id": "061a9bbe9bee5806c3a7",
-      "category": "기술·과학",
-      "title": "미, 우주 AI 데이터센터 추가 승인…스페이스X 대항마 등장?",
-      "summary": "미, 우주 AI 데이터센터 추가 승인…스페이스X 대항마 등장?",
-      "why_now": "수집 범위에서 관련 보도 2개를 확인했습니다. 유사 제목·같은 매체를 묶은 출처그룹 2곳, 13시간에 걸친 보도를 근거로 선정했습니다. 조회수나 공유수 순위는 아닙니다.",
-      "opener": "‘미, 우주 AI 데이터센터 추가 승인…스페이스X 대항마 등장?’라는 소식을 봤어요. 최근 써 보고 편했던 기술이나 신기했던 과학 소식이 있어요?",
-      "context": "연구 결과와 실제 사용할 수 있는 제품·기능은 다를 수 있어요.",
-      "source": "news.sbs.co.kr",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeENGcGVmRGtMYWQ5a1VyU0JtVTNrS3ozcG9ZNmcySVU3dEk5MFlFaW84dm5IU3RBTjRWcVpWV043bUZIUUk0TkVDUHlhWldIQ21jLTdoLVVRaklGVzRTNjFiX0hiR0tGbGN6NzNxWmo2OFZxUGgzMnd4Q3AtTHJYZ0s0NG1BN3NQaDNSbzdQOA?oc=5",
-      "published_at": "2027-01-01T08:09:03Z",
-      "evidence": "headline",
-      "coverage": {
-        "source_groups": 2,
-        "report_count": 2,
-        "span_hours": 13.5,
-        "first_report_at": "2026-12-31T18:41:58Z",
-        "last_report_at": "2027-01-01T08:09:03Z",
-        "first_report_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJSUg2TTExNXY4OTQ3YVc0bjVlNkJzRFJKcDh0Qnpvcnh5dGhFS2Z6OFQ1WFZTdjdwSjdyZnJLOXBoZXpiLUtKdEptWU5GaHpVa0dBdVFCYjAydknSAWBBVV95cUxOTzdHZ0FlWWhUVnA3Y1RIRUVPSF9UbWpELUlTNUNaZVJzLWZHYUI1MjBLbEM5eDVNSUJGelNlTXJ3T2E1QzJWdW9xNERFOXhjWl9FeGNMYmdWVEVub1hZcm0?oc=5",
-        "last_report_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeENGcGVmRGtMYWQ5a1VyU0JtVTNrS3ozcG9ZNmcySVU3dEk5MFlFaW84dm5IU3RBTjRWcVpWV043bUZIUUk0TkVDUHlhWldIQ21jLTdoLVVRaklGVzRTNjFiX0hiR0tGbGN6NzNxWmo2OFZxUGgzMnd4Q3AtTHJYZ0s0NG1BN3NQaDNSbzdQOA?oc=5",
-        "sources": [
-          {
-            "name": "news.sbs.co.kr",
-            "group": "sbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeENGcGVmRGtMYWQ5a1VyU0JtVTNrS3ozcG9ZNmcySVU3dEk5MFlFaW84dm5IU3RBTjRWcVpWV043bUZIUUk0TkVDUHlhWldIQ21jLTdoLVVRaklGVzRTNjFiX0hiR0tGbGN6NzNxWmo2OFZxUGgzMnd4Q3AtTHJYZ0s0NG1BN3NQaDNSbzdQOA?oc=5",
-            "published_at": "2027-01-01T08:09:03Z",
-            "headline": "미, 우주 AI 데이터센터 추가 승인…스페이스X 대항마 등장?"
-          },
-          {
             "name": "연합뉴스",
             "group": "wire:연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJSUg2TTExNXY4OTQ3YVc0bjVlNkJzRFJKcDh0Qnpvcnh5dGhFS2Z6OFQ1WFZTdjdwSjdyZnJLOXBoZXpiLUtKdEptWU5GaHpVa0dBdVFCYjAydknSAWBBVV95cUxOTzdHZ0FlWWhUVnA3Y1RIRUVPSF9UbWpELUlTNUNaZVJzLWZHYUI1MjBLbEM5eDVNSUJGelNlTXJ3T2E1QzJWdW9xNERFOXhjWl9FeGNMYmdWVEVub1hZcm0?oc=5",
-            "published_at": "2026-12-31T18:41:58Z",
-            "headline": "美FCC, 스페이스X 이어 스타클라우드 우주 데이터센터 승인"
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBydDFXMWhPOExQWDI1UF9wb25CbTh4eWN5MVJKclBxaTBvd0RHZEJGMndzOUZjWHpXdVBaSnd6U0xDTldmQW95Wl8yV1BIeWw5dHMtMFE3ZmRqa1nSAWBBVV95cUxPM0tNeGF1c0Z0c1pBbzdDU2NRbU1icFlFSVRSdG9seTJNVjBMUlp4bHpnNThvRDhhV19tT2hvM0J0UjlFVkF3SHRCdlJVUzY0UHRtMU5iZ1lrM3VrREJzZ0E?oc=5",
+            "published_at": "2027-01-01T07:30:08Z",
+            "headline": "[쇼츠] 로봇도 축구하다 '알까기'?…또 진화한 옵티머스 3세대"
           }
         ]
       },
